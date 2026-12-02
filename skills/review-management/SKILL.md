@@ -2,7 +2,7 @@
 name: review-management
 description: When the user wants to generate more reviews, respond to reviews, build a review strategy, or manage online reputation. Also use when the user mentions "reviews," "reputation management," "review generation," "review response," "star rating," "negative reviews," or "get more Google reviews." For GBP profile optimization, see gbp-optimization.
 metadata:
-  version: 1.2.0
+  version: 1.2.1
   author: Garrett Smith
 ---
 
@@ -31,9 +31,9 @@ Review platforms, consumer law, privacy rules for outreach and profession advert
 
 | Market | Rule | What it means for reviews |
 |--------|------|---------------------------|
-| New Zealand | Medical Council (2022): doctors must not encourage patients to post testimonials, even on third-party sites. The Psychologists Board has a similar rule. | **No review campaigns for doctors or psychologists.** Unsolicited reviews are fine; don't ask. Remove testimonials from platforms the practice controls. |
+| New Zealand | Medical Council (2022): doctors must not encourage patients to post testimonials, even on third-party sites. Psychologists Board (2025): psychologists must not explicitly solicit testimonials. Dental Council: testimonials only with the patient's written permission. | **No review campaigns for doctors or psychologists.** Unsolicited reviews are fine; don't ask. Doctors must remove testimonials from platforms they control. Dentists: get written permission before reusing a review. |
 | Australia | Health Practitioner Regulation National Law s 133 (Ahpra): no testimonials about clinical aspects in advertising. | Replying to a review with clinical detail, republishing it on the website, or using it in ads can make it the practice's testimonial. Keep replies non-clinical; don't republish clinical reviews; no `Review` schema with them. |
-| Canada (Ontario) | CPSO (physicians) and RCDSO (dentists) ban testimonials in advertising. RCDSO also bans incentive programs. | CPSO advice warns that directing patients to rating sites or linking to reviews in ads may breach the policy. Check the college's rules before asking. |
+| Canada (Ontario) | CPSO (physicians, "Advertising Responsibly", Nov 2026) and RCDSO (dentists) ban testimonials in advertising. RCDSO also bans incentive programs. | Don't quote or embed patient reviews in ads, on the website or in posts. Never offer incentives. Neither college addresses asking for Google reviews directly, so check with the college before running a campaign. |
 
 Other professions (lawyers, financial advisers) and other countries have their own rules. The market file lists them; if there is no market file, ask the user to confirm with their regulator before you plan review generation for a regulated profession.
 

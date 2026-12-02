@@ -4,16 +4,16 @@
 - **Languages / locales:** en-NZ (te reo Māori place names are common in addresses and searches)
 - **Last verified:** 2026-12-02
 - **Verified by:** maintainer + AI review
-- **Status:** draft
+- **Status:** reviewed
 
 ## At a Glance
 
 - Google is the main search engine and Google Maps the main local platform, so the strategy skills apply. Bing has about 8% of searches.
-- **Local Services Ads do not run in New Zealand.** Google's official list of 11 LSA countries doesn't include it. The paid local route is regular Google Ads.
+- **Local Services Ads do not run in New Zealand.** Google's LSA help centre covers 11 countries, and New Zealand is not one of them. The paid local route is regular Google Ads.
 - **Trade review sites replace Angi and Thumbtack:** Builderscrack and NoCowboys. Finda and Yellow (Thryv New Zealand) are the general directories.
-- **The Commerce Commission enforces the Fair Trading Act on reviews.** The TV Shop paid $1.104 million in 2026, partly for staff reviews and for holding back 1–3 star reviews.
-- **Doctors must not encourage patients to post testimonials, even on third-party sites** (Medical Council statement, April 2022). That rules out the usual Google review ask for medical practices.
-- **The Privacy Act 2020 covers every business, with no small-business exemption.** Review requests by email or SMS fall under the Unsolicited Electronic Messages Act 2007, which needs consent.
+- **The Commerce Commission enforces the Fair Trading Act on reviews.** The TV Shop was ordered in August 2026 to pay $1.104 million, partly for undisclosed staff reviews and for holding back 1–3 star reviews.
+- **Doctors must not encourage patients to submit testimonials, even to third-party sites** (Medical Council statement, April 2022). That rules out the usual Google review ask for medical practices. Psychologists must not explicitly solicit client testimonials. Other health professions differ; see Regulated Professions.
+- **The Privacy Act 2020 covers small businesses and sole traders too.** Review requests by email or SMS count as commercial messages under the Unsolicited Electronic Messages Act 2007, which needs consent, and one purchase is not enough to infer it.
 
 ## Search and Map Platforms
 
@@ -28,19 +28,19 @@
 ## Google Business Profile
 
 - No known differences from the US in verification methods, features or suspension triggers (unverified).
-- **Service-area businesses** (tradies) should hide the address and list service areas by suburb or town, as in `service-area-seo`.
+- **Service-area businesses** (tradies) should remove the address and list service areas by suburb or town, as in `service-area-seo`.
 - **Māori place names:** many suburbs and towns have Māori names with macrons (Ōtautahi, Whangārei, Ōtāhuhu). Use the spelling Google Maps shows for the place, and keep it the same everywhere (unverified: how Google handles macron and non-macron variants in matching).
 - Category names are in English. Local terms differ from the US: "tradie", "builder", "sparky" (electrician), "panel beater" (auto body shop), "chemist" (pharmacy).
 
 ## Paid Local
 
-- **Local Services Ads:** not available. Google's LSA help page lists 11 countries: the US, Canada and nine European countries (Austria, Belgium, France, Germany, Ireland, Italy, Spain, Switzerland, UK). New Zealand is not on it. One agency claims LSAs run in NZ for some trades; Google's own list overrides that. Google is moving LSAs into Google Ads as Performance Max with pay-per-lead goals; non-US accounts move in 2027.
+- **Local Services Ads:** not available. Google's LSA help centre covers 11 countries: the US, Canada and nine European countries (Austria, Belgium, France, Germany, Ireland, Italy, Spain, Switzerland, UK). New Zealand is not on it. One agency claims LSAs run in NZ for some trades; Google's own list overrides that. Google is moving LSAs into Google Ads as Performance Max with pay-per-lead goals; non-US accounts move in 2027.
 - **Google Ads notes:** budgets and bids in NZD. Call ads and call assets suit trades.
 - **Other paid platforms:**
   - **Builderscrack:** home-improvement job marketplace; reports over 29,000 tradies and 350,000 verified reviews (self-reported).
-  - **NoCowboys:** rating site with paid business plans and a jobs board (unverified: current pricing).
+  - **NoCowboys:** rating site where customers post jobs for quotes free; it sells marketing to listed businesses. Pricing was not checked.
   - **Yellow / Thryv New Zealand:** paid directory placement and marketing software.
-  - **Trade Me Services:** service listings on NZ's main marketplace (unverified).
+  - **Trade Me Services:** service-provider listings (trades, domestic, health and wellbeing, events) on NZ's main marketplace.
 
 ## Citations
 
@@ -86,35 +86,39 @@ Note: Thryv agreed in September 2026 to sell its print Yellow and White Pages bu
 - **Fair Trading Act 1986**, enforced by the Commerce Commission, bans misleading conduct and false representations, including false endorsements. Maximum penalty $600,000 per breach for a business, $200,000 for an individual.
 - **Commerce Commission guidance:** reviews must be genuine and presented so they do not mislead about what reviewers said. Fake reviews and AI-generated reviews that do not reflect real customer experience may breach the Act.
 - **Holding back negative reviews:** The TV Shop (Brand Developers Ltd) was ordered in August 2026 to pay $1,104,000, partly because staff posted undisclosed positive reviews, it asked friends and family to review, and it did not publish 1–3 star reviews unless the customer answered a follow-up email. That is review gating, and it was punished.
-- **Earlier case:** Bachcare was fined $117,000 (2019) for systematically removing negative reviews from its booking site (unverified: figure from secondary sources).
-- **Incentives:** law firm summaries say incentives are only safe if disclosed, offered to everyone and not tied to a positive rating (unverified: the Commission's own guidance is in an infographic that could not be read). Google bans incentives anyway.
-- **Doctors and other health practitioners:** see Regulated Professions. Asking patients for reviews is restricted.
+- **Earlier case:** Bachcare, a holiday rental company, was fined $117,000 under the Fair Trading Act (case closed December 2019) for altering and withholding publication of online reviews. It was the Commission's first court case on reviews.
+- **Incentives and gating on Google:** Google's own policy bans offering anything (payment, discounts, free goods or services) for a review, and bans selectively asking only happy customers. The Commission's own position on incentives has not been confirmed.
+- **Health practitioners:** see Regulated Professions. Doctors must not ask patients for reviews; psychologists must not solicit testimonials.
 
 ## Privacy and Outreach Law
 
-- **Privacy Act 2020**, enforced by the Office of the Privacy Commissioner. It covers almost every business, including small businesses and sole traders, and every business needs a privacy officer. Businesses based overseas that collect information while operating in NZ are also covered.
-- **IPP 3A (from 1 May 2026):** when you collect personal information about someone from a third party (indirect collection), you must tell them, with some exceptions. Applies only to information collected from 1 May 2026. Relevant to bought lead lists and referral data.
-- **Health Information Privacy Code 2020** applies to health agencies instead of some of the general rules (unverified: not checked for this file).
+- **Privacy Act 2020**, enforced by the Office of the Privacy Commissioner. It covers small businesses and sole traders, and every business needs a privacy officer. Overseas businesses can be covered when they carry on business in NZ, even with no physical presence.
+- **IPP 3A (from 1 May 2026):** when you collect personal information about someone from a third party (indirect collection), you must tell them, with some exceptions. Exceptions include information that is already publicly available, or where the original collector already told the person. Applies only to information collected from 1 May 2026 (section 25A). Relevant to bought lead lists and referral data.
+- **Health Information Privacy Code 2020:** for health information held by health agencies, the Code's 13 rules replace the Act's privacy principles. Amendment No 2 (in force 1 May 2026) brings in the IPP 3A changes for health agencies.
 - **Unsolicited Electronic Messages Act 2007**, enforced by the Department of Internal Affairs (DIA), applies to commercial email, SMS and instant messages:
   - Needs **express**, **inferred** or **deemed** consent. The sender must prove consent.
   - DIA says you **cannot infer consent from a single purchase**. Ask for express consent at the point of sale.
-  - Messages that only facilitate, complete or confirm a transaction (receipts, delivery notices) are not commercial. DIA says **customer satisfaction surveys are not in that exempt group**, so treat review-request emails and SMS as commercial messages.
-  - Identify the sender and include a free, clear unsubscribe that works for at least 30 days and is actioned within 5 working days.
-  - Do not use address-harvesting software or harvested lists.
+  - Messages that only facilitate, complete or confirm a transaction (order confirmations, receipts, delivery notices) are not commercial. DIA says a **customer satisfaction survey sent after a single purchase is not in that exempt group**, so treat review-request emails and SMS as commercial messages.
+  - Identify the sender and include a free, easy-to-notice unsubscribe that works through the same channel for at least 30 days. Action unsubscribe requests within 5 working days.
+  - Do not send to lists built with address-harvesting software.
 
 ## Regulated Professions
 
 - **Doctors (Medical Council of New Zealand, Statement on advertising, April 2022):**
-  - Testimonials must not be used in advertising or on any website, social media or platform the doctor controls.
-  - A **testimonial** includes patients' comments about a doctor's care, skill, treatment, expertise or knowledge, expressions of appreciation, and endorsements from colleagues, friends or family.
-  - **Doctors must not encourage patients to submit testimonials to third-party websites.** Do not run Google review campaigns for medical practices. Unsolicited reviews on sites the doctor does not control are not the doctor's responsibility.
-  - Doctors must monitor platforms they control and remove testimonials posted there.
-  - Take care with before-and-after images.
-  - The statement is due for review in 2027.
-- **Other health professions:** each responsible authority under the Health Practitioners Competence Assurance Act 2003 has its own advertising statement. The Psychologists Board bars encouraging client testimonials (Advertising Statement, December 2024). Check the Dental Council, Physiotherapy Board and others before writing copy (unverified: their current wording).
-- **Health advertising in general:** the ASA Therapeutic and Health Advertising Code (updated December 2025) applies to all advertising from 1 July 2026. Testimonials, where the law allows them, must be genuine, current and typical. The Medicines Act 1981 restricts medicine advertising and testimonials with therapeutic claims (unverified: section numbers). The Therapeutic Products Act 2023 was repealed in December 2024 before it took effect; a Medical Products Bill is planned to replace the Medicines Act (unverified: current status).
-- **Law (New Zealand Law Society):** the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008, rule 11, bans misleading or deceptive conduct in a lawyer's practice, including advertising (unverified: exact wording of rule 11 and any further advertising limits).
-- **Real estate:** licensees follow the Real Estate Agents Act 2008 and the Professional Conduct and Client Care Rules 2012, which ban misleading conduct (unverified: rule numbers).
+  - Testimonials must not be used or quoted in advertising or on any website, social media or other platform the doctor controls that advertises their services.
+  - A **testimonial** includes patients' comments about a doctor's care, skill, treatment, expertise or knowledge, expressions of appreciation, and endorsements from colleagues, friends or family/whānau.
+  - **Doctors must not encourage patients to leave testimonials on platforms they control, or to submit testimonials to third-party websites.** Do not run Google review campaigns for medical practices. Unsolicited testimonials on sites the doctor does not control are not the doctor's responsibility.
+  - Doctors must monitor platforms they control regularly and remove testimonials posted there.
+  - "Before and after" photos must be accurate, realistic and only of the doctor's own patients for the advertised procedure.
+  - The statement is scheduled for review in 2027.
+- **Psychologists (Psychologists Board, Advertising Statement, December 2024, published February 2025):** no client testimonials about treatment outcomes. Limited testimonials about the service (e.g. punctuality, rooms) are allowed, but psychologists **must not explicitly solicit them**. So no review-request campaigns for psychologists either.
+- **Dentists (Dental Council, Advertising practice standard, 1 September 2020):** testimonials are allowed only with the patient's written permission, and only if genuine, current and representative of the typical, not the exceptional. The standard says nothing specific about asking for Google reviews.
+- **Physiotherapists:** the Physiotherapy Board revoked its Advertising standard from 1 April 2025, including its testimonial ban. Physiotherapists now follow the Code of Ethics, the Fair Trading Act, the Medicines Act and the ASA code.
+- **Other health professions:** each responsible authority under the Health Practitioners Competence Assurance Act 2003 sets its own rules. Check the relevant board before writing copy or asking for reviews.
+- **Health advertising in general (ASA Therapeutic and Health Advertising Code):** applies to new ads from 1 April 2026 and to all ads from 1 July 2026. Rule 2(f): testimonials must be authenticated, genuine, current and typical; any payment or other value given must be acknowledged; testimonials for health services must not claim a therapeutic benefit (feedback on things like customer service is allowed). Advertisers are responsible for user-generated content they use.
+- **Medicines Act 1981, section 58(1)(c):** a medical advertisement (medicines, medical devices or methods of treatment) must not claim or suggest that the product or treatment has been used or recommended by a registered health practitioner (s 58(1)(c)(ii)), or has beneficially affected the health of a particular person, real or fictitious (s 58(1)(c)(iii)). This is the legal basis for "no health-outcome testimonials". The Therapeutic Products Act 2023 was repealed before it took effect; a Medical Products Bill to replace the Medicines Act had not been introduced to Parliament as of mid-2026 (Ministry plan: early 2027).
+- **Law (Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008):** rule 10.9 bans conduct that is misleading or deceptive, or likely to mislead or deceive, anyone on any aspect of the lawyer's practice. Rule 10.10 bans contacting prospective clients in an intrusive, offensive or inappropriate way, or when they cannot exercise reasonable judgement. (Rule 11 is about practice supervision and management, not advertising.) The rules have no specific testimonial or review rule.
+- **Real estate (Real Estate Agents Act (Professional Conduct and Client Care) Rules 2012):** rule 6.4 bans misleading customers or clients and providing false information, and has been applied to advertising.
 
 ## Addresses, Phones and Business IDs
 
@@ -151,46 +155,11 @@ Note: Thryv agreed in September 2026 to sell its print Yellow and White Pages bu
 | `lsa-ads` | Skip. LSAs do not run in New Zealand. Use `local-search-ads` or `local-ppc-ads`. |
 | `lsa-spy-tool` | Skip. |
 | `local-citations` | Replace US tiers with "Core Directories" and "Industry Directories" above. Skip Data Axle, Neustar/Localeze, Foursquare as aggregators, BBB, Angi, Thumbtack, Yelp. Add Builderscrack and NoCowboys for trades. |
-| `review-management` | Add NoCowboys, Builderscrack and Finda to monitoring. Replace FTC and US state notes with the Fair Trading Act rules above; never hold back low ratings or route only happy customers to Google. Replace HIPAA notes with the Privacy Act 2020 and the Medical Council statement: **no review requests for medical practices**. Send review asks by email or SMS only with consent under the UEMA. |
-| `gbp-optimization` | Hide the address for tradies. Keep Māori place-name spelling consistent. |
-| `gbp-posts` | No patient testimonials in posts for doctors or other health practitioners. |
+| `review-management` | Add NoCowboys, Builderscrack and Finda to monitoring. Replace FTC and US state notes with the Fair Trading Act rules above; never hold back low ratings or route only happy customers to Google. Replace HIPAA notes with the Privacy Act 2020 and the Health Information Privacy Code. **No review requests for medical practices** (Medical Council) **or psychologists** (Psychologists Board). Send review asks by email or SMS only with consent under the UEMA. |
+| `gbp-optimization` | Remove the address for service-area businesses such as tradies and list served areas instead (Google's service-area rules). Keep Māori place-name spelling consistent. |
+| `gbp-posts` | No patient testimonials in posts for doctors. For any health business, no testimonials claiming a health benefit (ASA code rule 2(f), Medicines Act s 58); dentists need the patient's written permission. |
 | `bing-places` | Do not skip. Bing has about 8% of searches. |
-| `local-landing-pages` | Build suburb or town pages, each with unique content. No patient testimonials on health pages. |
+| `local-landing-pages` | Build suburb or town pages, each with unique content. No patient testimonials on doctors' pages, and no health-benefit testimonials on any health page. |
 | `local-schema` | `addressCountry: "NZ"`, 4-digit `postalCode`, `addressLocality` as the town or city, `telephone` with `+64`. No `Review` markup with patient testimonials on medical sites. |
 | `local-search-ads`, `local-ppc-ads` | Budgets in NZD. Apply the ASA Therapeutic and Health Advertising Code to health ads. |
 | `local-keyword-research` | Follow "Keyword Research Notes" above. Expect thin volume data. |
-
-## Sources
-
-- Search engine share: [Statcounter, New Zealand](https://gs.statcounter.com/search-engine-market-share/all/new-zealand) (checked 2026-12-02)
-- LSA countries: [Google Local Services Ads help](https://support.google.com/localservices/answer/6224841) (checked 2026-12-02)
-- LSA move to Performance Max: [Google Ads help](https://support.google.com/google-ads/answer/17213585) (checked 2026-12-02)
-- Third-party LSA claim (conflicting): [Involve Digital](https://www.involvedigital.com/insights/google-ads-local-services-guide-2026) (checked 2026-12-02)
-- Thryv print sale: [Business Wire, 14 Sept 2026](https://secure.businesswire.com/news/home/20260914573017/en/Thryv-Enters-Definitive-Agreement-to-Sell-Print-Business-for-%24142-Million) (checked 2026-12-02, via search summary; page blocked direct fetch)
-- Directories: [yellow.co.nz](https://yellow.co.nz/); [finda.co.nz](https://www.finda.co.nz/); [nocowboys.co.nz](https://www.nocowboys.co.nz/); [builderscrack.co.nz](https://builderscrack.co.nz/); [healthpoint.co.nz](https://www.healthpoint.co.nz/) (checked 2026-12-02)
-- Commerce Commission online reviews guidance: [Online reviews](https://www.comcom.govt.nz/business/dealing-with-typical-situations/ensuring-customers-get-a-complete-picture-of-your-online-reviews/); [AI and the Fair Trading Act (penalties, fake reviews)](https://www.comcom.govt.nz/business/your-obligations-as-a-business/ai-guidance-for-businesses/ai-and-the-fair-trading-act/) (checked 2026-12-02)
-- The TV Shop penalty: [Commerce Commission, 11 Aug 2026](https://comcom.govt.nz/news-and-media/news-and-events/2026/the-tv-shop-to-pay-1-104m-for-conduct-that-included-misleading-customers/) (checked 2026-12-02)
-- Bachcare: [Wynn Williams, online reviews](https://wynnwilliams.co.nz/insights/consumer-markets/lifting-the-curtain-on-online-reviews-how-to-stay-on-the-right-side-of-the-law/) (checked 2026-12-02)
-- Privacy Act coverage: [Office of the Privacy Commissioner, your obligations](https://www.privacy.org.nz/responsibilities/your-obligations/) (checked 2026-12-02)
-- IPP 3A: [Ministry of Justice, new privacy principle in force](https://www.justice.govt.nz/about/news-and-media/news/new-privacy-information-principle-in/); [Privacy Amendment Act 2025](https://www.legislation.govt.nz/act/public/2025/53/en/latest/) (checked 2026-12-02)
-- UEMA: [DIA spam FAQs](https://www.dia.govt.nz/Spam-Frequently-Asked-Questions); [Unsolicited Electronic Messages Act 2007](https://legislation.govt.nz/act/public/2007/7/en/latest) (checked 2026-12-02)
-- Medical Council: [Statement on advertising, April 2022 (PDF)](https://www.mcnz.org.nz/assets/standards/21146e764a/Statement-on-advertising.pdf) (checked 2026-12-02)
-- Psychologists Board: [Advertising Statement, Dec 2024 (PDF)](https://psychologistsboard.org.nz/wp-content/uploads/2025/01/NZPB-Advertising-Statement-Dec-2024.pdf) (checked 2026-12-02, via search summary)
-- ASA code: [ASA Therapeutic and Health Advertising Code 2025 (PDF)](https://asa.co.nz/wp-content/uploads/2025/12/ASA-Therapeutic-and-Health-Advertising-Code-2025.pdf); [Bell Gully summary](https://www.bellgully.com/insights/new-therapeutic-and-health-advertising-code-now-applies-to-all-new-zealand-advertisements/) (checked 2026-12-02)
-- Therapeutic Products Act repeal and Medical Products Bill: [Ministry of Health](https://www.health.govt.nz/regulation-legislation/medicines-legislation/regulating-medicines-medical-devices-and-natural-health-products/documents-on-the-medical-products-bill) (checked 2026-12-02)
-- Lawyers' conduct rules: [Conduct and Client Care Rules 2008](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/latest/) (checked 2026-12-02; text not fetched)
-- Address format: [NZ Post addressing standards](https://www.nzpost.co.nz/business/shipping-in-nz/addressing-standards); [NZ Post address layout standards](https://nzpost.co.nz/business/shipping-in-nz/bulk-mail/address-layout-standards) (checked 2026-12-02)
-- NZBN: [NZBN, applying for an NZBN](https://www.nzbn.govt.nz/get-an-nzbn/applying-for-an-nzbn/); [New Zealand Business Number Act 2016](https://legislation.govt.nz/act/public/2016/16/en/latest/) (checked 2026-12-02)
-- Phone numbers: [Telephone numbers in New Zealand (Wikipedia)](https://en.wikipedia.org/wiki/Telephone_numbers_in_New_Zealand) (checked 2026-12-02)
-
-## Open Questions
-
-- What exactly does the Commerce Commission's online reviews infographic say about incentives and removing reviews? The text is only in an image.
-- Confirm the Bachcare fine and year from a Commission source.
-- Does the Dental Council, Physiotherapy Board or another responsible authority ban encouraging third-party reviews in the same way as the Medical Council?
-- Exact Medicines Act sections on testimonials, and the status of the Medical Products Bill.
-- Exact wording of rule 11 of the Lawyers' Conduct and Client Care Rules, and any NZ Law Society guidance on testimonials and reviews.
-- Is Neighbourly still a useful business citation, and is Trade Me Services a meaningful lead source?
-- Is there any data aggregator in New Zealand worth submitting to?
-- How well do BrightLocal and Whitespark cover NZ citation sources?
-- How does Google match Māori place names with and without macrons?

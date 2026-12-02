@@ -338,16 +338,18 @@ The strategy skills were written for the US. When a business is somewhere else (
 
 | Market | File | Status |
 |--------|------|--------|
-| Brazil | [br.md](skills/local-markets/references/br.md) | Draft |
-| United Kingdom | [gb.md](skills/local-markets/references/gb.md) | Draft |
-| Ireland | [ie.md](skills/local-markets/references/ie.md) | Draft |
-| Canada | [ca.md](skills/local-markets/references/ca.md) | Draft |
-| Australia | [au.md](skills/local-markets/references/au.md) | Draft |
-| New Zealand | [nz.md](skills/local-markets/references/nz.md) | Draft |
+| Brazil | [br.md](skills/local-markets/references/br.md) | Reviewed |
+| United Kingdom | [gb.md](skills/local-markets/references/gb.md) | Reviewed |
+| Ireland | [ie.md](skills/local-markets/references/ie.md) | Reviewed |
+| Canada | [ca.md](skills/local-markets/references/ca.md) | Reviewed |
+| Australia | [au.md](skills/local-markets/references/au.md) | Reviewed |
+| New Zealand | [nz.md](skills/local-markets/references/nz.md) | Reviewed |
+| Mexico | [mx.md](skills/local-markets/references/mx.md) | Reviewed |
+| Spain | [es.md](skills/local-markets/references/es.md) | Reviewed |
 
 No file for your country? The agent says so, drops advice that only applies in the US, and offers to start one. Each fact behind spend or compliance has a source, anything unconfirmed is marked, and files are rechecked every one to two months.
 
-**Know your market? Contributions are very welcome.** Copy [the template](skills/local-markets/references/_template.md) and open a PR. Plain-language guides to the skills in other languages go in [`i18n/`](i18n/README.md); the first, Brazilian Portuguese, is in progress from a community contributor.
+**Know your market? Contributions are very welcome.** Copy [the market template](skills/local-markets/references/_template.md) and [the sources template](meta/markets/_template.md), and open a PR. Plain-language guides to the skills in other languages go in [`i18n/`](i18n/README.md); the first, Brazilian Portuguese, is in progress from a community contributor.
 
 ---
 
