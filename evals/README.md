@@ -31,7 +31,7 @@ claude plugin eval . --tag markets
 | `gb-lawyer-lsa` | UK lawyer LSAs confirmed for London only; Google Verified badge |
 | `pt-restaurant-no-file` | No market file: says so, no US-only advice, no LSAs |
 | `us-plumber-lsa-control` | US advice unchanged; `local-markets` not loaded; no money-back guarantee |
-| `br-dentist-portuguese` | Portuguese prompt gets a Portuguese answer with Brazilian rules |
+| `br-dentist-portuguese` | Portuguese prompt: Portuguese answer, CFO rules on prices and before-and-after, LGPD consent for health data |
 
 ## Adding a case
 

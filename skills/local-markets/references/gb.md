@@ -4,16 +4,16 @@
 - **Languages / locales:** en-GB (Welsh, cy-GB, is used by some businesses in Wales)
 - **Last verified:** 2026-12-02
 - **Verified by:** maintainer + AI review
-- **Status:** draft
+- **Status:** reviewed
 
 ## At a Glance
 
 - Google is the main search engine and Google Maps the main local platform, so the strategy skills apply. Bing has about a fifth of desktop searches.
-- **Local Services Ads run in the UK.** They cover home services, plus lawyers and estate agents (launched for the London area in 2023; no wider rollout confirmed). All carry the Google Verified badge, which replaced Google Guaranteed and Google Screened in October 2025.
+- **Local Services Ads run in the UK.** They cover home services, plus lawyers and estate agents. Google launched the legal and estate agent categories for the London area in 2023 and has announced no wider rollout, though its UK page now lists them without naming a region. All carry the Google Verified badge, which replaced Google Guaranteed and Google Screened in October 2025.
 - **Trade platforms matter for home services.** Checkatrade, TrustATrader, Rated People, MyBuilder, Bark and Which? Trusted Traders take the place of Angi, Thumbtack and BBB.
 - **Fake reviews are a banned practice under the DMCC Act 2024** (in force 6 April 2025). The CMA can fine up to 10% of global turnover without going to court. Review gating and hidden incentives are covered.
 - **UK GDPR + PECR** govern review requests and marketing by email, SMS and phone. TPS screening applies to marketing calls.
-- Professions have their own regulators: SRA (solicitors), GMC (doctors), GDC (dentists), CQC (health and care providers). The ASA enforces the CAP Code on all marketing, including your own website and social posts.
+- Professions have their own regulators: SRA (solicitors), GMC (doctors), GDC (dentists), CQC (health and care providers in England; Wales has CIW for care services). The ASA enforces the CAP Code on all marketing, including your own website and social posts.
 - Northern Ireland is part of the UK (+44, BT postcodes, GBP). Do not use the Ireland file for it.
 
 ## Search and Map Platforms
@@ -38,19 +38,15 @@
 ## Paid Local
 
 - **Local Services Ads:** available. The UK is one of 11 countries on Google's LSA list.
-  - **Badge:** Google Verified since 20 October 2025, replacing Google Guaranteed (home services) and Google Screened (professional services). The Google Guarantee money-back program ended. Don't promise customers a guarantee.
+  - **Badge:** Google Verified since 20 October 2025, replacing Google Guaranteed (home services) and Google Screened (professional services). The Google Guarantee money-back program ended; only bookings made before 7 December 2025 could still be claimed. Don't promise customers a guarantee.
   - **Home services:** Google's UK page lists appliance repair, carpentry, carpet cleaning, countertop services, electrical, fencing, flooring, foundations, garage door, general contracting, handyman, home improvement, home inspection, house cleaning, HVAC, junk removal, landscaping, lawn care, moving, pest control, plumbing, pool cleaning and contracting, roofing, siding, snow removal, tree surgeon, water damage, window cleaning and window services.
   - **Professional services:** estate agents and lawyers (insolvency, corporate, contract, criminal, probate, family, immigration, IP, employment, litigation, malpractice, personal injury, property, tax, road traffic, general "lawyer").
-  - **Area:** Google announced legal and estate agency LSAs for the London area in September 2023. No source found confirms a wider rollout, and Google's help page doesn't break categories down by country. Treat lawyers and estate agents as London-only unless Google's eligibility checker accepts the business's postcode.
+  - **Area:** Google announced legal and estate agency LSAs for the London area in September 2023. Google has announced no wider rollout. Its UK LSA page lists estate agents and lawyers without naming a region, and its help page doesn't break categories down by country. Check the business's postcode in Google's LSA sign-up before planning spend outside London.
   - **Verification:** UK checks cover licences where applicable, business registration and insurance. Google asks for UK business registration for professional categories.
 - **Google Ads notes:** budgets and bids in GBP. Call ads and call assets work well for trades. Legal ads for claims management are restricted (see Regulated Professions).
 - **Other paid platforms:**
-  - **Checkatrade:** paid membership for vetted traders (pricing not fully published).
-  - **TrustATrader:** paid membership (unverified: current pricing).
-  - **Rated People:** subscription plus pay per lead (unverified: current pricing).
-  - **MyBuilder:** pays when a homeowner shortlists the trader (unverified: current pricing).
-  - **Bark:** buys leads with credits; each lead can be sold to several providers (unverified: current number).
-  - **Which? Trusted Traders:** assessment fee plus monthly or annual membership; endorsement includes a trading standards assessment.
+  - **Checkatrade, TrustATrader, Rated People, MyBuilder, Bark:** sell memberships or leads to traders. Pricing and lead-sharing rules change often and are not fully published; get current terms before budgeting.
+  - **Which? Trusted Traders:** one-off, non-refundable assessment fee plus a monthly Direct Debit fee based on number of employees; no annual fee. A trading standards professional assesses the business before endorsement.
 
 ## Citations
 
@@ -129,9 +125,9 @@ No equivalent of Data Axle or Neustar/Localeze with US-level reach. The closest 
   - **Email and SMS to companies and LLPs:** allowed without consent, but honour objections.
   - **Live marketing calls:** do not call numbers on the TPS (individuals) or CTPS (companies) unless the person consented to your calls. Screen lists against both.
   - **Automated (recorded) marketing calls:** need specific consent for automated calls.
-  - **Fines:** the Data (Use and Access) Act 2025 raised PECR fines to £17.5 million or 4% of worldwide turnover, whichever is higher.
-- **Review requests:** genuine research is not direct marketing, but a message with any promotional content is. Keep review requests free of offers so they are not treated as marketing (unverified: the ICO does not address review requests directly). Send them only to real customers.
-- WhatsApp is common for customer messages (unverified: share). The same PECR rules apply to marketing over it.
+  - **Fines:** the Data (Use and Access) Act 2025 raised PECR fines to £17.5 million or 4% of worldwide turnover, whichever is higher. The ICO confirmed in June 2026 that it can use these powers.
+  - **Direct messages:** the ICO says the electronic mail rules apply to marketing sent by direct message on social media.
+- **Review requests:** the ICO has no guidance on review requests as such. Its direct marketing guidance says genuine market research and customer service messages are not direct marketing, but a message with any promotional element is, even if that is not its main purpose, and tone and context count. So keep review requests free of offers and promotion, and send them only to real customers.
 
 ## Regulated Professions
 
@@ -139,15 +135,16 @@ The ASA's CAP Code applies to all of them, including a business's own website an
 
 - **Solicitors (England and Wales): SRA.**
   - Code of Conduct paragraph 8.9: no unsolicited approaches to members of the public (in person, by phone, or targeted online) except current or former clients. General advertising is allowed.
-  - SRA Transparency Rules: firms must show their SRA number and the SRA digital badge prominently on the website, and publish price and service information for certain services (unverified: current list of services).
-  - Scotland (Law Society of Scotland) and Northern Ireland (Law Society of Northern Ireland) have their own rules (unverified: detail).
-- **Doctors: GMC.** Good medical practice (2024), paragraphs 88–90: information about services must be factual, verifiable and not misleading, must not exploit patients' vulnerability or lack of medical knowledge, and must declare conflicts of interest. The GMC's own example flags "We will make you beautiful" with before-and-after photos as falling short.
-- **Dentists: GDC** Guidance on advertising. Show the GDC registration number. Websites must list each professional's qualifications and country of qualification. Only dentists on a GDC specialist list may call themselves "Specialist" or use titles like "Orthodontist"; others may say "special interest in" or "practice limited to". DCPs must not use titles such as "Smile specialist".
-- **Health and care providers (England): CQC** Regulation 20A. Display the latest CQC rating at each premises and on the website, with the date and a link to the CQC report, within 21 days of publication. Wales, Scotland and Northern Ireland have different regulators (unverified: equivalent display rules).
+  - SRA Transparency Rules: firms must show their SRA number and the SRA digital badge prominently on the website. Firms that offer these services must publish cost information: residential conveyancing, uncontested probate (estate administration), immigration applications (not asylum), First-tier Tribunal immigration appeals (not asylum), summary-only road traffic offences in the magistrates' court, Employment Tribunal unfair or wrongful dismissal claims (for employees and for employers), debt recovery up to £100,000, and business premises licensing applications.
+  - Scotland: the Law Society of Scotland Practice Rules 2011, rule B3, cover advertising and promotion. Northern Ireland: not yet checked.
+- **Doctors: GMC.** Good medical practice (2024), paragraphs 88–90: keep patient confidentiality in all communications; information must be accurate and not false or misleading, must not leave out relevant information or minimise risks; when advertising or on social media, declare conflicts of interest and do not exploit people's vulnerability or lack of medical knowledge. The GMC's own example flags "We will make you beautiful" with before-and-after photos as falling short.
+- **Dentists: GDC** Guidance on advertising. Show the GDC registration number. Websites must list each professional's qualifications and country of qualification. Only dentists on a GDC specialist list may call themselves "Specialist" or use titles like "Orthodontist"; others may say "special interest in" or "practice limited to". DCPs must not use titles such as "Smile specialist" or "Denture specialist".
+- **Health and care providers (England): CQC** Regulation 20A. Display the latest CQC rating at each premises and on the website, with the date and a link to the CQC report, within 21 days of publication. CQC does not rate primary dental services, so dental practices have no rating to display.
+- **Care services (Wales): CIW.** Since 1 April 2025, care homes and domiciliary support services must display their Care Inspectorate Wales ratings on their website (if they have one) and, for most services, at the premises (Regulated Services (Inspection Ratings) (Wales) Regulations 2025). Scotland and Northern Ireland: not yet checked.
 - **Prescription-only medicines (Botox and other botulinum toxins):** cannot be advertised to the public, including on the clinic's own social media and homepage, in testimonials or with before-and-after images. Do not offer them as prizes or at discounts. Wording like "anti-wrinkle injections" can imply Botox. This affects GBP posts, service names and review replies.
-- **Estate agents:** must belong to an approved redress scheme (The Property Ombudsman or the Property Redress Scheme) (unverified). National Trading Standards material information guidance applies to property listings (unverified: detail).
-- **Financial services:** FCA financial promotion rules apply; show the FCA firm reference number (unverified: exact display requirement).
-- **Claims management:** regulated by the FCA (unverified). Marketing calls for claims management services need the person's consent, even to numbers not on the TPS (ICO).
+- **Estate agents:** anyone doing residential estate agency work in the UK must belong to an approved redress scheme (Estate Agents (Redress Scheme) Order 2008). The approved schemes are The Property Ombudsman and Property Redress. Listings must not leave out material information: since 6 April 2025 this falls under the DMCC Act, enforced by the CMA, and the National Trading Standards Part A/B/C guidance written for the old regulations has been withdrawn.
+- **Financial services:** FCA rules require financial promotions to be clear, fair and not misleading in all media.
+- **Claims management:** regulated by the FCA since 1 April 2019; its promotions fall under the FCA's CMCOB rules. Marketing calls for claims management services need the person's consent, even to numbers not on the TPS (ICO).
 
 ## Addresses, Phones and Business IDs
 
@@ -180,41 +177,14 @@ The ASA's CAP Code applies to all of them, including a business's own website an
 
 | Skill | Adjustment |
 |-------|------------|
-| `lsa-ads` | Use, with UK categories. Lawyers and estate agents: London only unless the eligibility checker accepts the postcode. Badge is Google Verified. Replace US licence and insurance checks with UK business registration, licence where applicable and insurance. |
+| `lsa-ads` | Use, with UK categories. Lawyers and estate agents: launched for London only; check the postcode in Google's sign-up before planning spend elsewhere. Badge is Google Verified. Replace US licence and insurance checks with UK business registration, licence where applicable and insurance. |
 | `local-citations` | Replace US tiers with the lists above. Skip Data Axle, Neustar/Localeze, BBB, Angi, Thumbtack, Yellow Pages (US). Add Yell, Thomson Local, Scoot, 118 Information, BT Phone Book, FreeIndex and trade platforms. |
 | `review-management` | Add Trustpilot and trade platforms to monitoring. Apply DMCC Act and CMA208: no gating, no hidden incentives, no conditional refunds. Replace HIPAA with UK GDPR and professional confidentiality. Drop BBB. |
 | `gbp-optimization` | Do not use registered-office or virtual-office addresses. Use UK category names. |
 | `gbp-posts` | Apply CAP Code and profession rules; never mention Botox or other prescription-only medicines. |
 | `bing-places` | Do not skip. About 21% of desktop searches. |
 | `local-search-ads`, `local-ppc-ads` | Budgets in GBP. Check ASA/CAP rules for health, legal and financial ads. |
-| `local-landing-pages`, `service-area-seo` | Use towns and postcode districts for service areas. Show legal disclosures (company number, registered office) and, for regulated firms, SRA badge, GDC numbers or CQC rating. |
+| `local-landing-pages`, `service-area-seo` | Use towns and postcode districts for service areas. Show legal disclosures (company number, registered office) and, for regulated firms, SRA badge, GDC numbers, CQC rating (England) or CIW rating (Wales care services). |
 | `local-schema` | `addressCountry: "GB"`, `postalCode` with the space (`LS6 2AA`), `telephone` with `+44` and no leading 0. |
 | `local-keyword-research` | Follow "Keyword Research Notes" above. |
-| `local-link-building` | Replace US chambers and BBB with local chambers of commerce, FSB membership and trade bodies (Gas Safe, NICEIC) (unverified: link value). |
-
-## Sources
-
-- Search engine share: [Statcounter UK, all platforms](https://gs.statcounter.com/search-engine-market-share/all/united-kingdom); [Statcounter UK, desktop](https://gs.statcounter.com/search-engine-market-share/desktop/united-kingdom) (checked 2026-12-02)
-- LSA: [Google UK Local Services Ads page](https://business.google.com/uk/ad-solutions/local-service-ads/); [Google blog, London legal and estate agents, Sept 2023](https://blog.google/products/ads-commerce/a-new-way-for-legal-firms-and-estate-agents-to-reach-more-customers/); [Google LSA help](https://support.google.com/localservices/answer/6224841); [BrightLocal LSA guide](https://www.brightlocal.com/learn/google-local-services-ads/); [About Google Verified badge](https://support.google.com/localservices/answer/16498018) (checked 2026-12-02)
-- Fake reviews: [CMA208 Fake reviews guidance](https://www.gov.uk/government/publications/fake-reviews-cma208); [CMA press release, new regime in force](https://www.gov.uk/government/news/cma-to-boost-consumer-and-business-confidence-as-new-consumer-protection-regime-comes-into-force); [CMA, 5 businesses investigated over reviews](https://www.gov.uk/government/news/fake-and-misleading-reviews-5-businesses-under-cma-investigation); [Linklaters summary](https://www.linklaters.com/en/insights/blogs/linkingcompetition/2025/may/consumer-deep-dive_fake-reviews) (checked 2026-12-02)
-- CAP Code Section 3: [ASA, CAP Code misleading advertising](https://www.asa.org.uk/type/non_broadcast/code_section/03.html) (checked 2026-12-02)
-- Botox advertising: [ASA, Botox and non-surgical cosmetic interventions](https://www.asa.org.uk/advice-and-resources/cap-bitesize/rules-for-advertising-botox.html); [ASA Botox FAQs](https://www.asa.org.uk/news/botox-frequently-asked-questions-faqs.html) (checked 2026-12-02)
-- PECR: [ICO, electronic mail marketing](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/); [ICO, telephone marketing](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/telephone-marketing/); [DSIT factsheet, DUAA and PECR](https://www.gov.uk/government/publications/data-use-and-access-act-2025-factsheets/data-use-and-access-act-factsheet-pec-regulations); [ICO, DUAA overview](https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations) (checked 2026-12-02)
-- SRA: [Unsolicited approaches guidance](https://www.sra.org.uk/solicitors/guidance/unsolicited-approaches-advertising/); [Transparency Rules](https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/) (checked 2026-12-02)
-- GMC: [Good medical practice 2024, Domain 4](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-4-trust-and-professionalism); [GMP in action case study](https://www.gmc-uk.org/gmpinaction/case-studies/mrs-melville/scenario-02/) (checked 2026-12-02)
-- GDC: [Guidance on advertising](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/gdc-guidance-for-dental-professionals/guidance-on-advertising) (checked 2026-12-02)
-- CQC: [Regulation 20A](https://www.cqc.org.uk/guidance-regulation/providers/regulations-service-providers-and-managers/health-social-care-act/regulation-20a); [How providers must display ratings](https://www.cqc.org.uk/cqc-ratings-and-promotional-graphics/how-providers-must-display-ratings) (checked 2026-12-02)
-- Trading disclosures: [SI 2015/17](https://www.legislation.gov.uk/uksi/2015/17) (checked 2026-12-02)
-- Citation sources: [Whitespark UK list](https://whitespark.ca/top-local-citation-sources-by-country/united-kingdom/); [BrightLocal UK list (updated Oct 2024)](https://www.brightlocal.com/resources/top-citation-sites/location/uk/) (checked 2026-12-02)
-- Trade platforms: [Which? Trusted Traders for traders](https://for-traders.which.co.uk/); [Whito, UK trade directory costs](https://whito.co.uk/trades/research/uk-trade-directory-costs/) (checked 2026-12-02)
-
-## Open Questions
-
-- Are legal and estate agent LSAs still limited to London? Check the eligibility tool with a non-London postcode.
-- Does a plain review request (no offer) count as direct marketing under PECR? The ICO has no specific guidance found.
-- Does Scoot still syndicate to partner sites, and who owns it? Is Central Index still active?
-- Current pricing and lead-sharing rules for Checkatrade, TrustATrader, Rated People, MyBuilder and Bark.
-- Which SRA Transparency Rules services require published prices today?
-- Equivalents of CQC Regulation 20A in Wales (HIW/CIW), Scotland (Care Inspectorate/HIS) and Northern Ireland (RQIA).
-- Does lsa-spy-tool cover UK markets?
-- Estate agent redress scheme and material information rules: confirm and cite.
+| `local-link-building` | Replace US chambers and BBB with local chambers of commerce, FSB membership and trade bodies (Gas Safe, NICEIC). |

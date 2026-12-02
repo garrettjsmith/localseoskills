@@ -42,7 +42,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | local-seo-audit | 1.1.0 |
 | lsa-ads | 1.1.0 |
 | multi-location-seo | 1.0.0 |
-| review-management | 1.2.0 |
+| review-management | 1.2.1 |
 | service-area-seo | 1.0.0 |
 
 ## Tool Skills (12)

@@ -9,12 +9,15 @@ Rules:
   Put local terms in their own language next to the English
   (e.g. "Reclame Aqui (complaints site)").
 - Facts only. Strategy that works everywhere belongs in the strategy skills.
-- Every fact that drives money or compliance needs a source in "Sources".
+- Every fact that drives money or compliance needs a source, listed in the
+  maintainer file meta/markets/{code}.md (copy meta/markets/_template.md).
+  Sources and open questions live there, not here: this file ships to
+  agents and holds facts only.
 - Mark anything you could not confirm with "(unverified)". Agents treat
   unverified items as hints, not facts.
 - Status "reviewed" requires every fact in At a Glance, Paid Local,
   Reviews > Rules, Privacy and Outreach Law, Regulated Professions and
-  Skill Adjustments to be sourced, with no "(unverified)" left in those
+  Skill Adjustments to be sourced in meta/markets/{code}.md, with no "(unverified)" left in those
   sections. See AGENTS.md > Market Files.
 - Keep the section headings exactly as written. Agents look for them by name.
   If a section does not apply, write "No differences from the US." rather
@@ -107,11 +110,3 @@ skip, replace or add. Skills not listed apply as written. -->
 
 | Skill | Adjustment |
 |-------|------------|
-
-## Sources
-
-<!-- Links behind the facts above, with the date you checked them. -->
-
-## Open Questions
-
-<!-- What a maintainer should confirm on the next review. -->

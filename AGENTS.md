@@ -28,7 +28,8 @@ localseoskills/
 │   ├── README.md                    # Translation spec (human-facing, not installed)
 │   └── {locale}/                    # e.g. pt-BR/ — guides/, use-cases.md, timelines/
 ├── meta/
-│   └── lessons.md                   # Living record of observed pattern changes
+│   ├── lessons.md
+│   └── markets/                     # Sources + open questions per market (maintainers only, not shipped)                   # Living record of observed pattern changes
 ├── skills/
 │   ├── brief/SKILL.md               # Meta skill — session state + first run setup
 │   │
@@ -329,10 +330,11 @@ Two layers, kept separate on purpose:
 
 - Name: ISO 3166-1 alpha-2 code, lowercase (`br.md`, `gb.md`, `de.md`). Files starting with `_` are templates, not markets.
 - Copy `references/_template.md`. Keep every section heading, since agents look for them by name. Write "No differences from the US." for sections that don't apply.
+- **Sources and open questions go in `meta/markets/{code}.md`** (copy `meta/markets/_template.md`), not in the market file. The market file ships to agents and holds facts only, like every other skill; the meta file is for maintainers and the monthly review.
 - Facts only. If something is true in every market, it belongs in a strategy skill.
 - Every fact that drives spend or compliance has a source. Anything not confirmed is marked "(unverified)".
 - Header fields `Last verified`, `Verified by` and `Status` (`draft` or `reviewed`) are required.
-- **`reviewed` means:** every fact in "At a Glance", "Paid Local", "Reviews → Rules", "Privacy and Outreach Law", "Regulated Professions" and "Skill Adjustments" has a source in "Sources", a primary one (regulator, statute, Google) where it exists, checked within the last 6 months. None of those sections contains "(unverified)": a claim that can't be confirmed is removed or moved to "Open Questions". Lower-stakes details (a directory's weight, pricing, tool coverage) may keep "(unverified)" if still useful. Anything short of that stays `draft`.
+- **`reviewed` means:** every fact in "At a Glance", "Paid Local", "Reviews → Rules", "Privacy and Outreach Law", "Regulated Professions" and "Skill Adjustments" has a source in `meta/markets/{code}.md`, a primary one (regulator, statute, Google) where it exists, checked within the last 6 months. None of those sections contains "(unverified)": a claim that can't be confirmed is removed from the market file and listed under "Open Questions" in the meta file. Lower-stakes details (a directory's weight, pricing, tool coverage) may keep "(unverified)" if still useful. Anything short of that stays `draft`.
 - Under 300 lines.
 - Add the market to the "Available Markets" table in `skills/local-markets/SKILL.md` and bump that skill's version.
 
@@ -343,7 +345,7 @@ See [`i18n/README.md`](i18n/README.md). Each guide records the `skill_version` i
 ### Review Cadence
 
 Every one to two months, a maintainer runs an AI-assisted review:
-1. For each market file: recheck sourced facts (search share, LSA availability, laws), resolve "Open Questions" where possible, update `Last verified`.
+1. For each market: recheck the sources in `meta/markets/{code}.md` (search share, LSA availability, laws), resolve its "Open Questions" where possible, fix the market file, and update `Last verified` in both files.
 2. For each locale in `i18n/`: list guides whose `skill_version` is behind `VERSIONS.md`, update them, set `last_reviewed`.
 3. Any market file not verified in 6 months: the agent warns users (built into `local-markets`).
 

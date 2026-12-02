@@ -4,16 +4,16 @@
 - **Languages / locales:** en-CA, fr-CA
 - **Last verified:** 2026-12-02
 - **Verified by:** maintainer + AI review
-- **Status:** draft
+- **Status:** reviewed
 
 ## At a Glance
 
 - Google is the main search engine and Google Maps the main local platform, so the strategy skills mostly apply as written. Bing has a larger share than in many markets, especially on desktop.
-- **Local Services Ads run in Canada**, but for fewer categories than in the US, mostly home services. Check eligibility for the exact city and category before planning.
+- **Local Services Ads run in Canada**, but only for 17 home-service categories (Google's Canada requirements page). No health, legal or other professional categories. Check eligibility for the exact city and category before planning.
 - **Quebec is a French-language market by law.** The Charter of the French Language (amended by Bill 96 / Law 14) governs business names, signage, advertising and websites for Quebec businesses. Plan fr-CA content, not just translated en-CA.
-- **CASL** (Canada's anti-spam law) replaces CAN-SPAM and TCPA thinking. Email and SMS review requests need consent, sender identification and an unsubscribe option.
+- **CASL** (Canada's anti-spam law) replaces CAN-SPAM thinking. Treat email and SMS review requests as commercial electronic messages: consent, sender identification and an unsubscribe option.
 - **Fake and undisclosed reviews are a Competition Act issue**, enforced by the Competition Bureau, not the FTC.
-- Health professions are regulated by provincial colleges. In Ontario, physicians and dentists may not use testimonials in advertising, which limits how they can ask for and show reviews.
+- Health professions are regulated by provincial colleges. In Ontario, physicians and dentists may not use testimonials in advertising, which limits how they can show reviews.
 
 ## Search and Map Platforms
 
@@ -24,24 +24,25 @@
 | Yahoo, DuckDuckGo | Minor | About 2.4% and 1.6% across platforms (Statcounter, Nov 2026). |
 | Apple Maps | iPhone users | Core citation, as in the US. |
 | Yelp (yelp.ca) | Reviews and discovery | Present and a top citation source, mostly for restaurants and urban services (unverified: usage relative to the US). |
-| HomeStars | Home services marketplace and reviews | Canada's main home-services review platform; part of Angi Inc. |
+| HomeStars | Home services marketplace and reviews | Canada's main home-services review platform (unverified: current ownership and reach). |
 
 ## Google Business Profile
 
 - Verification methods, features and suspension triggers: no differences from the US known.
-- **Business name in Quebec:** a Quebec enterprise name must be in French; a version in another language may be added (Registraire des entreprises). Use the name actually shown on the storefront and in the registry. Do not add the other-language version to the GBP name unless it is on the signage (unverified: how Google treats bilingual names).
+- **Business name in Quebec:** a Quebec enterprise name must be in French, and any other name used in Quebec must be declared in the enterprise register (Québec.ca). Use the name actually shown on the storefront and in the registry. Do not add an other-language version to the GBP name unless it is on the signage (unverified: how Google treats bilingual names).
 - **Language of the profile:** categories and attributes appear in French in a fr-CA interface. Map them to the English names when following other skills. Write the description and posts in French for Quebec businesses.
-- **Address:** use the Canada Post format (see "Addresses, Phones and Business IDs"). Google Maps shows some addresses in both languages (unverified).
+- **Address:** use the Canada Post format (see "Addresses, Phones and Business IDs").
 - **Service-area businesses:** service areas can be set by city or region as in the US.
 
 ## Paid Local
 
-- **Local Services Ads:** available. Google lists Canada among LSA countries. Categories are mainly home services. A 2026 third-party guide lists: appliance repair, carpet and upholstery cleaning, electricians, garage door, house cleaning, HVAC, junk removal, lawn care, locksmiths, movers, pest control, plumbers, roofing, tree services, water damage, window cleaning and window repair (unverified against Google's own Canada list). No source confirms lawyers, dentists or other professional and health categories in Canada (unverified). Coverage may be narrower outside large metros (unverified), and Quebec coverage is unclear (see Open Questions).
-  - **Verification:** business, owner and staff background checks; liability insurance; and provincial licences where the law requires them (for example ESA electricians, TSSA gas/HVAC and Skilled Trades Ontario plumbers in Ontario; RBQ licence for contractors in Quebec). Expect about 3–4 weeks.
-  - **Badge:** Google replaced Google Guaranteed, Google Screened and License Verified with a single "Google Verified" badge on 20 October 2025, and ended the money-back guarantee. Do not promise customers a Google Guarantee.
-  - **Migration:** Google is moving LSA campaigns into Google Ads and adding categories, starting with US advertisers in 2026; non-US accounts are reported to follow in 2027 (unverified).
-- **Google Ads notes:** budgets and bids in CAD. Target French-language users in Quebec with French ads; advertising aimed at Quebec must comply with the Charter of the French Language (see Reviews and Regulated Professions for content limits).
-- **Other paid platforms:** HomeStars (paid memberships for home-service pros) (unverified: pricing model); Houzz (houzz.ca) for renovation and design; Yelp Ads.
+- **Local Services Ads:** available in Canada. Google's Canada requirements page lists 17 categories, all home services: appliance repair, carpet and upholstery cleaning, electrician, garage door, house cleaning, HVAC, junk removal, lawn care, locksmith, moving, pest control, plumber, roofing, tree service, water damage, window cleaning and window repair. No lawyer, real estate, health or other professional categories. Availability still varies by area: use Google's eligibility check. Quebec and French-language coverage is not stated by Google.
+  - **Verification:** business and owner background checks; extra service-professional checks for electricians, garage door, HVAC, locksmiths and plumbers (Advanced Verification for garage door and locksmiths); general and professional liability insurance; business and owner licences at province or country level where the law requires them (for example an ESA electrical contractor licence in Ontario, an RBQ licence for Quebec contractors). Google says about 3–4 weeks.
+  - **Badge:** Google replaced Google Guaranteed, Google Screened and License Verified with a single "Google Verified" badge in 2025 and discontinued the Money Back Guarantee (claims for services booked before 7 December 2025 only). Do not promise customers a Google Guarantee.
+  - **Reviews and bookings:** "Ask for reviews", booking tracking and lead credits are listed as US and Canada only.
+  - **Migration:** LSA is moving into Google Ads (Performance Max with pay-per-lead goals). Google's timeline puts non-US accounts, including Canada, in 2027.
+- **Google Ads notes:** budgets and bids in CAD. Advertising aimed at Quebec must be available in French under the Charter of the French Language; run French ads for Quebec audiences (see Regulated Professions for content limits).
+- **Other paid platforms:** HomeStars, Houzz (houzz.ca) and Yelp are possible add-ons; their Canadian ad products and pricing were not checked.
 
 ## Citations
 
@@ -84,37 +85,33 @@ From Whitespark's Canada list, in rank order:
 
 ### Rules
 
-- **Google policy** applies as everywhere: no incentives for reviews and no review gating.
-- **Competition Act** (federal), enforced by the Competition Bureau. False or misleading representations, including fake reviews and reviews that create a false impression, are prohibited (civil s. 74.01, criminal s. 52). The Bureau warned in January 2024 that anyone who writes or allows such reviews may be liable, and that employees must disclose their connection to the business when reviewing it, or not post.
-- **Enforcement:** Bell Canada paid a $1.25 million penalty in 2015 after employees posted undisclosed positive app reviews. After the 2024 amendments (Bill C-59), penalties can reach 3 times the benefit or, if that cannot be determined, 3% of annual worldwide gross revenues. Private parties can apply to the Competition Tribunal over deceptive marketing from 20 June 2025.
-- **Incentives:** a reward for a review is a material connection that should be disclosed under the Bureau's approach (unverified as a stated Bureau rule). Follow Google policy and do not incentivize.
-- **Responding to reviews:** health professionals must not disclose patient information in replies (PIPEDA / provincial health privacy law; see below).
-- **Quebec:** the provincial Consumer Protection Act also bans misleading representations (unverified: any review-specific rule).
+- **Google policy** applies as everywhere: no incentives (payment, discounts, free goods or services) for posting a review or removing a negative one; no discouraging negative reviews or selectively soliciting positive ones (review gating); no requiring or pressuring customers to review while on the premises.
+- **Competition Act** (federal), enforced by the Competition Bureau. False or misleading representations to promote a product or business are prohibited (civil s. 74.01, criminal s. 52). The Bureau warned in January 2024 that anyone who writes or allows reviews that give a false or misleading impression could be liable, and that employees must disclose their connection to the business when reviewing it or a competitor, even when giving an honest opinion; if the disclosure cannot be clearly shown with the review or star rating, they should not post.
+- **Enforcement:** Bell Canada paid a $1.25 million penalty in 2015 after employees were encouraged to post undisclosed positive app reviews. The maximum penalty for a corporation is now the greater of $10 million ($15 million for a repeat order) and 3 times the benefit from the conduct or, if that cannot be determined, 3% of annual worldwide gross revenues. Private parties can now seek leave from the Competition Tribunal to bring deceptive-marketing cases (s. 103.1).
+- **Incentives and gating:** no Bureau guidance specific to incentivized reviews or review gating was found. Follow Google policy: do not incentivize and do not gate.
+- **Responding to reviews:** do not confirm that a reviewer is a patient or client, or reveal any details. Clinics' patient data is covered by provincial health privacy laws (e.g. Ontario PHIPA) and other businesses' customer data by PIPEDA or provincial equivalents (see below).
 
 ## Privacy and Outreach Law
 
-- **CASL** (Canada's Anti-Spam Legislation), enforced by the CRTC. Applies to commercial electronic messages (email, SMS, instant messages) sent to or from Canada.
-  - **Consent:** express consent (no expiry until withdrawn) or implied consent. Implied consent from an existing business relationship lasts 2 years after a purchase, or 6 months after an inquiry.
-  - **Every message** must identify the sender (name, mailing address, and a phone, email or web contact) and include a working unsubscribe that is honoured within 10 business days.
-  - **Review requests:** a request that also promotes the business is a commercial message. Whether a pure review request counts is not settled (unverified). Treat it as one: send to customers who bought within 2 years, include ID and unsubscribe, and keep consent records.
+- **CASL** (Canada's Anti-Spam Legislation), enforced by the CRTC. Applies to commercial electronic messages (email, SMS, instant messages): messages that, by their content, links or contact details, could reasonably be seen as encouraging participation in a commercial activity.
+  - **Consent:** express or implied. Implied consent from an existing business relationship lasts 2 years after a purchase or lease, or 6 months after an inquiry or application.
+  - **Every message** must identify the sender (business name, mailing address, and a phone number, email or web address) and include an unsubscribe mechanism. Unsubscribes must take effect within 10 business days.
+  - **Review requests:** a request that also promotes the business is a commercial message. No CRTC guidance on pure review requests was found. Treat them as commercial messages: send to customers who bought within 2 years (or with express consent), include ID and unsubscribe, and keep consent records.
   - **Penalties:** up to $10 million per violation for a business and $1 million for an individual.
-- **PIPEDA** (federal private-sector privacy law), enforced by the Privacy Commissioner. Using a customer's contact details for a review request needs consent appropriate to the purpose. A replacement bill, C-36 (Protecting Privacy and Consumer Data Act), was tabled on 15 June 2026 and is not yet law.
-- **Quebec Law 25** (Act respecting the protection of personal information in the private sector), enforced by the Commission d'accès à l'information. Requires clear, separate consent; marketing messages must identify the business and offer a way to withdraw consent. Penalties up to $10 million or 2% of worldwide turnover (administrative) and $25 million or 4% (penal).
-- **Alberta and BC** have their own private-sector privacy laws (PIPA) (unverified: any outreach-specific difference).
-- **Health information:** Ontario PHIPA and similar provincial laws govern patient data held by clinics, including use of patient contact details for review requests (unverified: specific guidance on review requests).
-- **Calls:** the National Do Not Call List (CRTC) applies to telemarketing calls (unverified: applies to calls to existing customers within the exemption period).
+- **PIPEDA** (federal private-sector privacy law), enforced by the Office of the Privacy Commissioner. Using a customer's contact details needs consent appropriate to the purpose. A replacement bill, C-36 (Protecting Privacy and Consumer Data Act), was introduced on 15 June 2026 and is at second reading; it is not law.
+- **Alberta, BC and Quebec** have their own private-sector privacy laws, deemed substantially similar to PIPEDA. Ontario (PHIPA), New Brunswick, Newfoundland and Labrador, and Nova Scotia have health information laws deemed substantially similar.
+- **Quebec Law 25** (amending the Act respecting the protection of personal information in the private sector), enforced by the Commission d'accès à l'information. Consent must be clear, for specific purposes, and asked for separately from other information. A business that uses personal information for commercial prospection must identify itself and tell the person they can withdraw consent (s. 22). Penalties up to $10 million or 2% of worldwide turnover (administrative) and $25 million or 4% (penal).
+- **Calls:** telemarketing calls must respect the National Do Not Call List. Calls to customers who bought, leased or rented in the last 18 months, or inquired in the last 6 months, are exempt, but every telemarketer must keep an internal do-not-call list (requests actioned within 14 days, kept 3 years).
 
 ## Regulated Professions
 
-Each province regulates professions separately. The rules below are Ontario examples; check the regulator in the business's province before writing promotional copy, review responses or review requests.
+Each province regulates professions separately. The rules below are Ontario and Quebec examples; check the regulator in the business's province before writing promotional copy, review responses or review requests.
 
-- **Physicians (Ontario):** CPSO Advertising policy (approved December 2020). The regulation bars testimonials in advertising. CPSO advice says linking to reviews in advertising, directing patients to post on rating sites, posting under other names, or paying to remove negative reviews may breach the ban. Before-and-after photos are restricted.
-- **Dentists (Ontario):** RCDSO, under O. Reg. 853/93 (Dentistry Act). Advertising must not include testimonials or statements verifiable only by personal feelings, superlatives or comparisons ("state of the art", "best"), incentive programs (giveaways, contests, free services), or expectations of favourable results. Ads that name a procedure must say whether the dentist is a general practitioner or specialist.
-- **Other Ontario health colleges** (physiotherapy, psychotherapy, chiropractic, denturists and others) have similar testimonial limits (unverified: per college).
-- **Lawyers (Ontario):** Law Society of Ontario Rules of Professional Conduct. Rule 4.2-1: marketing must be demonstrably true, accurate and verifiable, and not misleading. Commentary: testimonials with emotional appeals may breach the rule; "best", "#1" and similar superlatives, and paid or non-bona-fide awards, are not allowed. Rule 4.2-1.1: marketing must state that the person is licensed as a lawyer. Rule 4.3-1: no "specialist" claims unless certified by the Law Society. Other provinces follow the FLSC Model Code with local variations.
-- **Quebec professions** (Collège des médecins, Ordre des dentistes, Barreau du Québec) have their own codes of ethics on advertising (unverified: testimonial rules).
-- **Contractors (Quebec):** RBQ licence holders must show their licence number in advertising (unverified).
-- **Real estate:** provincial regulators (e.g. RECO in Ontario) set advertising rules, including showing the brokerage name (unverified).
+- **Physicians (Ontario):** CPSO replaced its policies with "Professional Obligations" documents in November 2026. Under "Advertising Responsibly" (Practice Management): advertising must be accurate, factual and verifiable; it must not be false, misleading, exaggerated, comparative or contain a testimonial (also barred by O. Reg. 114/94). Before-and-after photos or videos only for accurate, educational information and with the patient's express consent.
+- **Dentists (Ontario):** RCDSO, under O. Reg. 853/93 (Dentistry Act). Advertising must not include testimonials or statements verifiable only by personal feelings, superlatives or comparisons ("state of the art", "best"), incentive programs (giveaways, contests, free services), or anything likely to create expectations of favourable results. Ads must say whether the dentist is a general practitioner or a specialist, and in which specialty.
+- **Lawyers (Ontario):** Law Society of Ontario Rules of Professional Conduct. Rule 4.2-1: marketing must be demonstrably true, accurate and verifiable, and not misleading. Commentary: suggesting superiority to other lawyers or using testimonials with emotional appeals may breach the rule; awards and rankings, including titles like "best", "super" and "#1", must be bona fide and not paid for. Rule 4.2-1.1: marketing must state that the person is licensed as a lawyer. Rule 4.3-1: no "specialist" claims unless certified by the Law Society. Other provinces' law societies have their own codes.
+- **Contractors (Quebec):** RBQ licence holders must show their licence number, as "RBQ licence: XXXX-XXXX-XX", on all advertising, including websites, social media and business cards, and on estimates, contracts and invoices. Directory listings that describe services need it; a bare name, address and phone listing does not. Members of the CMEQ (electricians) and CMMTQ (pipe mechanics) are exempt from showing it in advertising, as are contractors domiciled outside Quebec. The Quebec government flag and the RBQ logo may not be used.
+- **Real estate (Ontario):** RECO, under the Trust in Real Estate Services Act, 2002. All advertising, including websites and social media profiles, must clearly and prominently show the brokerage name as registered with RECO; agents must use their registered names (no nicknames or short forms). Photos and names of buyers need their written consent. Awards must show their source and date.
 
 ## Addresses, Phones and Business IDs
 
@@ -149,51 +146,15 @@ Each province regulates professions separately. The rules below are Ontario exam
 
 | Skill | Adjustment |
 |-------|------------|
-| `lsa-ads` | Apply, but check eligibility first: Canadian categories are mostly home services. Licences are provincial (ESA, TSSA, RBQ etc.), not state. Use "Google Verified", not "Google Guaranteed". |
+| `lsa-ads` | Apply only to the 17 Canadian home-service categories; check eligibility first. Licences are provincial (e.g. ESA in Ontario, RBQ in Quebec), not state. Use "Google Verified", not "Google Guaranteed". Migration to Google Ads is due in 2027 for Canada. |
 | `local-citations` | Replace Tier 2 with Data Axle Canada and Foursquare; skip Neustar/Localeze. Replace Tier 3 with YellowPages.ca, 411.ca, n49, Cylex, Hotfrog and the other "Core Directories" above. Skip YP.com, Superpages, Manta, Citysearch, Angi, Thumbtack. Use "Industry Directories" above for Tier 4. |
-| `review-management` | Replace FTC references with the Competition Act. Send email/SMS asks under CASL (consent, ID, unsubscribe). Add HomeStars and RateMDs. For health clients, check college rules: Ontario doctors and dentists must not direct patients to rating sites or use reviews in ads. |
+| `review-management` | Replace FTC references with the Competition Act. Send email/SMS asks under CASL (consent, ID, unsubscribe). Add HomeStars and RateMDs. For health clients, check college rules: Ontario doctors and dentists must not use testimonials (including patient reviews) in advertising. |
 | `gbp-optimization` | For Quebec, use the French registered name and write the profile in French. Use Canada Post address format. |
-| `gbp-posts` | Write posts in French for Quebec. Apply regulated-profession rules (no testimonials, superlatives or incentives for Ontario dentists and doctors). |
+| `gbp-posts` | Write posts in French for Quebec. Apply regulated-profession rules: no testimonials or comparative claims for Ontario doctors and dentists; no superlatives or incentive offers for Ontario dentists; RBQ number on Quebec contractor promotions. |
 | `bing-places` | Do not skip. Bing has about 10% of searches overall and about 19% on desktop. |
-| `local-landing-pages` | For Quebec businesses, French pages are required by law; build separate fr-CA pages with hreflang, not machine translations. |
+| `local-landing-pages` | For businesses in Quebec, the website must be available in French; build separate fr-CA pages with hreflang, not machine translations. |
 | `local-schema` | `addressCountry: "CA"`, `addressRegion` two-letter province, `postalCode` as `A1A 1A1`, `telephone` with `+1`. Add `inLanguage` on fr-CA pages. |
 | `local-search-ads`, `local-ppc-ads` | Budgets in CAD. Run French ads for Quebec audiences. Apply profession advertising rules to ad copy. |
 | `local-keyword-research` | Research en-CA and fr-CA separately; see "Keyword Research Notes". |
 | `local-link-building` | Use Canadian sources: chambers, municipal and provincial associations. Skip US state-level sources. |
 | `lsa-spy-tool` | Check Canadian coverage before relying on it. |
-
-## Sources
-
-- Search engine share: [Statcounter, Canada, all platforms](https://gs.statcounter.com/search-engine-market-share/all/canada); [Statcounter, Canada, desktop](https://gs.statcounter.com/search-engine-market-share/desktop/canada) (checked 2026-12-02)
-- LSA countries: [Google Local Services Ads help](https://support.google.com/localservices/answer/6224841) (checked 2026-12-02)
-- LSA Canada categories and verification: [Little Dragon, Google Local Service Ads in Canada (Nov 2026)](https://littledragon.ca/google-local-service-ads-canada/) (checked 2026-12-02)
-- Google Verified badge: [Google blog, Aug 2025](https://blog.google/products/ads-commerce/google-verified-august-2025/); [About Google Verified badge](https://support.google.com/localservices/answer/16498018) (checked 2026-12-02)
-- LSA migration: [Search Engine Land](https://searchengineland.com/google-expands-local-services-ads-categories-ahead-of-migration-485695) (checked 2026-12-02; page not readable, summary only)
-- Citations: [Whitespark, top citation sources, Canada](https://whitespark.ca/top-local-citation-sources-by-country/canada/); [Data Axle Canada](https://data-axle.com/what-we-do/data-axle-canada); [BrightLocal, aggregators (2022)](https://www.brightlocal.com/blog/new-local-data-aggregators-gps-network-yp-network) (checked 2026-12-02)
-- HomeStars: [HomeStars about](https://homestars.com/about) (checked 2026-12-02)
-- Competition Bureau on reviews: [Online reviews posted by employees (Jan 2024)](https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html); [Bell Canada penalty (2015)](https://www.competitionbureau.gc.ca/eic/site/cb-bc.nsf/eng/03992.html) (checked 2026-12-02)
-- Competition Act amendments: [McMillan, guide to Competition Act changes](https://mcmillan.ca/insights/transformative-change-your-guide-to-canadas-breathtaking-competition-act-changes/); [Osler, the amended Competition Act](https://www.osler.com/wp-content/uploads/2024/07/The-amended-Canadian-Competition-Act_v5.pdf) (checked 2026-12-02)
-- CASL: [ISED, CASL guidance](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en/node/7); [CRTC implied consent guidance](https://crtc.gc.ca/eng/com500/guide.htm); [Fight Spam, penalties](https://www.fightspam.gc.ca/eic/site/030.nsf/eng/00013.html); [CRTC enforcement update, Mar 2026](https://crtc.gc.ca/eng/internet/pub/20260331.htm) (checked 2026-12-02)
-- Federal privacy reform: [DLA Piper, Bill C-36 (June 2026)](https://www.dlapiper.com/en/insights/publications/2026/06/canada-tables-bill-c36-the-protecting-privacy-and-consumer-data-act) (checked 2026-12-02)
-- Quebec Law 25: [Osler, Law 25 enforcement scheme](https://www.osler.com/en/insights/updates/law-25-a-new-enforcement-scheme-for-protection-of-personal-information-in-the-private-sector-in-que/) (checked 2026-12-02)
-- Quebec French language: [DLA Piper, Quebec's language laws changed (June 2025)](https://www.dlapiper.com/en/insights/publications/2025/06/quebecs-language-laws-changed-this-week); [McCarthy, Bill 96 misconceptions](https://www.mccarthy.ca/en/insights/blogs/consumer-markets-perspectives/french-language-requirements-bill-96-and-june-1-2025-common-misconceptions); [Québec, enterprise name rules](https://www.quebec.ca/en/businesses-and-self-employed-workers/start-entreprise/choose-entreprise-name/definition-rules) (checked 2026-12-02)
-- CPSO: [Advertising policy](https://cpso.on.ca/Physicians/Policies-Guidance/Policies/Advertising) (checked 2026-12-02; advice page summary via search, not read directly)
-- RCDSO: [Practice Advisory, Professional Advertising](https://cdn.agilitycms.com/rcdso/pdf/practice-advisories/RCDSO_Practice_Advisory_Professional_Advertising.pdf) (checked 2026-12-02)
-- Law Society of Ontario: [Rules of Professional Conduct, Chapter 4](https://lso.ca/about-lso/legislation-and-rules/rules-of-professional-conduct/chapter-4) (checked 2026-12-02)
-- Addresses: [Canada Post, civic address](https://www.canadapost-postescanada.ca/cpc/en/support/articles/addressing-guidelines/civic-address.page); [Canada Post, addressing mail accurately](https://origin-www.canadapost.ca/cpc/en/support/kb/addressing/accuracy/addressing-mail-accurately) (checked 2026-12-02)
-- Business Number: [CRA, business number and program accounts](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account.html) (checked 2026-12-02)
-
-## Open Questions
-
-- Confirm Google's official Canadian LSA category list, and whether any professional (lawyers, real estate) or health (dentists) categories run in Canada.
-- Do LSAs run in Quebec, and in French? A 2020 source said Canada excluding Quebec.
-- When will Canadian LSA accounts move into Google Ads, and with which new categories?
-- Is a pure review request (no promotion) a commercial electronic message under CASL? Is there CRTC guidance?
-- Has the Competition Bureau said anything specific about incentivized reviews or review gating?
-- Is private access to the Competition Tribunal for deceptive marketing in force as planned (20 June 2025)?
-- Does Ontario's Consumer Protection Act, 2023 (or Quebec's consumer law) add rules on reviews?
-- Exact current Charter of the French Language rules for websites and Google Ads aimed at Quebec, and how GBP should handle bilingual business names.
-- Testimonial and review rules for Quebec professional orders and for health colleges in other provinces.
-- RBQ licence number display rule for Quebec contractors; RECO advertising rules for Ontario real estate.
-- Current weight of 411.ca, Canpages, BBB and Yelp as Canadian citations; whether Thumbtack operates in Canada.
-- Does lsa-spy-tool cover Canadian markets?
