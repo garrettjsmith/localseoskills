@@ -2,7 +2,7 @@
 name: review-management
 description: When the user wants to generate more reviews, respond to reviews, build a review strategy, or manage online reputation. Also use when the user mentions "reviews," "reputation management," "review generation," "review response," "star rating," "negative reviews," or "get more Google reviews." For GBP profile optimization, see gbp-optimization.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   author: Garrett Smith
 ---
 
@@ -22,6 +22,10 @@ Before building a strategy, understand:
 4. **Capacity**: Who handles review responses? How quickly?
 
 ---
+
+## Outside the United States
+
+Review platforms, consumer law, privacy rules for outreach and profession advertising rules differ by country. For a business outside the US, load `local-markets` and apply that market's "Reviews" and "Privacy and Outreach Law" sections.
 
 ## Reviews as a Ranking Factor
 

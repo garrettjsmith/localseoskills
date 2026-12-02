@@ -12,7 +12,7 @@
 # Open-Source Claude SEO Tool for Local Search
 
 <p align="center">
-  <strong>39 open-source skills that turn your AI agent into a local SEO specialist.</strong><br/>
+  <strong>40 open-source skills that turn your AI agent into a local SEO specialist.</strong><br/>
   Connect your data tools, describe a business, and the agent audits it, monitors it, reports on it, and executes.
 </p>
 
@@ -57,7 +57,7 @@ Most skill libraries stop at instructions. Local SEO Skills adds the three thing
 
 ## Install
 
-Pick the path for your setup. However you install, the 39 skills end up where your agent can find them.
+Pick the path for your setup. However you install, the 40 skills end up where your agent can find them.
 
 ### Claude Code (CLI, recommended)
 
@@ -155,6 +155,7 @@ You: "Pick up where we left off on Keystone Insurance"
 ## What's Inside
 
 - **26 strategy skills:** GBP optimization, audits, citations, reviews, keywords, geogrid, content, AI visibility, multi-location SEO, client deliverables, a dispatch router that picks the right skills for every request, and more
+- **1 market skill:** country facts (directories, review sites, ad availability, privacy and advertising law) for businesses outside the US, starting with Brazil
 - **12 tool skills:** MCP integrations for [Local SEO Data](https://localseodata.com), Local Falcon, LSA Spy, SerpAPI, Semrush, Ahrefs, BrightLocal, DataForSEO, Whitespark, Google Search Console, Google Analytics, and Screaming Frog
 - **15 scheduled task templates:** monitoring, reporting, execution, and prospecting workflows that run on Anthropic's cloud, even when your computer is off
 - **1 brief system:** persistent work state per business and location, compounding history over time

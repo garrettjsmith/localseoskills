@@ -24,6 +24,9 @@ localseoskills/
 │   ├── how-local-search-works.md    # Ranking model fundamentals
 │   ├── local-seo-glossary.md        # 80+ terms defined
 │   └── tool-routing.md              # Task → tool decision tree
+├── i18n/
+│   ├── README.md                    # Translation spec (human-facing, not installed)
+│   └── {locale}/                    # e.g. pt-BR/ — guides/, use-cases.md, timelines/
 ├── meta/
 │   └── lessons.md                   # Living record of observed pattern changes
 ├── skills/
@@ -69,7 +72,14 @@ localseoskills/
 │   ├── screaming-frog-tool/SKILL.md
 │   ├── semrush-tool/SKILL.md
 │   ├── serpapi-tool/SKILL.md
-│   └── whitespark-tool/SKILL.md
+│   ├── whitespark-tool/SKILL.md
+│   │
+│   │   # Reference skills (1) — FACTS that vary by context
+│   └── local-markets/
+│       ├── SKILL.md                 # Router: detect market, apply adjustments
+│       └── references/
+│           ├── _template.md         # Market file template
+│           └── br.md                # One file per country (ISO 3166-1 alpha-2)
 ├── specs/
 │   ├── output-schema.md             # Task output file format
 │   ├── approval-workflow.md         # Three-tier approval system
@@ -117,6 +127,16 @@ Tell the agent when and how to use a specific tool, what the data means, and wha
 - Available endpoints and what they return
 - Known quirks, bugs, or workarounds
 - How to interpret results
+
+### Reference Skills (1)
+
+Hold facts that change by context, so strategy skills stay general. A reference skill is a short `SKILL.md` that tells the agent when to load it and which file to read, plus a `references/` folder with one file per context. Agents read only the file they need.
+
+- **`local-markets`** — one file per country: platforms, directories, review sites, ad availability, privacy and profession law, address formats, tool coverage, and per-skill adjustments. See [Markets and Translations](#markets-and-translations).
+
+Planned: **`local-industries`**, same pattern, one file per vertical (dental, legal, home services, restaurants…) for vertical directories, review platforms and compliance. Facts that depend on both country and industry go in the market file, under the matching section.
+
+Reference skills are not included in strategy or tool skill counts.
 
 ### Meta Skills (1)
 
@@ -294,6 +314,42 @@ Every TASK.md must contain:
 
 ---
 
+## Markets and Translations
+
+Two layers, kept separate on purpose:
+
+| Layer | Location | Read by | Language | Shipped by installers |
+|---|---|---|---|---|
+| **Market files** | `skills/local-markets/references/{code}.md` | Agents and people | English | Yes (part of a skill) |
+| **Translations** | `i18n/{locale}/` | People only | Target language | No |
+
+**Why market files live inside a skill:** the plugin, `install.sh`, `install.ps1` and `npx skills add` install only the folders under `skills/`. Anything an agent must read at run time has to be inside a skill folder. Top-level folders such as `docs/` and `i18n/` are for people browsing the repo.
+
+### Market Files
+
+- Name: ISO 3166-1 alpha-2 code, lowercase (`br.md`, `gb.md`, `de.md`). Files starting with `_` are templates, not markets.
+- Copy `references/_template.md`. Keep every section heading, since agents look for them by name. Write "No differences from the US." for sections that don't apply.
+- Facts only. If something is true in every market, it belongs in a strategy skill.
+- Every fact that drives spend or compliance has a source. Anything not confirmed is marked "(unverified)".
+- Header fields `Last verified`, `Verified by` and `Status` (`draft` or `reviewed`) are required.
+- Under 300 lines.
+- Add the market to the "Available Markets" table in `skills/local-markets/SKILL.md` and bump that skill's version.
+
+### Translations
+
+See [`i18n/README.md`](i18n/README.md). Each guide records the `skill_version` it was written against, so outdated guides can be found by comparing it with `VERSIONS.md`.
+
+### Review Cadence
+
+Every one to two months, a maintainer runs an AI-assisted review:
+1. For each market file: recheck sourced facts (search share, LSA availability, laws), resolve "Open Questions" where possible, update `Last verified`.
+2. For each locale in `i18n/`: list guides whose `skill_version` is behind `VERSIONS.md`, update them, set `last_reviewed`.
+3. Any market file not verified in 6 months: the agent warns users (built into `local-markets`).
+
+Community contributors can own a market or locale. Add them to `CODEOWNERS` for that path.
+
+---
+
 ## Git Workflow
 
 - New skills: `feature/skill-name`
@@ -319,3 +375,4 @@ These skills encode deep local SEO expertise. Key concepts agents should underst
 - **Citation**: A mention of a business's NAP on a third-party site
 - **Brief**: Persistent work state file for a specific business/location engagement
 - **Tier**: Approval level for scheduled task outputs (autonomous / queue / notify)
+- **Market**: The country a business operates in, by ISO code (`br`, `gb`). Selects the market file in `local-markets`

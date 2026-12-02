@@ -2,7 +2,7 @@
 name: dispatch
 description: Quick-reference for which skills to load together based on what the user is asking. Load this FIRST when a local SEO request comes in and you're unsure which skills to activate. This prevents loading all skills when you only need 2-3.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: Garrett Smith
 ---
 
@@ -120,6 +120,13 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 ### "Set up Apple Maps / Bing"
 1. `apple-business-connect` or `bing-places`
 2. `local-citations` for broader presence
+
+---
+
+### Business outside the United States
+1. `local-markets`: read the country's market file and its "Skill Adjustments" first
+2. Then the skills for the request, with those adjustments applied
+3. Load this alongside any pattern above whenever the address, phone, keyword or language points outside the US
 
 ---
 

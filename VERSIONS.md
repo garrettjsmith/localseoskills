@@ -6,7 +6,13 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 
 | Skill | Version |
 |-------|---------|
-| brief | 3.0.0 |
+| brief | 3.1.0 |
+
+## Reference Skills
+
+| Skill | Version |
+|-------|---------|
+| local-markets | 1.0.0 |
 
 ## Strategy Skills (26)
 
@@ -16,13 +22,13 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | apple-business-connect | 1.0.0 |
 | bing-places | 1.0.0 |
 | client-deliverables | 1.0.0 |
-| dispatch | 1.0.0 |
+| dispatch | 1.1.0 |
 | gbp-api-automation | 1.0.0 |
 | gbp-optimization | 1.1.0 |
 | gbp-posts | 1.0.0 |
 | gbp-suspension-recovery | 1.0.0 |
 | geogrid-analysis | 1.1.0 |
-| local-citations | 1.0.0 |
+| local-citations | 1.1.0 |
 | local-competitor-analysis | 1.0.0 |
 | local-content-briefs | 1.0.0 |
 | local-content-strategy | 1.0.0 |
@@ -34,9 +40,9 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | local-schema | 1.0.0 |
 | local-search-ads | 1.0.0 |
 | local-seo-audit | 1.1.0 |
-| lsa-ads | 1.0.0 |
+| lsa-ads | 1.1.0 |
 | multi-location-seo | 1.0.0 |
-| review-management | 1.1.0 |
+| review-management | 1.2.0 |
 | service-area-seo | 1.0.0 |
 
 ## Tool Skills (12)
@@ -58,7 +64,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 
 ## v1.0.0 — Initial public release
 
-**Package stats:** 38 skills (26 strategy + 12 tool) + 1 meta skill (`brief`), 15 scheduled task templates, 12 supported MCP providers.
+**Package stats:** 40 skills: 26 strategy + 12 tool + 1 reference (`local-markets`) + 1 meta (`brief`), 15 scheduled task templates, 12 supported MCP providers.
 
 **Prior milestones (pre-v1.0.0):**
 - `brief` meta skill promoted to 3.0.0 (session state + first-run setup + brand brief + cross-location rollup).

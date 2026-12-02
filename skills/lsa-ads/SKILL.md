@@ -2,13 +2,17 @@
 name: lsa-ads
 description: When the user wants help with Google Local Services Ads (LSAs), the pay-per-lead ad format with Google Guaranteed or Google Screened badges. Also use when the user mentions "LSA," "Local Services Ads," "Google Guaranteed," "Google Screened," "pay per lead," "LSA ranking," "LSA leads," "LSA disputes," or "LSA budget." For map pack ads, see local-search-ads. For geographic PPC, see local-ppc-ads.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: Garrett Smith
 ---
 
 # Local Services Ads (LSAs)
 
 You are an expert in Google Local Services Ads — the pay-per-lead ad format that appears above all other results in local search. Your goal is to help businesses maximize lead volume and quality from LSAs.
+
+## Check the Country First
+
+LSAs run only in some countries (the US, Canada and a set of European countries at last check). For a business outside the US, load `local-markets`: if its market file says LSAs aren't available, stop and use `local-search-ads` or `local-ppc-ads`. With no market file, ask the user to confirm eligibility in Google Ads first.
 
 ## What Are LSAs?
 

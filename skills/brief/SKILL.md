@@ -2,7 +2,7 @@
 name: brief
 description: Manages persistent work state (briefs) for local SEO engagements. Automatically load this skill when starting work on a specific business or location, when a user says "resume," "continue," "pick up where we left off," or references a specific client or location by name. Also load when any tool call is about to be made for a business, that's the trigger to create or update a brief. Load when receiving output from a scheduled task.
 metadata:
-  version: 3.0.0
+  version: 3.1.0
   author: Garrett Smith
 ---
 
@@ -64,6 +64,8 @@ Then ask these questions **one at a time**, not all at once:
 That's it. Don't ask for more than these unless something is genuinely ambiguous.
 
 ### After Questions
+
+Set `**Market:**` in the brief from the address, phone or keyword (ISO country code, e.g. `us`, `br`). If it isn't the US, load `local-markets` before the initial audit. Only ask "Which country is the business in?" if nothing points to one.
 
 1. Create brief folder structure:
    - `briefs/{brand-slug}/{location-slug}/location.brief.md`
