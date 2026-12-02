@@ -223,7 +223,7 @@ See [tasks/](tasks/) for individual task files and [specs/](specs/) for the appr
 
 ---
 
-## Default Data Source: LocalSEOData
+## Default Data Source: Local SEO Data
 
 [Local SEO Data](https://localseodata.com) is the default data tool for Local SEO Skills. One MCP connection, 54 tools across SERP data, business intelligence, audits, reviews, citations, keywords, AI visibility, competitor analysis, and geogrid scans.
 
