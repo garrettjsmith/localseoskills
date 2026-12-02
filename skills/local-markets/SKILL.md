@@ -1,8 +1,8 @@
 ---
 name: local-markets
-description: Country-specific local SEO facts for businesses outside the United States. Load whenever the business, address, phone number, keyword or brief points to a country other than the US, or the user mentions "Brazil," "UK," "Canada," "Australia," "Germany," "international," "another country," "local directories in [country]," or writes in a language other than English. Tells the other skills which directories, review sites, ad products, privacy rules and profession rules apply in that market. For the US, the other skills already apply as written.
+description: Country-specific local SEO facts for businesses outside the United States. Load whenever the business, address, phone number, keyword or brief points to a country other than the US, or the user mentions "Brazil," "Mexico," "Spain," "UK," "Canada," "Australia," "Germany," "international," "another country," "local directories in [country]," or writes in a language other than English. Tells the other skills which directories, review sites, ad products, privacy rules and profession rules apply in that market. For the US, the other skills already apply as written.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: Garrett Smith
 ---
 
@@ -36,8 +36,10 @@ If the market is unclear, ask once: "Which country is the business in?"
 | `au` | Australia | en-AU | 2026-12-02 |
 | `br` | Brazil | pt-BR | 2026-12-02 |
 | `ca` | Canada | en-CA, fr-CA | 2026-12-02 |
+| `es` | Spain | es-ES (ca, eu, gl regionally) | 2026-12-02 |
 | `gb` | United Kingdom | en-GB | 2026-12-02 |
 | `ie` | Ireland | en-IE | 2026-12-02 |
+| `mx` | Mexico | es-MX | 2026-12-02 |
 | `nz` | New Zealand | en-NZ | 2026-12-02 |
 
 ## When No Market File Exists

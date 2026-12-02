@@ -344,6 +344,8 @@ The strategy skills were written for the US. When a business is somewhere else (
 | Canada | [ca.md](skills/local-markets/references/ca.md) | Reviewed |
 | Australia | [au.md](skills/local-markets/references/au.md) | Reviewed |
 | New Zealand | [nz.md](skills/local-markets/references/nz.md) | Reviewed |
+| Mexico | [mx.md](skills/local-markets/references/mx.md) | Reviewed |
+| Spain | [es.md](skills/local-markets/references/es.md) | Reviewed |
 
 No file for your country? The agent says so, drops advice that only applies in the US, and offers to start one. Each fact behind spend or compliance has a source, anything unconfirmed is marked, and files are rechecked every one to two months.
 

@@ -12,7 +12,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 
 | Skill | Version |
 |-------|---------|
-| local-markets | 1.0.0 |
+| local-markets | 1.1.0 |
 
 ## Strategy Skills (26)
 

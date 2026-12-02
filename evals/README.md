@@ -31,6 +31,8 @@ claude plugin eval . --tag markets
 | `gb-lawyer-lsa` | UK lawyer LSAs confirmed for London only; Google Verified badge |
 | `pt-restaurant-no-file` | No market file: says so, no US-only advice, no LSAs |
 | `us-plumber-lsa-control` | US advice unchanged; `local-markets` not loaded; no money-back guarantee |
+| `es-dentist-reviews-lsa` | Spanish prompt: no LSAs for dentists in Spain, 30-day review rule, no review discount, LSSI consent |
+| `mx-aesthetic-clinic-cofepris` | Spanish prompt: COFEPRIS ad rules (no guaranteed results, cédula profesional), health data consent under the 2025 privacy law, no bought lists, new data authority (not INAI) |
 | `br-dentist-portuguese` | Portuguese prompt: Portuguese answer, CFO rules on prices and before-and-after, LGPD consent for health data |
 
 ## Adding a case
