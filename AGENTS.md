@@ -28,8 +28,9 @@ localseoskills/
 │   ├── README.md                    # Translation spec (human-facing, not installed)
 │   └── {locale}/                    # e.g. pt-BR/ — guides/, use-cases.md, timelines/
 ├── meta/
-│   ├── lessons.md
-│   └── markets/                     # Sources + open questions per market (maintainers only, not shipped)                   # Living record of observed pattern changes
+│   ├── lessons.md                   # Living record of observed pattern changes
+│   └── markets/                     # Sources + open questions per market (maintainers only, not shipped)
+│       └── REVIEW.md                # Monthly review procedure (run by a scheduled task)
 ├── skills/
 │   ├── brief/SKILL.md               # Meta skill — session state + first run setup
 │   │
@@ -344,10 +345,11 @@ See [`i18n/README.md`](i18n/README.md). Each guide records the `skill_version` i
 
 ### Review Cadence
 
-Every one to two months, a maintainer runs an AI-assisted review:
+A scheduled task runs the review once a month in a cloud session and opens a PR titled `Market review YYYY-MM` for a maintainer to merge. The procedure is in [`meta/markets/REVIEW.md`](meta/markets/REVIEW.md); in short:
 1. For each market: recheck the sources in `meta/markets/{code}.md` (search share, LSA availability, laws), resolve its "Open Questions" where possible, fix the market file, and update `Last verified` in both files.
-2. For each locale in `i18n/`: list guides whose `skill_version` is behind `VERSIONS.md`, update them, set `last_reviewed`.
-3. Any market file not verified in 6 months: the agent warns users (built into `local-markets`).
+2. For each locale in `i18n/`: list guides whose `skill_version` is behind `VERSIONS.md`.
+3. Rerun the `markets` eval suite.
+4. Any market file not verified in 6 months: the agent warns users (built into `local-markets`).
 
 Community contributors can own a market or locale. Add them to `CODEOWNERS` for that path.
 
