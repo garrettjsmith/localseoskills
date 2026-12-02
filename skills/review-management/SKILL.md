@@ -2,7 +2,7 @@
 name: review-management
 description: When the user wants to generate more reviews, respond to reviews, build a review strategy, or manage online reputation. Also use when the user mentions "reviews," "reputation management," "review generation," "review response," "star rating," "negative reviews," or "get more Google reviews." For GBP profile optimization, see gbp-optimization.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   author: Garrett Smith
 ---
 
@@ -22,6 +22,20 @@ Before building a strategy, understand:
 4. **Capacity**: Who handles review responses? How quickly?
 
 ---
+
+## Outside the United States
+
+Review platforms, consumer law, privacy rules for outreach and profession advertising rules differ by country. For a business outside the US, load `local-markets` and apply that market's "Reviews", "Privacy and Outreach Law" and "Regulated Professions" sections.
+
+**Health practices: check before running any review campaign.** In several countries, health regulators treat patient reviews as testimonials, which practitioners may not use, and sometimes may not even ask for. The usual Ask Framework below can break professional rules there:
+
+| Market | Rule | What it means for reviews |
+|--------|------|---------------------------|
+| New Zealand | Medical Council (2022): doctors must not encourage patients to post testimonials, even on third-party sites. The Psychologists Board has a similar rule. | **No review campaigns for doctors or psychologists.** Unsolicited reviews are fine; don't ask. Remove testimonials from platforms the practice controls. |
+| Australia | Health Practitioner Regulation National Law s 133 (Ahpra): no testimonials about clinical aspects in advertising. | Replying to a review with clinical detail, republishing it on the website, or using it in ads can make it the practice's testimonial. Keep replies non-clinical; don't republish clinical reviews; no `Review` schema with them. |
+| Canada (Ontario) | CPSO (physicians) and RCDSO (dentists) ban testimonials in advertising. RCDSO also bans incentive programs. | CPSO advice warns that directing patients to rating sites or linking to reviews in ads may breach the policy. Check the college's rules before asking. |
+
+Other professions (lawyers, financial advisers) and other countries have their own rules. The market file lists them; if there is no market file, ask the user to confirm with their regulator before you plan review generation for a regulated profession.
 
 ## Reviews as a Ranking Factor
 
@@ -119,6 +133,8 @@ Different verticals have review platforms that carry outsized weight with consum
 - NEVER share any Protected Health Information, even if the reviewer mentioned it first
 - Safe response pattern: "Thank you for your feedback. We take all patient experiences seriously. Please contact our office at [phone] to discuss your concerns."
 - Train ALL staff who might respond to reviews on HIPAA
+
+**Healthcare outside the US:** testimonial rules may forbid asking for reviews at all. See "Outside the United States" above before using the Ask Framework.
 
 **Legal — Attorney-client privilege:**
 - Similar to HIPAA — never confirm someone is/was a client

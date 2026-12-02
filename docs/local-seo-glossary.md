@@ -140,11 +140,13 @@ Quick reference for every term, acronym, and concept used across the skills in t
 
 ## Advertising
 
-**LSA (Local Services Ads)** — Google's pay-per-lead ad format for local service businesses. Appears at the very top of search results with a "Google Guaranteed" or "Google Screened" badge. Businesses pay per lead (call or message), not per click.
+**LSA (Local Services Ads)** — Google's pay-per-lead ad format for local service businesses. Appears at the very top of search results with a "Google Verified" badge. Runs in the US, Canada, the UK, Ireland and seven other European countries. Businesses pay per lead (call or message), not per click.
 
-**Google Guaranteed** — A badge on LSAs indicating the business has passed Google's background check and licensing verification. For home service businesses.
+**Google Verified** — The LSA badge since October 2025. Shows the business passed Google's screening; the profile lists which checks (license, insurance, background check, business registration). Replaced Google Guaranteed, Google Screened and License Verified by Google.
 
-**Google Screened** — Similar to Google Guaranteed but for professional services (lawyers, financial advisors, real estate agents). Requires license verification.
+**Google Guaranteed** — Former LSA badge for home services, with a money-back guarantee. Discontinued in late 2025; replaced by Google Verified, and the guarantee ended.
+
+**Google Screened** — Former LSA badge for professional services (lawyers, financial advisors, real estate agents). Replaced by Google Verified in October 2025.
 
 **PPC (Pay Per Click)** — Traditional Google Ads model where advertisers pay each time someone clicks their ad. Different from LSAs (pay per lead).
 

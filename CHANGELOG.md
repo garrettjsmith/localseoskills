@@ -7,6 +7,10 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 ## [1.1.0] — Unreleased
 
 ### Added
+- `local-markets` reference skill: one market file per country with platforms, directories, review sites, LSA availability, privacy and profession advertising law, address formats, tool coverage and per-skill adjustments. Ships with a template and draft files for Brazil (`br`, based on the use cases contributed in garrettjsmith/localseoskills#13), the United Kingdom (`gb`), Ireland (`ie`), Canada (`ca`), Australia (`au`) and New Zealand (`nz`).
+- README section "Markets Outside the US".
+- `i18n/` spec for human-facing translations of the skill guides. Not installed; agents use market files.
+- `**Market:**` field in the location brief template.
 - The plugin connects the Local SEO Data MCP server on install (`.mcp.json`, `https://mcp.localseodata.com/mcp`). Claude Code opens a browser sign-in the first time a tool is used; no API key goes in any file.
 - Plugin icon and privacy policy link for the plugin directory.
 
@@ -14,7 +18,12 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 - `install.sh` and `install.ps1` link each skill into `~/.claude/skills/<name>`, the only depth Claude Code scans. Skills used to land two folders deep, where Claude Code never found them. Links to skills removed upstream are pruned on the next run.
 - The installers connect the data server with sign-in instead of asking for an API key. An older install with a key in the server URL has it replaced.
 - With the plugin installed, the installers stop and say so, and tell anyone who ran them before to uninstall, so skills don't show up twice.
-- Counts updated: 39 skills, 54 Local SEO Data tools.
+- Counts updated: 40 skills, 54 Local SEO Data tools.
+- `brief`, `dispatch`, `local-citations`, `review-management` and `lsa-ads` send non-US businesses to `local-markets` instead of applying US-only advice.
+- `lsa-ads`: lists the 11 countries where LSAs run (US, Canada, UK, Ireland and seven other European countries) and stops for any other country. UK lawyer and estate agent LSAs are treated as London-only unless the eligibility checker says otherwise.
+- `lsa-ads`, `lsa-spy-tool` and the glossary: Google Guaranteed, Google Screened and License Verified by Google were replaced by one Google Verified badge on 20 October 2025, and the Google Guarantee money-back program ended. Old names are kept as triggers.
+- `review-management`: warns that health regulators in New Zealand, Australia and Ontario restrict testimonials, which can rule out review campaigns for health practices.
+- Market files: New Zealand now says LSAs don't run there (Google's official list), and UK, Ireland and Brazil use the Google Verified badge and the 11-country list.
 
 ### Fixed
 - `claude mcp add` syntax: `-s http` was parsed as `--scope http`, not `--transport http`. Fixed to `--transport http --scope user`.

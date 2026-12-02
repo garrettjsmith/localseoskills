@@ -4,6 +4,7 @@
 ## Identity
 - **Business name:** 
 - **Address:** 
+- **Market:** <!-- ISO country code: us, br, gb… Non-US → load local-markets -->
 - **Phone:** 
 - **Website:** 
 - **GBP URL:** 

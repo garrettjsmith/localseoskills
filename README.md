@@ -12,7 +12,7 @@
 # Open-Source Local SEO Skills for AI Agents and LLM Workflows
 
 <p align="center">
-  <strong>39 open-source skills that turn your AI agent into a local SEO specialist.</strong><br/>
+  <strong>40 open-source skills that turn your AI agent into a local SEO specialist.</strong><br/>
   Connect your data tools, describe a business, and the agent audits it, monitors it, reports on it, and executes.
 </p>
 
@@ -34,6 +34,7 @@ Most skill libraries stop at instructions. Local SEO Skills adds the three thing
 - **Persistent briefs.** Every client and location has a living file Claude reads and updates automatically. Ask "why did rankings drop in March?" six months into an engagement and get a real answer from the history.
 - **Scheduled tasks that run while you sleep.** 15 task templates with autonomous, queue, and notify approval tiers. Monitoring, reports, drafts, and alerts keep running when your laptop is closed.
 - **A data layer built for local, not bolted on.** The default is [Local SEO Data](https://localseodata.com): 54 tools for SERP, GBP, reviews, citations, geogrid, and AI visibility through one MCP connection. Specialist tools (Ahrefs, Semrush, Local Falcon) slot in where Local SEO Data doesn't cover.
+- **It knows which country it's working in.** Most local SEO advice assumes the US. For a business elsewhere, the agent loads that country's market file and swaps in the right directories, review sites, ad products, privacy law and advertising rules. No more recommending the BBB to a dentist in São Paulo.
 
 ---
 
@@ -49,6 +50,7 @@ Most skill libraries stop at instructions. Local SEO Skills adds the three thing
 - [How It Works](#how-it-works)
 - [Strategy Skills](#strategy-skills)
 - [Tool Skills](#tool-skills)
+- [Markets Outside the US](#markets-outside-the-us)
 - [Foundational Docs](#foundational-docs)
 - [Community](#community)
 - [License](#license)
@@ -57,7 +59,7 @@ Most skill libraries stop at instructions. Local SEO Skills adds the three thing
 
 ## Install
 
-Pick the path for your setup. However you install, the 39 skills end up where your agent can find them.
+Pick the path for your setup. However you install, the 40 skills end up where your agent can find them.
 
 ### Claude Code (CLI, recommended)
 
@@ -155,6 +157,7 @@ You: "Pick up where we left off on Keystone Insurance"
 ## What's Inside
 
 - **26 strategy skills:** GBP optimization, audits, citations, reviews, keywords, geogrid, content, AI visibility, multi-location SEO, client deliverables, a dispatch router that picks the right skills for every request, and more
+- **1 market skill:** country facts (directories, review sites, ad availability, privacy and advertising law) for businesses outside the US. Covers Brazil, the UK, Ireland, Canada, Australia and New Zealand so far
 - **12 tool skills:** MCP integrations for [Local SEO Data](https://localseodata.com), Local Falcon, LSA Spy, SerpAPI, Semrush, Ahrefs, BrightLocal, DataForSEO, Whitespark, Google Search Console, Google Analytics, and Screaming Frog
 - **15 scheduled task templates:** monitoring, reporting, execution, and prospecting workflows that run on Anthropic's cloud, even when your computer is off
 - **1 brief system:** persistent work state per business and location, compounding history over time
@@ -292,7 +295,7 @@ With Local SEO Skills fully configured:
 | [local-citations](skills/local-citations) | NAP consistency, citation building, and directory management |
 | [local-link-building](skills/local-link-building) | Local backlink acquisition and digital PR |
 | [local-schema](skills/local-schema) | LocalBusiness structured data and location schema |
-| [lsa-ads](skills/lsa-ads) | Google Local Services Ads (pay-per-lead, Google Guaranteed) |
+| [lsa-ads](skills/lsa-ads) | Google Local Services Ads (pay-per-lead, Google Verified) |
 | [local-search-ads](skills/local-search-ads) | Ads inside the Google Maps local pack |
 | [local-ppc-ads](skills/local-ppc-ads) | Geographically targeted Google Ads |
 | [apple-business-connect](skills/apple-business-connect) | Apple Maps optimization and Apple Business Connect |
@@ -319,6 +322,32 @@ With Local SEO Skills fully configured:
 | [google-search-console-tool](skills/google-search-console-tool) | Google Search Console | Actual organic search performance: clicks, impressions, CTR |
 | [google-analytics-tool](skills/google-analytics-tool) | Google Analytics (GA4) | Real traffic, user behavior, conversions |
 | [screaming-frog-tool](skills/screaming-frog-tool) | Screaming Frog | Full site technical crawls, custom extraction at scale |
+
+---
+
+## Markets Outside the US
+
+The strategy skills were written for the US. When a business is somewhere else (going by its address, phone number, keywords or the language you write in), the agent loads [`local-markets`](skills/local-markets) and reads that country's market file first. Each file says, skill by skill, what to skip, replace or add, so the agent doesn't push US-only advice:
+
+- **Search and maps:** who has the search share, and which local platforms compete with Google Maps
+- **Paid:** whether Local Services Ads run there, and in which categories
+- **Citations and reviews:** the country's directories, data aggregators and review sites
+- **Law:** privacy and outreach rules (for review requests, SMS, email and WhatsApp), consumer law on fake reviews, and advertising rules for regulated professions
+- **Formats:** addresses, postcodes, phone numbers and business IDs, for consistent NAP
+- **Tools:** which data tools cover the country well
+
+| Market | File | Status |
+|--------|------|--------|
+| Brazil | [br.md](skills/local-markets/references/br.md) | Draft |
+| United Kingdom | [gb.md](skills/local-markets/references/gb.md) | Draft |
+| Ireland | [ie.md](skills/local-markets/references/ie.md) | Draft |
+| Canada | [ca.md](skills/local-markets/references/ca.md) | Draft |
+| Australia | [au.md](skills/local-markets/references/au.md) | Draft |
+| New Zealand | [nz.md](skills/local-markets/references/nz.md) | Draft |
+
+No file for your country? The agent says so, drops advice that only applies in the US, and offers to start one. Each fact behind spend or compliance has a source, anything unconfirmed is marked, and files are rechecked every one to two months.
+
+**Know your market? Contributions are very welcome.** Copy [the template](skills/local-markets/references/_template.md) and open a PR. Plain-language guides to the skills in other languages go in [`i18n/`](i18n/README.md); the first, Brazilian Portuguese, is in progress from a community contributor.
 
 ---
 
