@@ -12,7 +12,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 
 | Skill | Version |
 |-------|---------|
-| local-markets | 1.1.0 |
+| local-markets | 1.1.1 |
 
 ## Strategy Skills (26)
 
@@ -24,7 +24,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | client-deliverables | 1.0.0 |
 | dispatch | 1.1.0 |
 | gbp-api-automation | 1.0.0 |
-| gbp-optimization | 1.1.0 |
+| gbp-optimization | 1.2.0 |
 | gbp-posts | 1.0.0 |
 | gbp-suspension-recovery | 1.0.0 |
 | geogrid-analysis | 1.1.0 |

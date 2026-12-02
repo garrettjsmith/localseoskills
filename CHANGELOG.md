@@ -26,6 +26,7 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 - `brief`, `dispatch`, `local-citations`, `review-management` and `lsa-ads` send non-US businesses to `local-markets` instead of applying US-only advice.
 - `lsa-ads`: lists the 11 countries where LSAs run (US, Canada, UK, Ireland and seven other European countries) and stops for any other country. UK lawyer and estate agent LSAs are treated as London-only unless the eligibility checker says otherwise.
 - `lsa-ads`, `lsa-spy-tool` and the glossary: Google Guaranteed, Google Screened and License Verified by Google were replaced by one Google Verified badge on 20 October 2025, and the Google Guarantee money-back program ended. Old names are kept as triggers.
+- `gbp-optimization`: new section "Moves, Rebrands and Ownership Changes". A substantial name or address change means marking the old profile permanently closed and creating a new one, then asking support to move reviews. Covers Google's conflicting help pages, a decision table and a close-and-create checklist. `local-markets` (Brazil) now points to it.
 - `review-management`: warns that health regulators in New Zealand, Australia and Ontario restrict testimonials, which can rule out review campaigns for health practices.
 - Market files: New Zealand now says LSAs don't run there (Google's official list), and UK, Ireland and Brazil use the Google Verified badge and the 11-country list.
 
