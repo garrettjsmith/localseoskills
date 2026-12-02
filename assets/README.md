@@ -7,13 +7,13 @@ Source files for the Local SEO Skills visual identity. The main README pulls `co
 | File | Dimensions | Use |
 |------|------------|-----|
 | `logo-mark.svg` | vector | Master square mark (LSS monogram, middle `S` in brand green) |
-| `logo-mark.png` / `@2x.png` | 512 / 1024 | App icons, GitHub avatar |
+| `logo-mark.png` / `-2x.png` | 512 / 1024 | App icons, GitHub avatar |
 | `logo-mark-256.png` / `-128.png` | 256 / 128 | Smaller avatars, UI placements |
 | `favicon-64.png` / `-32.png` | 64 / 32 | Site favicon |
 | `wordmark.svg` | vector | Master `Local SEO Skills` wordmark lockup |
-| `wordmark.png` / `@2x.png` | 1200x260 / 2400x520 | Banners, slides, email headers |
+| `wordmark.png` / `-2x.png` | 1200x260 / 2400x520 | Banners, slides, email headers |
 | `cover.svg` | vector | Master GitHub cover / README hero |
-| `cover.png` / `@2x.png` | 1280x640 / 2560x1280 | README hero (referenced from root README) |
+| `cover.png` / `-2x.png` | 1280x640 / 2560x1280 | README hero (referenced from root README) |
 | `og-image.png` | 1200x630 | Social media unfurl (Twitter, LinkedIn, Slack, Discord) |
 
 ## Brand tokens
@@ -39,7 +39,7 @@ SVGs are the source of truth. Raster outputs are generated with `rsvg-convert` (
 ```bash
 # Logo mark
 rsvg-convert -w 512  -h 512  logo-mark.svg -o logo-mark.png
-rsvg-convert -w 1024 -h 1024 logo-mark.svg -o logo-mark@2x.png
+rsvg-convert -w 1024 -h 1024 logo-mark.svg -o logo-mark-2x.png
 rsvg-convert -w 256  -h 256  logo-mark.svg -o logo-mark-256.png
 rsvg-convert -w 128  -h 128  logo-mark.svg -o logo-mark-128.png
 rsvg-convert -w 64   -h 64   logo-mark.svg -o favicon-64.png
@@ -47,11 +47,11 @@ rsvg-convert -w 32   -h 32   logo-mark.svg -o favicon-32.png
 
 # Wordmark
 rsvg-convert -w 1200 -h 260 wordmark.svg -o wordmark.png
-rsvg-convert -w 2400 -h 520 wordmark.svg -o wordmark@2x.png
+rsvg-convert -w 2400 -h 520 wordmark.svg -o wordmark-2x.png
 
 # Cover + social
 rsvg-convert -w 1280 -h 640  cover.svg -o cover.png
-rsvg-convert -w 2560 -h 1280 cover.svg -o cover@2x.png
+rsvg-convert -w 2560 -h 1280 cover.svg -o cover-2x.png
 rsvg-convert -w 1200 -h 630  cover.svg -o og-image.png
 ```
 
