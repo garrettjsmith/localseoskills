@@ -7,7 +7,8 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 ## [1.1.0] — Unreleased
 
 ### Added
-- `local-markets` reference skill: one market file per country with platforms, directories, review sites, LSA availability, privacy and profession advertising law, address formats, tool coverage and per-skill adjustments. Ships with a template and Brazil (`br`), based on the Brazil use cases contributed in garrettjsmith/localseoskills#13.
+- `local-markets` reference skill: one market file per country with platforms, directories, review sites, LSA availability, privacy and profession advertising law, address formats, tool coverage and per-skill adjustments. Ships with a template and draft files for Brazil (`br`, based on the use cases contributed in garrettjsmith/localseoskills#13), the United Kingdom (`gb`), Ireland (`ie`), Canada (`ca`), Australia (`au`) and New Zealand (`nz`).
+- README section "Markets Outside the US".
 - `i18n/` spec for human-facing translations of the skill guides. Not installed; agents use market files.
 - `**Market:**` field in the location brief template.
 - The plugin connects the Local SEO Data MCP server on install (`.mcp.json`, `https://mcp.localseodata.com/mcp`). Claude Code opens a browser sign-in the first time a tool is used; no API key goes in any file.

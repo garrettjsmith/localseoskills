@@ -33,7 +33,12 @@ If the market is unclear, ask once: "Which country is the business in?"
 
 | Code | Market | Languages | Last verified |
 |------|--------|-----------|---------------|
+| `au` | Australia | en-AU | 2026-12-02 |
 | `br` | Brazil | pt-BR | 2026-12-02 |
+| `ca` | Canada | en-CA, fr-CA | 2026-12-02 |
+| `gb` | United Kingdom | en-GB | 2026-12-02 |
+| `ie` | Ireland | en-IE | 2026-12-02 |
+| `nz` | New Zealand | en-NZ | 2026-12-02 |
 
 ## When No Market File Exists
 
