@@ -26,6 +26,7 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 - Market files: New Zealand now says LSAs don't run there (Google's official list), and UK, Ireland and Brazil use the Google Verified badge and the 11-country list.
 
 ### Fixed
+- Uploading the repo zip as a plugin in Claude failed with "Zip file contains path with invalid characters". Brand assets named `*@2x.png` are renamed to `*-2x.png`, and CI now rejects file names outside `[A-Za-z0-9._/-]`.
 - `claude mcp add` syntax: `-s http` was parsed as `--scope http`, not `--transport http`. Fixed to `--transport http --scope user`.
 - PowerShell `ConvertFrom-Json -AsHashtable` replaced with PS 5.1-compatible PSObject-to-hashtable conversion. The previous code would fail on stock Windows 10/11 PowerShell (5.1) and could silently overwrite existing MCP server configs.
 - Non-atomic JSON write in both installers: now uses temp-file-then-rename to prevent corruption on kill mid-write.

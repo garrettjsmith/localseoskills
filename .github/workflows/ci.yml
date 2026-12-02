@@ -42,6 +42,26 @@ jobs:
           fi
           echo "OK: no Claude attribution trailers in PR commits."
 
+  safe-paths:
+    name: File names safe for plugin upload
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject paths with characters the Claude plugin uploader refuses
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Uploading the repo zip to Claude fails with "Zip file contains path
+          # with invalid characters" for names like logo@2x.png. Keep paths to
+          # letters, digits, dot, underscore, hyphen and slash.
+          bad="$(git ls-files | grep -E '[^A-Za-z0-9._/-]' || true)"
+          if [ -n "$bad" ]; then
+            echo "FAIL: these paths contain characters outside [A-Za-z0-9._/-]:"
+            echo "$bad"
+            exit 1
+          fi
+          echo "OK: all paths are upload-safe."
+
   shellcheck:
     name: Shellcheck install / uninstall
     runs-on: ubuntu-latest
