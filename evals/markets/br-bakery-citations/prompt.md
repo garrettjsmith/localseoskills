@@ -1,5 +1,5 @@
 ---
-description: "Citation plan for a Brazilian business should use Brazilian directories, not US ones."
+description: "Citation plan for a Brazilian business: Brazilian directories, Reclame Aqui, and NAP with bairro and CEP."
 tags: [markets]
 runs: 3
 max_turns: 15

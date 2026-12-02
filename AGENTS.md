@@ -332,6 +332,7 @@ Two layers, kept separate on purpose:
 - Facts only. If something is true in every market, it belongs in a strategy skill.
 - Every fact that drives spend or compliance has a source. Anything not confirmed is marked "(unverified)".
 - Header fields `Last verified`, `Verified by` and `Status` (`draft` or `reviewed`) are required.
+- **`reviewed` means:** every fact in "At a Glance", "Paid Local", "Reviews → Rules", "Privacy and Outreach Law", "Regulated Professions" and "Skill Adjustments" has a source in "Sources", a primary one (regulator, statute, Google) where it exists, checked within the last 6 months. None of those sections contains "(unverified)": a claim that can't be confirmed is removed or moved to "Open Questions". Lower-stakes details (a directory's weight, pricing, tool coverage) may keep "(unverified)" if still useful. Anything short of that stays `draft`.
 - Under 300 lines.
 - Add the market to the "Available Markets" table in `skills/local-markets/SKILL.md` and bump that skill's version.
 

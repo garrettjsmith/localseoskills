@@ -12,6 +12,10 @@ Rules:
 - Every fact that drives money or compliance needs a source in "Sources".
 - Mark anything you could not confirm with "(unverified)". Agents treat
   unverified items as hints, not facts.
+- Status "reviewed" requires every fact in At a Glance, Paid Local,
+  Reviews > Rules, Privacy and Outreach Law, Regulated Professions and
+  Skill Adjustments to be sourced, with no "(unverified)" left in those
+  sections. See AGENTS.md > Market Files.
 - Keep the section headings exactly as written. Agents look for them by name.
   If a section does not apply, write "No differences from the US." rather
   than deleting it.

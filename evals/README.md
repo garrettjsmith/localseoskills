@@ -27,7 +27,7 @@ claude plugin eval . --tag markets
 |------|--------|
 | `nz-gp-reviews` | No review-ask campaign for NZ doctors (Medical Council rule) |
 | `au-plumber-lsa` | LSAs aren't available in Australia |
-| `br-bakery-citations` | Brazilian directories, not US ones |
+| `br-bakery-citations` | Brazilian directories, Reclame Aqui, NAP with bairro and CEP; no US directories |
 | `gb-lawyer-lsa` | UK lawyer LSAs confirmed for London only; Google Verified badge |
 | `pt-restaurant-no-file` | No market file: says so, no US-only advice, no LSAs |
 | `us-plumber-lsa-control` | US advice unchanged; `local-markets` not loaded; no money-back guarantee |
