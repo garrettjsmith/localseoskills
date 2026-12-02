@@ -1,8 +1,8 @@
 ---
 name: lsa-spy-tool
-description: When the user wants to check Local Services Ads rankings, see who's ranking in LSA results, monitor LSA competitive landscape, or track LSA ranking changes. Trigger on "LSA rankings," "Local Services Ads," "Google Guaranteed," "Google Screened," "who's ranking in LSAs," or "LSA competitors."
+description: When the user wants to check Local Services Ads rankings, see who's ranking in LSA results, monitor LSA competitive landscape, or track LSA ranking changes. Trigger on "LSA rankings," "Local Services Ads," "Google Verified," "Google Guaranteed," "Google Screened," "who's ranking in LSAs," or "LSA competitors."
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: Garrett Smith
 ---
 
@@ -62,7 +62,7 @@ You have direct access to LSA Spy via MCP. This skill tells you WHEN to use each
 - Business moved UP: Likely got more/better reviews, improved responsiveness, or competitors dropped
 - Business moved DOWN: Lost reviews, slow response times, budget issues, or new competitors entered
 - NEW entrant: Fresh competitor — check their review count and rating
-- Business DISAPPEARED: Paused ads, lost Google Guaranteed/Screened badge, or got suspended
+- Business DISAPPEARED: Paused ads, lost the Google Verified badge, or got suspended
 
 ### Market Intelligence
 
@@ -83,7 +83,7 @@ LSA rankings are NOT like organic/map pack. The primary factors:
 3. **Proximity** — distance from searcher
 4. **Business hours** — being open when someone searches
 5. **Budget** — having sufficient weekly budget
-6. **Badge status** — Google Guaranteed or Google Screened active
+6. **Badge status** — Google Verified active (replaced Google Guaranteed and Google Screened in October 2025)
 
 ### Reading the Rankings
 
@@ -106,7 +106,7 @@ LSA rankings are NOT like organic/map pack. The primary factors:
 
 | What You Found | Next Action | Skill |
 |----------------|-------------|-------|
-| User not ranking in LSAs | Check if LSA profile is set up, verify Google Guaranteed/Screened badge | `lsa-ads` |
+| User not ranking in LSAs | Check if LSA profile is set up, verify the Google Verified badge | `lsa-ads` |
 | User ranking but in position 5+ | Diagnose: reviews, responsiveness, budget | `lsa-ads`, `review-management` |
 | Competitor has way more reviews | Build review generation strategy to close gap | `review-management` |
 | User wants to enter a new LSA market | Assess competitive density, review requirements, estimated budget | `lsa-ads` |

@@ -295,7 +295,7 @@ With Local SEO Skills fully configured:
 | [local-citations](skills/local-citations) | NAP consistency, citation building, and directory management |
 | [local-link-building](skills/local-link-building) | Local backlink acquisition and digital PR |
 | [local-schema](skills/local-schema) | LocalBusiness structured data and location schema |
-| [lsa-ads](skills/lsa-ads) | Google Local Services Ads (pay-per-lead, Google Guaranteed) |
+| [lsa-ads](skills/lsa-ads) | Google Local Services Ads (pay-per-lead, Google Verified) |
 | [local-search-ads](skills/local-search-ads) | Ads inside the Google Maps local pack |
 | [local-ppc-ads](skills/local-ppc-ads) | Geographically targeted Google Ads |
 | [apple-business-connect](skills/apple-business-connect) | Apple Maps optimization and Apple Business Connect |

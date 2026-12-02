@@ -9,7 +9,7 @@
 ## At a Glance
 
 - Google is the main search engine and Google Maps the main local platform, so the strategy skills apply. Bing has about 8% of searches.
-- **Local Services Ads are not on Google's country list for New Zealand.** Plan on regular Google Ads. One agency claims limited NZ availability (unverified).
+- **Local Services Ads do not run in New Zealand.** Google's official list of 11 LSA countries doesn't include it. The paid local route is regular Google Ads.
 - **Trade review sites replace Angi and Thumbtack:** Builderscrack and NoCowboys. Finda and Yellow (Thryv New Zealand) are the general directories.
 - **The Commerce Commission enforces the Fair Trading Act on reviews.** The TV Shop paid $1.104 million in 2026, partly for staff reviews and for holding back 1–3 star reviews.
 - **Doctors must not encourage patients to post testimonials, even on third-party sites** (Medical Council statement, April 2022). That rules out the usual Google review ask for medical practices.
@@ -34,7 +34,7 @@
 
 ## Paid Local
 
-- **Local Services Ads:** not confirmed. Google's LSA help page lists the US, Canada and nine European countries (Austria, Belgium, France, Germany, Ireland, Italy, Spain, Switzerland, UK). New Zealand is not on it. A third-party agency says LSAs run in NZ for some trades (unverified, conflicts with Google's list). Check eligibility in Google Ads before planning around them. Google is moving LSAs into Google Ads as Performance Max with pay-per-lead goals; non-US accounts move in 2027.
+- **Local Services Ads:** not available. Google's LSA help page lists 11 countries: the US, Canada and nine European countries (Austria, Belgium, France, Germany, Ireland, Italy, Spain, Switzerland, UK). New Zealand is not on it. One agency claims LSAs run in NZ for some trades; Google's own list overrides that. Google is moving LSAs into Google Ads as Performance Max with pay-per-lead goals; non-US accounts move in 2027.
 - **Google Ads notes:** budgets and bids in NZD. Call ads and call assets suit trades.
 - **Other paid platforms:**
   - **Builderscrack:** home-improvement job marketplace; reports over 29,000 tradies and 350,000 verified reviews (self-reported).
@@ -142,13 +142,13 @@ Note: Thryv agreed in September 2026 to sell its print Yellow and White Pages bu
 | semrush-tool, ahrefs-tool | Yes | Both have NZ keyword databases. Volumes are thin outside the main cities. |
 | dataforseo-tool, serpapi-tool | Yes | Set location to New Zealand, language English. |
 | brightlocal-tool, whitespark-tool | Partial (unverified) | Check whether their citation source lists cover NZ before quoting. Use them for rank and review tracking. |
-| lsa-spy-tool | No (unverified) | LSAs are not on Google's NZ list. |
+| lsa-spy-tool | No | LSAs do not run in New Zealand. |
 
 ## Skill Adjustments
 
 | Skill | Adjustment |
 |-------|------------|
-| `lsa-ads` | Skip unless Google Ads shows the account is eligible. Use `local-search-ads` or `local-ppc-ads`. |
+| `lsa-ads` | Skip. LSAs do not run in New Zealand. Use `local-search-ads` or `local-ppc-ads`. |
 | `lsa-spy-tool` | Skip. |
 | `local-citations` | Replace US tiers with "Core Directories" and "Industry Directories" above. Skip Data Axle, Neustar/Localeze, Foursquare as aggregators, BBB, Angi, Thumbtack, Yelp. Add Builderscrack and NoCowboys for trades. |
 | `review-management` | Add NoCowboys, Builderscrack and Finda to monitoring. Replace FTC and US state notes with the Fair Trading Act rules above; never hold back low ratings or route only happy customers to Google. Replace HIPAA notes with the Privacy Act 2020 and the Medical Council statement: **no review requests for medical practices**. Send review asks by email or SMS only with consent under the UEMA. |
@@ -185,7 +185,6 @@ Note: Thryv agreed in September 2026 to sell its print Yellow and White Pages bu
 
 ## Open Questions
 
-- Do LSAs run in New Zealand for any category? Google's list says no; one agency says yes. Check an NZ Google Ads account.
 - What exactly does the Commerce Commission's online reviews infographic say about incentives and removing reviews? The text is only in an image.
 - Confirm the Bachcare fine and year from a Commission source.
 - Does the Dental Council, Physiotherapy Board or another responsible authority ban encouraging third-party reviews in the same way as the Medical Council?

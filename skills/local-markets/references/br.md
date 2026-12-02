@@ -37,7 +37,7 @@
 
 ## Paid Local
 
-- **Local Services Ads:** not available. Google's published LSA country lists (US, Canada and a set of European countries) do not include Brazil. Check eligibility in Google Ads before planning around them, in case this changes.
+- **Local Services Ads:** not available. Google's official list of 11 LSA countries (the US, Canada and nine European countries) does not include Brazil.
 - **Google Ads notes:** call ads and click-to-message work well because customers prefer WhatsApp and calls. Budgets and bids are in BRL.
 - **Other paid platforms:** iFood (commissions and in-app promotion for restaurants); GetNinjas (paid lead marketplace for home and professional services) (unverified: current market share).
 

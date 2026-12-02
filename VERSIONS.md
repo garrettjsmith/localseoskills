@@ -56,7 +56,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | google-search-console-tool | 1.0.0 |
 | local-falcon-tool | 1.0.0 |
 | localseodata-tool | 1.0.0 |
-| lsa-spy-tool | 1.0.0 |
+| lsa-spy-tool | 1.0.1 |
 | screaming-frog-tool | 1.0.0 |
 | semrush-tool | 1.0.0 |
 | serpapi-tool | 1.0.0 |

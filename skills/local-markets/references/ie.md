@@ -36,7 +36,8 @@
 
 ## Paid Local
 
-- **Local Services Ads:** available for home services (Google Guaranteed).
+- **Local Services Ads:** available for home services. Ireland is one of 11 countries on Google's LSA list.
+  - **Badge:** Google Verified since 20 October 2025, replacing Google Guaranteed. The money-back guarantee ended; don't promise one.
   - The December 2020 launch covered 16 categories: appliance repair, carpet cleaning, electrician, garage door, house cleaner, HVAC, junk removal, lawn care, mover, pest control, plumber, roofer, tree service, water damage, window cleaner, window repair.
   - Search Engine Land reported in 2020 that Google Screened (professional services) was not rolling out in Europe (unverified: page blocked, seen only in search summary). The 2023 expansion to legal and estate agency firms was announced for London only.
   - Google's LSA help page lists Ireland in its country selector, but the current Irish category list is not published there. Check eligibility in Google Ads.
@@ -144,7 +145,7 @@ The **ASAI Code** (7th edition) applies to all marketing communications, includi
 
 | Skill | Adjustment |
 |-------|------------|
-| `lsa-ads` | Use only for home services categories. Assume no Google Screened (lawyers, estate agents) unless Google Ads shows eligibility. |
+| `lsa-ads` | Use only for home services categories. Assume no professional categories (lawyers, estate agents) unless Google Ads shows eligibility. Badge is Google Verified. |
 | `local-citations` | Replace US tiers with the lists above. Skip Data Axle, Neustar/Localeze, BBB, Angi, Thumbtack, Yellow Pages (US). Add Golden Pages, 11890.ie and Irish secondary directories. |
 | `review-management` | Apply the Consumer Rights Act 2022 and Google policy: no fake reviews, no incentives, no gating. Replace HIPAA with GDPR and professional confidentiality. Drop BBB and Yelp as priorities. |
 | `gbp-optimization` | Include the Eircode in the address. Do not use registered-office addresses. |
@@ -171,7 +172,7 @@ The **ASAI Code** (7th edition) applies to all marketing communications, includi
 
 ## Open Questions
 
-- Current LSA category list for Ireland, and whether any Google Screened categories are available.
+- Current LSA category list for Ireland, and whether any professional categories (lawyers, estate agents) are available.
 - Do the Consumer Rights Act 2022 or CCPC guidance treat review gating or disclosed incentives as unfair practices? Cite the sections.
 - Does a plain review request count as direct marketing under S.I. 336/2011? Does the existing-customer exemption apply to SMS the same way as email?
 - Exact advertising paragraphs in the Medical Council 9th edition Guide and the Dental Council 2022 Code.

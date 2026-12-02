@@ -9,7 +9,7 @@
 ## At a Glance
 
 - Google is the main search engine and Google Maps the main local platform, so the strategy skills apply. Bing has about a fifth of desktop searches.
-- **Local Services Ads run in the UK.** Home services carry the Google Guaranteed badge. Lawyers and estate agents carry Google Screened; they launched for the London area in 2023.
+- **Local Services Ads run in the UK.** They cover home services, plus lawyers and estate agents (launched for the London area in 2023; no wider rollout confirmed). All carry the Google Verified badge, which replaced Google Guaranteed and Google Screened in October 2025.
 - **Trade platforms matter for home services.** Checkatrade, TrustATrader, Rated People, MyBuilder, Bark and Which? Trusted Traders take the place of Angi, Thumbtack and BBB.
 - **Fake reviews are a banned practice under the DMCC Act 2024** (in force 6 April 2025). The CMA can fine up to 10% of global turnover without going to court. Review gating and hidden incentives are covered.
 - **UK GDPR + PECR** govern review requests and marketing by email, SMS and phone. TPS screening applies to marketing calls.
@@ -37,10 +37,11 @@
 
 ## Paid Local
 
-- **Local Services Ads:** available.
-  - **Home services (Google Guaranteed):** Google's UK page lists appliance repair, carpentry, carpet cleaning, countertop services, electrical, fencing, flooring, foundations, garage door, general contracting, handyman, home improvement, home inspection, house cleaning, HVAC, junk removal, landscaping, lawn care, moving, pest control, plumbing, pool cleaning and contracting, roofing, siding, snow removal, tree surgeon, water damage, window cleaning and window services.
-  - **Professional services (Google Screened):** estate agents and lawyers (insolvency, corporate, contract, criminal, probate, family, immigration, IP, employment, litigation, malpractice, personal injury, property, tax, road traffic, general "lawyer").
-  - **Area:** Google announced legal and estate agency LSAs for the London area in September 2023. BrightLocal lists several of these categories as Greater London only. Google's current UK page shows no area limit. Check eligibility in Google Ads for any business outside London.
+- **Local Services Ads:** available. The UK is one of 11 countries on Google's LSA list.
+  - **Badge:** Google Verified since 20 October 2025, replacing Google Guaranteed (home services) and Google Screened (professional services). The Google Guarantee money-back program ended. Don't promise customers a guarantee.
+  - **Home services:** Google's UK page lists appliance repair, carpentry, carpet cleaning, countertop services, electrical, fencing, flooring, foundations, garage door, general contracting, handyman, home improvement, home inspection, house cleaning, HVAC, junk removal, landscaping, lawn care, moving, pest control, plumbing, pool cleaning and contracting, roofing, siding, snow removal, tree surgeon, water damage, window cleaning and window services.
+  - **Professional services:** estate agents and lawyers (insolvency, corporate, contract, criminal, probate, family, immigration, IP, employment, litigation, malpractice, personal injury, property, tax, road traffic, general "lawyer").
+  - **Area:** Google announced legal and estate agency LSAs for the London area in September 2023. No source found confirms a wider rollout, and Google's help page doesn't break categories down by country. Treat lawyers and estate agents as London-only unless Google's eligibility checker accepts the business's postcode.
   - **Verification:** UK checks cover licences where applicable, business registration and insurance. Google asks for UK business registration for professional categories.
 - **Google Ads notes:** budgets and bids in GBP. Call ads and call assets work well for trades. Legal ads for claims management are restricted (see Regulated Professions).
 - **Other paid platforms:**
@@ -179,7 +180,7 @@ The ASA's CAP Code applies to all of them, including a business's own website an
 
 | Skill | Adjustment |
 |-------|------------|
-| `lsa-ads` | Use, with UK categories and Google Screened for lawyers and estate agents (confirm area eligibility outside London). Replace US licence and insurance checks with UK business registration, licence where applicable and insurance. |
+| `lsa-ads` | Use, with UK categories. Lawyers and estate agents: London only unless the eligibility checker accepts the postcode. Badge is Google Verified. Replace US licence and insurance checks with UK business registration, licence where applicable and insurance. |
 | `local-citations` | Replace US tiers with the lists above. Skip Data Axle, Neustar/Localeze, BBB, Angi, Thumbtack, Yellow Pages (US). Add Yell, Thomson Local, Scoot, 118 Information, BT Phone Book, FreeIndex and trade platforms. |
 | `review-management` | Add Trustpilot and trade platforms to monitoring. Apply DMCC Act and CMA208: no gating, no hidden incentives, no conditional refunds. Replace HIPAA with UK GDPR and professional confidentiality. Drop BBB. |
 | `gbp-optimization` | Do not use registered-office or virtual-office addresses. Use UK category names. |
@@ -194,7 +195,7 @@ The ASA's CAP Code applies to all of them, including a business's own website an
 ## Sources
 
 - Search engine share: [Statcounter UK, all platforms](https://gs.statcounter.com/search-engine-market-share/all/united-kingdom); [Statcounter UK, desktop](https://gs.statcounter.com/search-engine-market-share/desktop/united-kingdom) (checked 2026-12-02)
-- LSA: [Google UK Local Services Ads page](https://business.google.com/uk/ad-solutions/local-service-ads/); [Google blog, London legal and estate agents, Sept 2023](https://blog.google/products/ads-commerce/a-new-way-for-legal-firms-and-estate-agents-to-reach-more-customers/); [Google LSA help](https://support.google.com/localservices/answer/6224841); [BrightLocal LSA guide](https://www.brightlocal.com/learn/google-local-services-ads/) (checked 2026-12-02)
+- LSA: [Google UK Local Services Ads page](https://business.google.com/uk/ad-solutions/local-service-ads/); [Google blog, London legal and estate agents, Sept 2023](https://blog.google/products/ads-commerce/a-new-way-for-legal-firms-and-estate-agents-to-reach-more-customers/); [Google LSA help](https://support.google.com/localservices/answer/6224841); [BrightLocal LSA guide](https://www.brightlocal.com/learn/google-local-services-ads/); [About Google Verified badge](https://support.google.com/localservices/answer/16498018) (checked 2026-12-02)
 - Fake reviews: [CMA208 Fake reviews guidance](https://www.gov.uk/government/publications/fake-reviews-cma208); [CMA press release, new regime in force](https://www.gov.uk/government/news/cma-to-boost-consumer-and-business-confidence-as-new-consumer-protection-regime-comes-into-force); [CMA, 5 businesses investigated over reviews](https://www.gov.uk/government/news/fake-and-misleading-reviews-5-businesses-under-cma-investigation); [Linklaters summary](https://www.linklaters.com/en/insights/blogs/linkingcompetition/2025/may/consumer-deep-dive_fake-reviews) (checked 2026-12-02)
 - CAP Code Section 3: [ASA, CAP Code misleading advertising](https://www.asa.org.uk/type/non_broadcast/code_section/03.html) (checked 2026-12-02)
 - Botox advertising: [ASA, Botox and non-surgical cosmetic interventions](https://www.asa.org.uk/advice-and-resources/cap-bitesize/rules-for-advertising-botox.html); [ASA Botox FAQs](https://www.asa.org.uk/news/botox-frequently-asked-questions-faqs.html) (checked 2026-12-02)
@@ -209,7 +210,7 @@ The ASA's CAP Code applies to all of them, including a business's own website an
 
 ## Open Questions
 
-- Are legal and estate agent LSAs still limited to Greater London, or available UK-wide now?
+- Are legal and estate agent LSAs still limited to London? Check the eligibility tool with a non-London postcode.
 - Does a plain review request (no offer) count as direct marketing under PECR? The ICO has no specific guidance found.
 - Does Scoot still syndicate to partner sites, and who owns it? Is Central Index still active?
 - Current pricing and lead-sharing rules for Checkatrade, TrustATrader, Rated People, MyBuilder and Bark.
