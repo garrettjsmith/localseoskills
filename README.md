@@ -9,7 +9,7 @@
   <a href="https://agentskills.io/specification.md"><img alt="Agent Skills spec" src="https://img.shields.io/badge/Agent%20Skills-spec-16A34A"/></a>
 </p>
 
-# Open-Source Claude SEO Tool for Local Search
+# Open-Source Local SEO Skills for AI Agents and LLM Workflows
 
 <p align="center">
   <strong>39 open-source skills that turn your AI agent into a local SEO specialist.</strong><br/>
