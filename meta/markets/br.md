@@ -33,7 +33,6 @@ All checked 2026-12-02.
 
 ## Open Questions
 
-- Google's relocation guidance conflicts between its policy overview and its reviews page. Recheck which one Google support follows.
 - Does a clinic's review request count as processing health data under LGPD, so that consent is required? No ANPD guidance found.
 - CFO set up a working group in 2025 to revise the advertising chapter of the dental ethics code. Recheck for a new code or changes to art. 44.
 - Advertising rules for CFP, COFFITO, CFN and CFMV: not yet checked.

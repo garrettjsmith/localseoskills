@@ -32,7 +32,7 @@
 - **WhatsApp chat:** a verified profile can add a WhatsApp click-to-chat link under Edit profile > Contact > Chat. Google says chat is only offered in select regions; Brazil was the launch market (June 2024).
 - **Free GBP websites ended in March 2024** (global change). Many small Brazilian businesses had relied on them and now need their own site, even a one-page one.
 - **Business name:** use the real-world name on the storefront, as Google's guidelines require. Keyword-stuffed names ("Marmitaria Boa Comida Marmitex Barato SP") lead to suspensions.
-- **Moving address:** Google's help pages disagree. The policy overview says a relocated business must mark the old profile permanently closed and create a new one. The reviews page says not to create a new profile for a change of location and that reviews move automatically if the name stays the same. Follow the policy page as it reads at the time and ask Google support to move the reviews; do not delete or abandon the old profile.
+- **Moving address or renaming:** same Google rules as everywhere; follow "Moves, Rebrands and Ownership Changes" in `gbp-optimization` (close the old profile, create a new one, ask support to move reviews).
 - **Home-service businesses** (plumbers, electricians, AC technicians, pest control) should hide the address and list service areas, as in `service-area-seo`.
 - Category and attribute names appear in Portuguese in the GBP interface. Map them to the English names when following other skills.
 
@@ -149,7 +149,7 @@ Each profession's council sets advertising rules. They apply to GBP posts, revie
 | `lsa-spy-tool` | Skip. |
 | `local-citations` | Replace the US tiers with "Core Directories" and "Industry Directories" above. Data Axle, Neustar/Localeze, BBB, Angi and Thumbtack are not in Whitespark's Brazil list. |
 | `review-management` | Add Reclame Aqui to monitoring and response. Send review asks by WhatsApp only to customers who opted in; for health clients, use consent collected at intake. Check council rules before replying to reviews for health and legal clients. |
-| `gbp-optimization` | Offer video verification when Google allows it. Keep the real-world business name. On a move, check Google's current relocation rule (its pages conflict) and ask support to move reviews. Add the WhatsApp chat link. |
+| `gbp-optimization` | Offer video verification when Google allows it. Keep the real-world business name. On a move or rename, follow `gbp-optimization` "Moves, Rebrands and Ownership Changes". Add the WhatsApp chat link. |
 | `gbp-posts` | Apply council advertising rules: no prices for dentists or lawyers; doctors may show prices; no promised results for any of them. |
 | `bing-places` | Do not skip. Bing has 7–10% of searches overall and 16–20% on desktop. |
 | `local-landing-pages` | Include the bairro in every address. Consider pages per bairro for metro areas, each with unique content. |
