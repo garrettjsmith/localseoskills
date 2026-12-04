@@ -45,13 +45,14 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | review-management | 1.2.1 |
 | service-area-seo | 1.0.0 |
 
-## Tool Skills (12)
+## Tool Skills (13)
 
 | Skill | Version |
 |-------|---------|
 | ahrefs-tool | 1.0.0 |
 | brightlocal-tool | 1.0.0 |
 | dataforseo-tool | 1.0.0 |
+| gbp-tools-tool | 1.0.0 |
 | google-analytics-tool | 1.0.0 |
 | google-search-console-tool | 1.0.0 |
 | local-falcon-tool | 1.0.0 |

@@ -59,7 +59,7 @@ Most skill libraries stop at instructions. Local SEO Skills adds the three thing
 
 ## Install
 
-Pick the path for your setup. However you install, the 40 skills end up where your agent can find them.
+Pick the path for your setup. However you install, the 41 skills end up where your agent can find them.
 
 ### Claude Code (CLI, recommended)
 
@@ -158,7 +158,7 @@ You: "Pick up where we left off on Keystone Insurance"
 
 - **26 strategy skills:** GBP optimization, audits, citations, reviews, keywords, geogrid, content, AI visibility, multi-location SEO, client deliverables, a dispatch router that picks the right skills for every request, and more
 - **1 market skill:** country facts (directories, review sites, ad availability, privacy and advertising law) for businesses outside the US. Covers Brazil, the UK, Ireland, Canada, Australia and New Zealand so far
-- **12 tool skills:** MCP integrations for [Local SEO Data](https://localseodata.com), Local Falcon, LSA Spy, SerpAPI, Semrush, Ahrefs, BrightLocal, DataForSEO, Whitespark, Google Search Console, Google Analytics, and Screaming Frog
+- **13 tool skills:** MCP integrations for [Local SEO Data](https://localseodata.com), [GBP Tools](https://gbptools.com), Local Falcon, LSA Spy, SerpAPI, Semrush, Ahrefs, BrightLocal, DataForSEO, Whitespark, Google Search Console, Google Analytics, and Screaming Frog
 - **15 scheduled task templates:** monitoring, reporting, execution, and prospecting workflows that run on Anthropic's cloud, even when your computer is off
 - **1 brief system:** persistent work state per business and location, compounding history over time
 - **3 foundational docs:** how local search works, glossary, and tool routing
@@ -311,6 +311,7 @@ With Local SEO Skills fully configured:
 | Skill | Tool | What It Covers |
 |-------|------|----------------|
 | [localseodata-tool](skills/localseodata-tool) | **Local SEO Data** | **Default.** 54 tools: SERP data, business profiles, reviews, citations, audits, keywords, AI visibility, geogrid scans, competitor analysis |
+| [gbp-tools-tool](skills/gbp-tools-tool) | GBP Tools | Act on the profiles you manage: review reply and post drafts, profile fixes, approvals across clients, monthly report links |
 | [local-falcon-tool](skills/local-falcon-tool) | Local Falcon | Geogrid trend reports, recurring campaigns, Falcon Guard (GBP monitoring), AI platform scans |
 | [lsa-spy-tool](skills/lsa-spy-tool) | LSA Spy | LSA market-level ranking tracking and competitive intelligence over time |
 | [serpapi-tool](skills/serpapi-tool) | SerpAPI | Live SERP data (fallback if LocalSEOData not connected, or for non-Google engines) |

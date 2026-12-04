@@ -18,6 +18,7 @@ Index of tools used across local SEO workflows. Each tool has a full skill with 
 | Tool | Category | Integration | Skill |
 |------|----------|-------------|-------|
 | **LocalSEOData** | **Default data source** — SERP, audits, reviews, citations, keywords, AI visibility, geogrid, competitor analysis (54 tools) | **MCP** (connected) | `localseodata-tool` |
+| GBP Tools | Act on managed profiles: review reply and post drafts, profile fixes, approvals across clients, report links | **MCP Available** | `gbp-tools-tool` |
 | Local Falcon | Geogrid trends, recurring campaigns, GBP monitoring, AI platform scans | **MCP** (connected) | `local-falcon-tool` |
 | LSA Spy | LSA market-level ranking tracking and competitive intelligence | **MCP** (connected) | `lsa-spy-tool` |
 | SerpAPI | Live SERP data (fallback if LocalSEOData not connected, or non-Google engines) | **MCP** (connected) | `serpapi-tool` |
@@ -58,6 +59,13 @@ LocalSEOData is the default data tool for LocalSEOSkills. Check here first befor
 ## Specialist Tools
 
 Use these when LocalSEOData can't cover the need.
+
+### GBP Tools
+
+**Integration:** MCP Available (API key from Settings > API & MCP)
+**Skill:** `gbp-tools-tool`
+**MCP Server:** `https://app.gbptools.com/api/mcp`
+**Use for:** the execution layer on profiles the user manages: drafting and approving review replies and posts, approving profile fixes, the monthly report link. Not for research on other businesses (use LocalSEOData).
 
 ### Local Falcon
 **Integration:** MCP (connected)

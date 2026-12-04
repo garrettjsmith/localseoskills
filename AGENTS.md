@@ -62,10 +62,11 @@ localseoskills/
 │   ├── review-management/SKILL.md
 │   ├── service-area-seo/SKILL.md
 │   │
-│   │   # Tool skills (12) — HOW to execute in specific tools
+│   │   # Tool skills (13) — HOW to execute in specific tools
 │   ├── ahrefs-tool/SKILL.md
 │   ├── brightlocal-tool/SKILL.md
 │   ├── dataforseo-tool/SKILL.md
+│   ├── gbp-tools-tool/SKILL.md
 │   ├── google-analytics-tool/SKILL.md
 │   ├── google-search-console-tool/SKILL.md
 │   ├── local-falcon-tool/SKILL.md
@@ -122,7 +123,7 @@ localseoskills/
 
 Tell the agent what to do for a local SEO task. Reference tool categories, not specific tools. Example: `local-citations` defines the citation audit and fix process, then points to `docs/tool-routing` for tool selection.
 
-### Tool Skills (12)
+### Tool Skills (13)
 
 Tell the agent when and how to use a specific tool, what the data means, and what to do with results. Named `*-tool` (e.g., `localseodata-tool`, `local-falcon-tool`). Each includes:
 - When to use this tool vs alternatives
