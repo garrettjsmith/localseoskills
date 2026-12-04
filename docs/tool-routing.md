@@ -114,6 +114,13 @@ Skill: `whitespark-tool`
 
 Skill: `local-falcon-tool`
 
+### Acting on Profiles You Manage (replies, posts, fixes, approvals)
+| Tool | Notes |
+|------|-------|
+| **GBP Tools** | Drafts and approves review replies and posts, approves profile fixes, report links. Needs a GBP Tools account and API key. |
+
+Skill: `gbp-tools-tool`
+
 ### Bulk Data Operations (1000+ queries)
 | Tool | Notes |
 |------|-------|
