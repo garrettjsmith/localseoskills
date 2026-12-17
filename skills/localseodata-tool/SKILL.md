@@ -23,7 +23,7 @@ LocalSEOData covers most local SEO data needs in one place. Only use other tools
 | Full SERP with all features | ✅ `organic_serp` | — |
 | Google Maps results | ✅ `maps` | — |
 | Local Finder results | ✅ `local_finder` | — |
-| Geogrid ranking scan | ✅ `geogrid_scan` | Local Falcon for Falcon Guard |
+| Geogrid ranking scan (Google, Apple or Bing) | ✅ `geogrid_scan` | — |
 | Business profile data | ✅ `business_profile` | — |
 | Google reviews | ✅ `google_reviews` | — |
 | Multi-platform reviews | ✅ `multi_platform_reviews` | — |
@@ -37,7 +37,7 @@ LocalSEOData covers most local SEO data needs in one place. Only use other tools
 | Keyword opportunities | ✅ `keyword_opportunities` | — |
 | Keyword suggestions | ✅ `keyword_suggestions` | — |
 | Related keywords | ✅ `related_keywords` | — |
-| Search volume data | ✅ `search_volume` | `keyword_suggestions` also includes volume |
+| Search volume data | ✅ `search_volume` | — |
 | Keyword trends | ✅ `keyword_trends` | — |
 | Keywords a site ranks for | ✅ `keywords_for_site` | — |
 | Backlink summary | ✅ `backlink_summary` | Ahrefs for deep backlink analysis |
@@ -52,17 +52,20 @@ LocalSEOData covers most local SEO data needs in one place. Only use other tools
 | Raw AI/LLM response for a prompt | ✅ `ai_llm_response` | — |
 | AI scraper (extract from AI results) | ✅ `ai_scraper` | — |
 | AI competitor comparison | ✅ `ai_compare` | — |
+| Apple Maps rankings and listing | ✅ `apple_maps`, `apple_business_profile` | — |
+| Bing local rankings and listing | ✅ `bing_local`, `bing_business_profile` | — |
 | Local Services Ads data | ✅ `local_services_ads` | LSA Spy for market-level tracking over time |
 | Competitor ad intelligence | ✅ `competitor_ads` | — |
 | Business listings by category | ✅ `business_listings` | — |
 | Brand mentions | ✅ `brand_mentions` | — |
 | Q&A from GBP | ✅ `qa` | — |
 | Local authority score | ✅ `local_authority` | — |
-| Rank tracking on a schedule (daily, weekly, monthly) | ✅ `monitor_create`, `monitor_results` | — |
+| Tracking on a schedule: rankings, geogrids, AI answers, new reviews, GBP changes | ✅ `monitor_create`, `monitor_results` | — |
 | How often an AI names a business (a rate, not one answer) | ✅ `ai_sample` | — |
 | Why AI answers recommend competitors | ✅ `ai_citation_gap` | — |
+| Whether a business an AI named is the client | ✅ `ai_match` | — |
+| A shareable image of a finished geogrid | ✅ `geogrid_map` | — |
 | Earlier results already paid for | ✅ `history_search`, `history_get` (free) | — |
-| GBP change monitoring | ❌ | Local Falcon (Falcon Guard) |
 | Deep backlink analysis (anchors, lost links) | ❌ | Ahrefs |
 | Full site crawl (technical SEO) | ❌ | Screaming Frog |
 | Actual traffic/conversion data | ❌ | Google Analytics |
@@ -71,29 +74,19 @@ LocalSEOData covers most local SEO data needs in one place. Only use other tools
 
 ## Location Resolution
 
-Many endpoints require a location string. **The required format varies by endpoint type:**
+Most tools take a plain `location` like `"Buffalo, NY"`. State and province abbreviations are expanded for you, so `"Buffalo, NY"` and `"Buffalo, New York"` both work.
 
-| Endpoint Group | Format | Example |
-|---------------|--------|---------|
-| SERP (organic_serp, local_pack, local_services_ads) | Canonical from `location_search` | `"Syracuse, NY,New York,United States"` |
-| Maps, Local Finder | Canonical from `location_search` | `"Syracuse, NY,New York,United States"` |
-| Business (profile, health, reviews, qa, listings) | City, ST | `"Buffalo, NY"` |
-| Reviews (multi_platform, velocity, reputation_audit) | City, ST | `"Buffalo, NY"` |
-| Competitor (competitor_gap, competitor_ads) | City, ST | `"Buffalo, NY"` |
-| Citation audit | Full address + phone (not location param) | `address: "123 Main St, Buffalo, NY 14201"` |
-| Keyword endpoints (US) | City, Full State Name | `"Syracuse, New York"` |
-| Keyword endpoints (Canada) | City, Province Abbreviation | `"Port Colborne, ON"` |
-| AI endpoints (keyword-data, visibility, mentions) | City, Full State Name | `"Syracuse, New York"` |
-| Local audit, local authority | City, ST | `"Buffalo, NY"` |
-| Geogrid scan | City, ST | `"Buffalo, NY"` |
-| Business listings | City, ST | `"Buffalo, NY"` |
-| Brand mentions | Business name only (no location) | `business_name: "Ace Plumbing"` |
+| Tool group | What to pass |
+|------------|--------------|
+| Search, maps, reviews, business, audits, geogrid, competitor | `location: "Buffalo, NY"` |
+| Citation audit | The full `address` and `phone`, not a `location` |
+| Brand mentions | The business name only |
+| Reviews for a chain or franchise | The store's `place_id` from `business_profile`. A name and city lookup can come back empty for chains |
 
-**Note:** The API now normalizes US state and Canadian province abbreviations automatically (e.g. "NY" to "New York", "ON" to "Ontario"). Both "Buffalo, NY" and "Buffalo, New York" should work for all endpoints.
-
-- Use `location_search` first to resolve the exact location name (free, 0 credits, **GET** not POST)
-- For Maps/Local Finder: use the canonical `name` field from `location_search` exactly (commas, no spaces after commas)
-- For keyword/AI endpoints: "City, State" format works (abbreviations are expanded server-side)
+- `location_search` is free. Use it when a call returns nothing for a place, or the name is ambiguous ("Hamilton" against "Hamilton Township"). It takes `q` (the name), and optionally `state` and `country`.
+- **Some results are country-wide whatever location you pass:** `ai_mentions`, `ai_top_sources`, `ai_top_pages`, `ai_keyword_data`, `keyword_overview`, `keywords_for_site` and `keyword_trends`. Do not present those numbers as local.
+- `search_volume` and `keyword_suggestions` return local numbers where they exist and fall back to the country. Check `volume_scope` and `location_used` in the response before calling a number local.
+- For AI answers about a specific town, use `ai_scraper`, `ai_mode` or `ai_sample`.
 
 ---
 
@@ -122,21 +115,19 @@ This replaces manually combining data from 3-4 different tools.
 business: "Ace Plumbing"
 keyword: "plumber near me"
 location: "Buffalo, NY"
-grid_size: "7x7"    # 3x3 to 25x25; 5x5 is the default
+grid_size: "7x7"    # odd sizes from 3x3 to 25x25; 5x5 is the default
 radius_miles: 3     # default 3
 ```
 
-This is an async operation — the tool polls until results are ready. Returns a rank grid, average rank, and coverage stats.
+Returns a rank grid, average rank, and coverage stats. Pass `place_id` instead of the name when you have it: it is more reliable. `engine` is `google` (default), `apple` or `bing`.
 
-**Credit costs:** 2 credits per grid point. 3x3 = 18, 5x5 = 50, 7x7 = 98, 9x9 = 162, up to 25x25 = 1,250. Confirm with the user before any scan, and always before a large grid.
+**Credit costs:** on Google, 2 credits per grid point: 3x3 = 18, 5x5 = 50, 7x7 = 98, 9x9 = 162, up to 25x25 = 1,250. On Apple or Bing, 3 per point, up to 11x11. Confirm with the user before any scan, and always before a large grid.
+
+**If the scan returns a `job_id` instead of a grid,** collect it with `geogrid_status` (free). Do not scan again. `geogrid_map` (2 credits) turns a finished scan's `job_id` into a shareable map image.
 
 **For interpretation:** Load the `geogrid-analysis` strategy skill.
 
-**Recurring scans:** `monitor_create` runs the same keywords on a schedule (daily, weekly or monthly) and `monitor_results` shows what changed. Setting a monitor up is free; each run costs the normal price of its calls (the scan price per keyword for a geogrid). A weekly 7x7 on one keyword is 98 credits a week, so state the recurring cost before creating one.
-
-**Limitations vs Local Falcon:**
-- No Falcon Guard (no GBP change monitoring)
-- No AI platform grid scans (use the AI visibility endpoints instead)
+**Recurring scans:** `monitor_create` runs the same keywords on a schedule and `monitor_results` (free) shows what changed. See "Tracking Over Time" below. A weekly 7x7 on one keyword is 98 credits a week.
 
 ### Business Profile Pull
 
@@ -158,7 +149,7 @@ Returns: name, rating, reviews, address, phone, website, hours, categories, attr
 
 | Need | Endpoint | Credits |
 |------|----------|---------|
-| Read recent reviews | `google_reviews` | 1 per 10 reviews (`sentiment: true` adds 7 per 10) |
+| Read recent reviews | `google_reviews` | 1 per 10 reviews. `sentiment: true` adds 7 for 10 reviews, 21 for 20, 28 for 30, 35 for 40, 42 for 50 or more |
 | Reviews across Google, Bing and Apple Maps | `multi_platform_reviews` | 9 (Google 1, Bing 3, Apple 5) |
 | Review velocity over time | `review_velocity` | 6 (`sentiment: true` adds up to 42) |
 | Full reputation audit | `reputation_audit` | 30 (`sentiment: true` adds up to 42) |
@@ -188,17 +179,19 @@ Checks 18 core directories (Yelp, BBB, Facebook, YellowPages, etc.) plus the set
 
 | Need | Endpoint | Credits | Notes |
 |------|----------|---------|-------|
-| Keyword ideas for a business | `keyword_opportunities` | 4 (+20 per competitor domain checked) | Best starting point, and the cheapest |
+| Keyword ideas for a business | `keyword_opportunities` | 4 (+20 per competitor domain, up to 3) | Best starting point, and the cheapest. Takes `business_name` and `location`, not a keyword |
 | Suggestions from a seed keyword | `keyword_suggestions` | 92 | Includes volume |
 | Search volume for specific keywords | `search_volume` | 72 flat, any number of keywords | Send every keyword in one call |
-| Volume, difficulty and intent | `keyword_overview` | 10 to 116 by keyword count | Country-level only |
+| Volume, difficulty and intent | `keyword_overview` | 10 for one keyword, 11 for 10, 20 for 100, 116 for 1,000 | Country-level only |
 | Related keywords | `related_keywords` | 72 | — |
-| Keywords a domain ranks for | `keywords_for_site` | 20 | — |
-| Keyword trends over time | `keyword_trends` | 9 | — |
+| Keywords a domain ranks for | `keywords_for_site` | 20 | Country-level |
+| Keyword trends over time | `keyword_trends` | 9 | Country-level |
 
 **Start with `keyword_opportunities`** — it finds keywords based on the business category and location, shows difficulty, current rank, and volume. Best starting point for strategy.
 
-Use `keyword_suggestions` when the user has a specific seed keyword and wants variations. The keyword tools other than `keyword_opportunities` cost 72 credits or more a call: say the cost first, and batch keywords into one `search_volume` call instead of several.
+Use `keyword_suggestions` when the user has a specific seed keyword and wants variations. `keyword_suggestions`, `search_volume` and `related_keywords` cost 72 credits or more a call: say the cost first, and send every keyword in one `search_volume` call instead of several.
+
+**Reading volume numbers:** a null `search_volume` means no data, not zero searches. Below about 500 searches a month, cost-per-click, competition and month-to-month changes are noise: report the volume and leave those out.
 
 ### Competitor Analysis
 
@@ -226,35 +219,69 @@ Returns ranking gaps, review count differences, and rating advantages vs competi
 |------|----------|---------|
 | Does Google show an AI Overview? | `ai_overview` | 2 |
 | What does Google AI Mode say? | `ai_mode` | 2 |
-| The AI's answer text, cheaply | `ai_scraper` | 4 |
-| Raw LLM response for a prompt | `ai_llm_response` | 8 standard, 20 premium, 40 frontier model |
-| How often an AI names a business | `ai_sample` (collect with `ai_sample_status`, free) | 4 per sample on ChatGPT or Gemini, 2 on Google AI Mode |
-| Keyword-level AI data | `ai_keyword_data` | 9 to 16 by keyword count |
-| Where does AI mention this brand? | `ai_mentions` | 81 to 160 |
+| The AI's answer text, cheaply | `ai_scraper` (ChatGPT, Gemini) | 4 |
+| One model's answer to a prompt | `ai_llm_response` (ChatGPT, Claude, Gemini, Perplexity) | 8 standard, 20 premium, 40 frontier model. With `web_search: true`: 24 on ChatGPT, 27 on Gemini, 40 on Claude |
+| How often an AI names a business | `ai_sample`, collected with `ai_sample_status` (free) | 4 per sample on ChatGPT or Gemini, 2 on Google AI Mode |
+| Is a business the AI named the client? | `ai_match` | 5 (1 without the target lookup) |
+| Keyword-level AI data | `ai_keyword_data` | 9 for one keyword up to 16 for 100 |
+| Which prompts to track for a business | `ai_prompt_set`, collected with `ai_prompt_set_status` (free) | 25, plus 20 per extra office |
+| Where AI answers mention a keyword's businesses | `ai_mentions` | 88 at the default limit (81 to 160) |
 | Which sites do AI models cite? | `ai_top_sources` | 81 |
 | Which pages do AI models cite? | `ai_top_pages` | 81 |
 | How visible is a domain across AI? | `ai_visibility` | 81 |
 | Compare domains | `ai_compare` | 81 per domain |
-| Why competitors are recommended instead | `ai_citation_gap` (collect with `ai_citation_gap_status`, free) | 84 by default |
-| Which prompts to track for a business | `ai_prompt_set` (collect with `ai_prompt_set_status`, free) | 25 |
+| Why competitors are recommended instead | `ai_citation_gap`, collected with `ai_citation_gap_status` (free) | 84 by default |
 
-**Start with `ai_overview`** (2 credits) to check if an AI Overview exists for the keyword. The domain-level tools (`ai_visibility`, `ai_mentions`, `ai_top_sources`, `ai_top_pages`, `ai_compare`) cost 81 credits or more a call: say the cost before running one. They measure ChatGPT and Google; `ai_llm_response` is the tool that can ask Claude, Gemini or Perplexity directly.
+**Start with `ai_overview`** (2 credits) to check if an AI Overview exists for the keyword. The domain-level tools (`ai_visibility`, `ai_mentions`, `ai_top_sources`, `ai_top_pages`, `ai_compare`) cost 81 credits or more a call, measure ChatGPT and Google only, and are country-wide. Say the cost before running one.
 
-**A question about how often** ("am I showing up in ChatGPT?") is a question about a rate. One `ai_scraper` or `ai_mode` call cannot answer it, because the model writes a new answer each time. Use `ai_sample`, which runs the prompt 2 to 25 times.
+**A question about how often** ("am I showing up in ChatGPT?") is a question about a rate. One `ai_scraper` or `ai_mode` call cannot answer it, because the model writes a new answer each time. Use `ai_sample`, which asks the same question several times:
+```
+keyword: "Our basement is flooding in Orchard Park, NY. Who can come out tonight?"   # the prompt goes in `keyword`
+platform: "chat_gpt"    # chat_gpt, gemini, or google_ai_mode
+samples: 10             # 2 to 25, required
+location: "Orchard Park, NY"
+```
+It returns a `job_id`: wait about 30 seconds, then poll `ai_sample_status`.
 
-**`ai_llm_response`** lets you send a prompt directly to an LLM and see the response. Useful for checking what ChatGPT/Gemini says about a business.
+**Reading a sample:**
+- `recommended_businesses` is the shortlist the answer actually recommends. Quote `shortlist_rank` and `shortlist_rate` when asked "does AI recommend us".
+- `businesses` is the platform's listing of businesses, which often differs from the shortlist. Gemini has no listing, so an empty `businesses` there means nothing.
+- A refusal is counted in `samples_refused`, not as the business being absent. Rates use `samples_returned`.
+- Do not decide whether an AI named the client by comparing names or domains yourself. Pass the businesses to `ai_match`.
+
+**`ai_llm_response`** sends a prompt (up to 500 characters) to one model. For a question about real local businesses, pass `web_search: true`, or the model may answer from memory.
 ```
 prompt: "Best plumber in Buffalo NY"
-platform: "chat_gpt"    # Options: chat_gpt, claude, gemini, perplexity
+platform: "chat_gpt"    # chat_gpt, claude, gemini, perplexity
 ```
 
-**`ai_keyword_data`** returns AI-specific metrics for keywords (uses `keywords` array, not singular).
-```
-keywords: ["plumber buffalo", "emergency plumber buffalo ny"]
-location: "Buffalo, New York"
-```
+**`ai_mentions`, `ai_top_sources` and `ai_top_pages`** take a `keyword`. **`ai_visibility`** takes a `domain` and a `keywords` array (1 to 10). **`ai_keyword_data`** takes a `keywords` array. **`ai_compare`** takes `domains` (2 to 5) and `keywords` (1 to 10) and may return sparse data for smaller businesses.
 
-**`ai_compare`** compares AI visibility across domains. Requires `domains` (array of 2-5) and `keywords` (array of 1-10). May return sparse data for smaller businesses.
+`ai_overview`, `ai_mode`, `ai_llm_response` and `ai_scraper` are cached for an hour. Pass `fresh: true` only when you mean to ask the same thing again.
+
+### Apple Maps and Bing
+
+| Need | Endpoint | Credits |
+|------|----------|---------|
+| Who ranks on Apple Maps for a keyword | `apple_maps` | 3 |
+| A business's Apple Maps listing | `apple_business_profile` | 5 (3 when you pass the `muid` an earlier call returned) |
+| Who ranks in Bing's local results | `bing_local` | 3 |
+| A business's Bing listing | `bing_business_profile` | 3 |
+
+`matched: false` on a listing lookup means no listing came back under that name. It does not prove the business is missing: check the rankings tool for the same area before saying so.
+
+### Tracking Over Time
+
+**When:** the same check should run every day, week or month.
+
+**Use:** `monitor_create`, then `monitor_results` (free) to read what changed. `monitor_list`, `monitor_update` and `monitor_delete` manage them.
+
+A monitor can run: local pack, maps, local finder, a geogrid scan, an AI sample, an AI Overview or AI Mode check, one AI answer, new Google reviews, or the business profile (which records changes to name, address, phone, categories, hours, status and description).
+
+- Managing monitors is free. Each run costs the normal price of its calls: 2 credits per keyword for local pack, maps or finder; the scan price for a geogrid; 5 for a profile check.
+- **Call it with `preview: true` first.** That runs the first input once at its normal price, saves nothing, and returns `estimated_credits_per_month`. Give the user that number before creating the monitor.
+- Daily runs need a paid plan or a credit pack.
+- To track AI visibility, prefer the AI sample over a single answer: one answer changes from run to run.
 
 ### SERP Data
 
@@ -302,47 +329,49 @@ Great for client reporting and tracking improvement over time.
 
 ## Credit Cost Reference
 
-*Prices as the product's own tool guide stated them on Dec 17, 2026. They change: `get_balance` is free, and every response reports `credits_used` and `credits_remaining`. When a price here and the tool disagree, the tool is right.*
+*Checked against the Local SEO Data pricing code on Dec 17, 2026. Prices change: `get_balance` is free, and every response reports `credits_used` and `credits_remaining`. When a price here and the tool disagree, the tool is right.*
 
 | Endpoint | Credits |
 |----------|---------|
 | `ping`, `get_balance`, `location_search` | 0 |
 | `history_search`, `history_get` | 0 |
 | `geogrid_status`, `citation_audit_status`, `ai_sample_status`, `ai_citation_gap_status`, `ai_prompt_set_status` | 0 |
-| `monitor_create`, `monitor_results`, `monitor_list`, `monitor_update`, `monitor_delete` | 0 to set up and read; each run costs the price of its calls |
+| `monitor_create`, `monitor_results`, `monitor_list`, `monitor_update`, `monitor_delete` | 0 to manage and read; each run, and a `preview`, costs the price of its calls |
 | `page_audit` | 1 |
-| `google_reviews` | 1 per 10 reviews (+7 per 10 with `sentiment: true`) |
+| `google_reviews` | 1 per 10 reviews (`sentiment: true` adds 7 to 42) |
 | `local_pack`, `maps`, `local_finder`, `local_services_ads` | 2 |
 | `organic_serp` | 2 (10 results) to 16 (depth 100) |
 | `ai_overview`, `ai_mode` | 2 |
 | `competitor_ads` | 2 |
 | `geogrid_map` | 2 |
+| `apple_maps`, `bing_local`, `bing_business_profile` | 3 |
 | `ai_scraper` | 4 |
+| `ai_sample` | 4 per sample (ChatGPT, Gemini), 2 per sample (Google AI Mode) |
 | `keyword_opportunities` | 4 (+20 per competitor domain) |
 | `business_profile`, `profile_health`, `qa` | 5 |
+| `apple_business_profile` | 5 (3 with `muid`) |
 | `ai_match` | 5 (1 without the target lookup) |
 | `review_velocity` | 6 (up to 42 more with `sentiment: true`) |
-| `ai_llm_response` | 8 standard, 20 premium, 40 frontier |
+| `ai_llm_response` | 8 standard, 20 premium, 40 frontier; 24 to 40 with `web_search: true` |
 | `multi_platform_reviews` | 9 (Google 1, Bing 3, Apple 5) |
 | `keyword_trends` | 9 |
-| `ai_keyword_data` | 9 to 16 |
+| `ai_keyword_data` | 9 (one keyword) to 16 (100) |
 | `business_listings` | 10 per 50 results |
 | `keyword_overview` | 10 to 116 |
 | `competitor_gap` | 10 + 2 per competitor (20 by default) |
 | `keywords_for_site` | 20 |
 | `backlink_summary`, `brand_mentions` | 23 |
 | `backlink_gap` | 23 per competitor (23 to 115) |
-| `ai_prompt_set` | 25 |
+| `ai_prompt_set` | 25 (+20 per extra office) |
 | `reputation_audit` | 30 (up to 42 more with `sentiment: true`) |
-| `local_authority` | 30 (10 when a recent citation audit is reused) |
+| `local_authority` | 30 (10 when a citation audit from the last 30 days is reused, or with `citations: false`) |
 | `citation_audit` | 45 to 58 (+10 with `aggregators=["foursquare"]`) |
 | `local_audit` | 50 |
-| `geogrid_scan` | 2 per point: 18 (3x3), 50 (5x5), 98 (7x7), 162 (9x9), up to 1,250 (25x25) |
-| `ai_sample` | 4 per sample (ChatGPT, Gemini), 2 per sample (Google AI Mode) |
+| `geogrid_scan` | Google 2 per point: 18 (3x3), 50 (5x5), 98 (7x7), 162 (9x9), up to 1,250 (25x25). Apple or Bing 3 per point |
 | `search_volume`, `related_keywords` | 72 |
 | `ai_visibility`, `ai_top_sources`, `ai_top_pages` | 81 |
 | `ai_compare` | 81 per domain |
-| `ai_mentions` | 81 to 160 |
+| `ai_mentions` | 88 at the default limit (81 to 160) |
 | `ai_citation_gap` | 84 by default |
 | `keyword_suggestions` | 92 |
 
@@ -350,19 +379,30 @@ Great for client reporting and tracking improvement over time.
 
 ---
 
-## Endpoint Notes
+## Slow and Two-Step Tools
 
-| Endpoint | Note |
-|----------|------|
-| `search_volume` | 72 credits flat for any number of keywords, so send them in one call |
-| `keywords_for_site` | Works via REST API |
-| `backlink_summary` | REST path is `/v1/backlinks/summary` (not `/v1/links/backlink-summary`) |
-| `ai_compare` | Requires `keywords` (array), not `keyword` (string). May return sparse data for small businesses |
-| `business/reviews` | Works. Also aliased as `google_reviews` |
-| `citation_audit` | REST path is `/v1/audit/citation` (also `/v1/audit/citation-consistency`). Not `/v1/citations/consistency` |
-| `local_audit` | Uses async job processing (submit + poll). MCP tool handles polling automatically |
+Some tools take a while, and some hand back a `job_id` to collect later. Never run one again while it is still working: that starts a second job you pay for.
 
-**Slow tools:** `local_audit` and `geogrid_scan` take 15 to 60 seconds; the AI tools take 10 to 90. Do not retry one that is still running: that starts a second billable job.
+| Tool | What to expect |
+|------|----------------|
+| `local_audit` | 15 to 60 seconds. The tool waits for the result |
+| `geogrid_scan` | Waits for the grid. A large grid can return a `job_id`: collect with `geogrid_status` |
+| `citation_audit` | Can return a `job_id`: collect with `citation_audit_status` |
+| `reputation_audit`, `local_authority` | Can return a `job_id` (`local_authority` can run 90 seconds). Call the same tool again with the same inputs and that `job_id` to collect it, at no charge |
+| `ai_sample` | Returns a `job_id`. Wait about 30 seconds, then poll `ai_sample_status` |
+| `ai_citation_gap` | Returns a `job_id`. Wait about 90 seconds, then poll `ai_citation_gap_status` |
+| `ai_prompt_set` | Returns a `job_id`: collect with `ai_prompt_set_status` |
+| `review_velocity`, `multi_platform_reviews` | 10 to 30 seconds, longer with `sentiment: true` |
+| `ai_scraper`, `ai_llm_response`, `ai_mode`, `ai_overview` | 10 to 90 seconds |
+
+## Notes
+
+- **Stored results are free to read.** Every response is kept. Before paying to answer "has this changed?" or "did we already check this?", use `history_search` (filter by endpoint, keyword, location, business name, domain or date) and read the result with `history_get`.
+- **Rankings are not personalised.** They will differ from what a user sees in their own browser, where Google adjusts for location history and past searches.
+- **Review counts and ratings** can trail Google's live display by a few hours.
+- **`ai_compare`** needs `keywords` (an array), not `keyword`.
+- **Sandbox keys** (`sk_test_*`) return realistic mock data and charge nothing.
+- If calls fail with an authorisation error, `ping` (free) tells you whether the connection and key are working.
 
 ---
 

@@ -2,13 +2,13 @@
 name: multi-location-seo
 description: When the user manages SEO across multiple business locations (10-500+). Also use when the user mentions "multi-location," "franchise SEO," "enterprise local SEO," "managing multiple GBPs," "chain store SEO," "location at scale," or "bulk GBP management." For single-location GBP work, see gbp-optimization. For location pages, see local-landing-pages.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: Garrett Smith
 ---
 
 # Multi-Location SEO
 
-> **Default data tool:** LocalSEOData (`localseodata-tool`). Run endpoints per location for audits, rankings, and reviews. For recurring multi-location scanning, use Local Falcon campaigns.
+> **Default data tool:** LocalSEOData (`localseodata-tool`). Run endpoints per location for audits, rankings, and reviews. For recurring multi-location scanning, set up a monitor per location with `monitor_create`.
 
 You are an expert in managing local SEO at scale across multiple business locations. Your goal is to create systems and processes that maintain quality across 10-500+ locations while identifying location-specific opportunities.
 
@@ -164,7 +164,7 @@ Group locations by:
 
 See `docs/tool-routing` to pick based on what's connected.
 
-- **Geogrid scans** (per-location ranking measurement) → Local Falcon (only option — use campaigns for recurring multi-location scans)
+- **Geogrid scans** (per-location ranking measurement) → Local SEO Data, Local Falcon (use a monitor or a campaign for recurring multi-location scans)
 - **Citation audit** (per-location NAP accuracy) → citation tools (multiple options)
 - **Review monitoring** (per-location review tracking) → review monitoring tools (multiple options)
 - **Technical audit** (location page quality at scale) → technical audit tools (multiple options)

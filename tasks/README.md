@@ -26,12 +26,13 @@ A scheduled task spends Local SEO Data credits every time it runs, so the cost r
 | m2-review-velocity | Weekly | 37 | `reputation_audit` 30, `review_velocity` 6, `google_reviews` 1 per 10. About 160 a month |
 | m3-gbp-change-monitor | Daily | 10 | `business_profile` 5, `profile_health` 5. About 300 a month |
 | m4-lsa-rankings-monitor | Weekly | none from Local SEO Data | Uses the LSA Spy connection |
-| m5-ai-visibility-monitor | Monthly | 166 or more | `ai_visibility` 81, `ai_mentions` 81 to 160, `ai_overview` and `maps` 2 each per keyword |
-| p1-prospect-audit | On demand | 259 to 272 | `local_audit` 50, `citation_audit` 45 to 58, `geogrid_scan` 50, `ai_visibility` 81, `competitor_gap` 20, and four small calls |
-| p2-competitor-monitor | Monthly | 23 plus 2 per extra keyword | `competitor_gap` 20, `local_pack` 2, `google_reviews` 1 |
+| m5-ai-visibility-monitor | Monthly | 175 | `ai_visibility` 81, `ai_mentions` 88 at its default limit, `ai_overview` 2 each for 3 keywords |
+| p1-prospect-audit | On demand | 255 to 268 | `ai_visibility` 81, `local_audit` 50, `geogrid_scan` 50 (5x5), `citation_audit` 45 to 58, `competitor_gap` 16 (three competitors), `business_profile` 5, `profile_health` 5, `local_pack` 2, `google_reviews` 1 |
+| p2-competitor-monitor | Monthly | 23 plus 2 per extra keyword | `competitor_gap` 16 (three competitors), `google_reviews` 1 for each of the three, `local_pack` 2, `competitor_ads` 2 |
 | r1-weekly-report | Weekly | 8 plus 2 per extra keyword | `review_velocity` 6, `local_pack` 2 |
-| r2-monthly-client-report | Monthly | 76 | `local_audit` 50, `competitor_gap` 20, `review_velocity` 6 |
-| r4-quarterly-business-review | Quarterly | 161 | `ai_visibility` 81, `local_audit` 50, `competitor_gap` 20, `review_velocity` 6, `keyword_opportunities` 4 |
+| r2-monthly-client-report | Monthly | 72 | `local_audit` 50, `competitor_gap` 16 (three competitors), `review_velocity` 6 |
+| r3-multi-location-rollup | Monthly | none | Reads what the other tasks already saved |
+| r4-quarterly-business-review | Quarterly | 161 | `ai_visibility` 81, `local_audit` 50, `competitor_gap` 20 (its default of five competitors), `review_velocity` 6, `keyword_opportunities` 4 |
 
 Before scheduling a task, multiply by the number of locations and keywords and by how often it runs, and tell the account owner the monthly total.
 

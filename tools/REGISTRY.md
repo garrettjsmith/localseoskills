@@ -62,8 +62,8 @@ Use these when LocalSEOData can't cover the need.
 ### Local Falcon
 **Integration:** MCP (connected)
 **Skill:** `local-falcon-tool`
-**Use for:** Geogrid trend reports (compare scans over time), recurring scan campaigns, Falcon Guard (GBP change monitoring — twice-daily checks for unauthorized edits), AI platform geographic scans (GAIO, ChatGPT, Gemini, Grok across a grid), competitor reports with auto-generated comparisons, review analysis with AI sentiment.
-**Don't use for:** One-time geogrid scans (LocalSEOData is cheaper), keyword research, backlink data, website traffic data.
+**Use for:** AI platform geographic scans (GAIO, ChatGPT, Gemini, Grok across a grid), Falcon Guard (GBP change monitoring — twice-daily checks for unauthorized edits), geogrid trend reports and recurring scan campaigns, competitor reports with auto-generated comparisons, review analysis with AI sentiment.
+**Don't use for:** Keyword research, backlink data, website traffic data.
 
 ### LSA Spy
 **Integration:** MCP (connected)
@@ -143,8 +143,8 @@ Use these when LocalSEOData can't cover the need.
 | "What traffic am I getting?" | `google-analytics-tool` → traffic data | `google-search-console-tool` → query data |
 | "Is my site technically sound?" | `screaming-frog-tool` → crawl data | `local-seo-audit` → prioritize fixes |
 | "Who's ranking in LSAs?" | `lsa-spy-tool` → LSA rankings over time | `lsa-ads` → optimization strategy |
-| "Track my rankings over time" | `local-falcon-tool` → trend reports | `geogrid-analysis` → interpret changes |
-| "Has anyone edited my GBP?" | `local-falcon-tool` → Falcon Guard | `gbp-optimization` → fix issues |
+| "Track my rankings over time" | `localseodata-tool` → `monitor_create`, or `local-falcon-tool` → trend reports | `geogrid-analysis` → interpret changes |
+| "Has anyone edited my GBP?" | `localseodata-tool` → a profile monitor, or `local-falcon-tool` → Falcon Guard | `gbp-optimization` → fix issues |
 | "What shows up when you Google this?" | `localseodata-tool` → `organic_serp` | Depends on what you find |
 | "I need a lot of keyword data fast" | `dataforseo-tool` → bulk operations | `local-keyword-research` → strategy |
 | "Where are my competitors listed?" | `localseodata-tool` → `citation_audit` + `business_listings` | `local-citations` → build missing |
@@ -158,7 +158,7 @@ Some tools cover similar ground. Here's when to use which:
 
 ### Geogrid Scans
 - **LocalSEOData**: Scans cost 2 credits per grid point: 18 for 3x3, 50 for the default 5x5, up to 1,250 for 25x25. Recurring scans run through `monitor_create`.
-- **Local Falcon**: Recurring campaigns, trend reports (compare scans over time), Falcon Guard monitoring. Essential for ongoing tracking.
+- **Local Falcon**: Its own recurring campaigns and trend reports, Falcon Guard monitoring, and AI scans across a grid.
 
 ### Keyword Research
 - **LocalSEOData**: Default — keyword opportunities, suggestions, volume, trends, keywords for site. Covers 90% of needs.
@@ -194,8 +194,8 @@ Some tools cover similar ground. Here's when to use which:
 - **Local Falcon**: Geographic — GAIO, ChatGPT, Gemini, Grok scans across a geographic grid. Shows AI visibility by location.
 
 ### Rankings
-- **LocalSEOData**: One-time geogrid scan + local pack position. Best for audits and spot-checks.
-- **Local Falcon**: Ongoing tracking — trends over time, recurring campaigns, competitor comparison. Best for active management.
+- **LocalSEOData**: Geogrid scans and local pack position, once or on a schedule with `monitor_create`.
+- **Local Falcon**: Campaigns, trend reports and competitor comparison.
 - **Semrush**: Organic position tracking at a single point (not geographic grid).
 - **SerpAPI**: Single live SERP snapshot (if LocalSEOData not connected).
 
@@ -213,7 +213,7 @@ Need local SEO data?
 ├── LocalSEOData connected? → Use it (covers 90% of needs)
 │
 Need that LocalSEOData can't cover?
-├── Geogrid trends / campaigns / GBP monitoring → Local Falcon
+├── AI scans across a map grid → Local Falcon
 ├── LSA market tracking over time → LSA Spy
 ├── Deep backlink profiles (anchors, lost links) → Ahrefs
 ├── Advanced keyword gap analysis → Semrush

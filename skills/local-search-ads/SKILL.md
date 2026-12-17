@@ -2,7 +2,7 @@
 name: local-search-ads
 description: When the user wants to run ads that appear inside the Google Maps local pack / map pack results. Also use when the user mentions "local search ads," "map pack ads," "ads in the map results," "local pack ads," "Google Maps ads," "location extensions ads," or "promoted pins on Google Maps." For LSAs (pay-per-lead), see lsa-ads. For standard geographic PPC, see local-ppc-ads.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: Garrett Smith
 ---
 
@@ -196,4 +196,4 @@ Even though these are paid, your GBP quality affects ad performance:
 
 See `docs/tool-routing` to pick based on what's connected.
 
-- **Geogrid scan** (compare organic vs paid map pack visibility) → Local Falcon (only option)
+- **Geogrid scan** (compare organic vs paid map pack visibility) → Local SEO Data, Local Falcon

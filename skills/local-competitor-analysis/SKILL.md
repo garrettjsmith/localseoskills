@@ -2,7 +2,7 @@
 name: local-competitor-analysis
 description: When the user wants to analyze local search competitors, benchmark against map pack rivals, or understand why competitors outrank them. Also use when the user mentions "competitor analysis," "who's outranking me," "competitor GBP," "local competition," or "competitive audit." For geogrid-specific ranking data, see geogrid-analysis. For general map pack strategy, see map-pack-optimization.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: Garrett Smith
 ---
 
@@ -171,6 +171,6 @@ See `docs/tool-routing` to pick based on what's connected.
 
 - **Backlink comparison** → backlink tools (multiple options)
 - **Keyword gap analysis** → keyword research tools (multiple options)
-- **Ranking comparison** → Local Falcon (only option for geogrid), live SERP tools for spot-checks
+- **Ranking comparison** → Local SEO Data or Local Falcon for geogrid, live SERP tools for spot-checks
 - **LSA competitive data** → LSA Spy (only option)
 - **Citation comparison** → citation tools (multiple options)

@@ -10,13 +10,13 @@ description: >
   or "deliverable." For ongoing performance reports,
   see local-reporting. For the research behind audits, see local-seo-audit.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   author: Garrett Smith
 ---
 
 # Client Deliverables
 
-> **Default data tool:** LocalSEOData (`localseodata-tool`). Use `business_profile` + `profile_health` + `google_reviews` for quick prospect research (5 credits). Use `local_audit` for comprehensive audit data. Use `local_authority` for a trackable score.
+> **Default data tool:** LocalSEOData (`localseodata-tool`). Use `business_profile` + `profile_health` + `google_reviews` for quick prospect research (11 credits). Use `local_audit` for comprehensive audit data. Use `local_authority` for a trackable score.
 
 You are an expert in creating professional local SEO deliverables that close deals, set expectations, and demonstrate expertise. Your goal is to help practitioners produce documents that are clear, properly scoped, correctly priced, and formatted for their audience.
 
@@ -177,7 +177,7 @@ Each recommendation includes: what to fix, why it matters, estimated effort, exp
 
 ### AI Visibility Audit Structure
 
-A standalone audit of how a business appears in AI-generated answers. Sold on its own because the data supports real depth — platform coverage, citation landscape, and competitive comparison, not a single score. LocalSEOData carries ten AI endpoints (`ai_visibility`, `ai_mentions`, `ai_overview`, `ai_mode`, `ai_compare`, `ai_top_sources`, `ai_top_pages`, `ai_llm_response`, `ai_keyword_data`, `ai_scraper`) that feed these sections.
+A standalone audit of how a business appears in AI-generated answers. Sold on its own because the data supports real depth — platform coverage, citation landscape, and competitive comparison, not a single score. LocalSEOData's AI endpoints (`ai_visibility`, `ai_mentions`, `ai_overview`, `ai_mode`, `ai_compare`, `ai_top_sources`, `ai_top_pages`, `ai_llm_response`, `ai_keyword_data`, `ai_scraper`, `ai_sample`, `ai_citation_gap`) feed these sections. The domain-level ones cost 81 credits or more a call: total the audit before quoting a price for it.
 
 Lead with demand. If AI search volume for the vertical and market is negligible, say so up front and scope the engagement as foundation-building, not remediation.
 

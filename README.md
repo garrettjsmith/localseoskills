@@ -234,7 +234,7 @@ To connect it outside the plugin, add the MCP server `https://mcp.localseodata.c
 
 Upgrading from 1.0.x? The old installer wrote your API key into the server URL. `install.sh` now replaces that entry in Claude Code. For Claude Desktop, delete the `localseodata` entry from `claude_desktop_config.json` and add the connector instead.
 
-Other tools (Local Falcon, Ahrefs, Semrush, and the rest) are positioned as specialists for things LocalSEOData doesn't cover: geogrid trend reports, deep backlink analysis, full site crawls, and actual traffic data.
+Other tools (Local Falcon, Ahrefs, Semrush, and the rest) are positioned as specialists for things LocalSEOData doesn't cover: AI scans across a map grid, deep backlink analysis, full site crawls, and actual traffic data.
 
 See [docs/tool-routing.md](docs/tool-routing.md) for the full decision tree.
 
@@ -311,7 +311,7 @@ With Local SEO Skills fully configured:
 | Skill | Tool | What It Covers |
 |-------|------|----------------|
 | [localseodata-tool](skills/localseodata-tool) | **Local SEO Data** | **Default.** 64 tools: SERP data, business profiles, reviews, citations, audits, keywords, AI visibility, geogrid scans, competitor analysis |
-| [local-falcon-tool](skills/local-falcon-tool) | Local Falcon | Geogrid trend reports, recurring campaigns, Falcon Guard (GBP monitoring), AI platform scans |
+| [local-falcon-tool](skills/local-falcon-tool) | Local Falcon | AI platform scans across a grid, Falcon Guard (GBP monitoring), geogrid campaigns and trend reports |
 | [lsa-spy-tool](skills/lsa-spy-tool) | LSA Spy | LSA market-level ranking tracking and competitive intelligence over time |
 | [serpapi-tool](skills/serpapi-tool) | SerpAPI | Live SERP data (fallback if LocalSEOData not connected, or for non-Google engines) |
 | [semrush-tool](skills/semrush-tool) | Semrush | Advanced keyword gap analysis, Keyword Magic Tool, site audit |

@@ -19,7 +19,7 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 ### "Audit my local presence" / "What's wrong with my rankings?"
 1. `local-seo-audit` — the full audit framework
 2. `localseodata-tool` — `local_audit` endpoint runs a comprehensive audit in one call
-3. If user wants geogrid: `geogrid-analysis` — LocalSEOData has `geogrid_scan`, or use Local Falcon for trends
+3. If user wants geogrid: `geogrid-analysis` — LocalSEOData has `geogrid_scan`, and `monitor_create` to repeat it on a schedule
 
 ### "Why am I not in the map pack?"
 1. `gbp-optimization` — check profile quality first (most common issue)
@@ -48,8 +48,8 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 
 ### "Run a ranking scan" / "Check my geogrid"
 1. `geogrid-analysis` — interpret results
-2. `localseodata-tool` — `geogrid_scan` for a one-time scan
-3. If user needs trends/campaigns → `local-falcon-tool` instead
+2. `localseodata-tool` — `geogrid_scan` for a scan, `monitor_create` to repeat it on a schedule
+3. If user needs AI answers scanned across a grid → `local-falcon-tool` instead
 4. After scan → `gbp-optimization` or `local-seo-audit` based on findings
 
 ### "Who are my competitors?" / "Competitive analysis"
@@ -61,7 +61,7 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 1. `multi-location-seo` — portfolio-level strategy
 2. `gbp-optimization` — per-location standards
 3. `local-reporting` — per-location + rollup reporting
-4. `localseodata-tool` — run endpoints per location, or Local Falcon campaigns for recurring
+4. `localseodata-tool` — run endpoints per location; `monitor_create` for recurring checks
 
 ### "Build me a report" / "Monthly reporting"
 1. `local-reporting` — metrics, KPIs, report structure
