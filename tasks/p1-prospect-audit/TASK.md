@@ -84,7 +84,7 @@ Call LocalSEOData:
 - geogrid_scan (5x5) for geographic visibility
 - citation_audit for NAP issues
 - google_reviews for reputation snapshot
-- competitor_gap vs top 3 map pack competitors
+- competitor_gap vs top 3 map pack competitors (pass `competitors: 3`)
 - ai_visibility for AI search presence
 
 Using local-seo-audit skill to interpret findings and prioritize by revenue impact.

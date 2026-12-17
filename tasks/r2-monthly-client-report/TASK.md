@@ -84,7 +84,7 @@ Read briefs/{brand}/{location}/location.brief.md for context and goals.
 Pull fresh data from LocalSEOData:
 - local_audit for current snapshot
 - review_velocity for monthly trend
-- competitor_gap vs top 3 competitors
+- competitor_gap vs top 3 competitors (pass `competitors: 3`)
 
 Using local-reporting and client-deliverables skills or Fallback Guidance:
 - Structure for a business owner reader

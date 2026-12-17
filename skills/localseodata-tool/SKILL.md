@@ -84,9 +84,9 @@ Most tools take a plain `location` like `"Buffalo, NY"`. State and province abbr
 | Reviews for a chain or franchise | The store's `place_id` from `business_profile`. A name and city lookup can come back empty for chains |
 
 - `location_search` is free. Use it when a call returns nothing for a place, or the name is ambiguous ("Hamilton" against "Hamilton Township"). It takes `q` (the name), and optionally `state` and `country`.
-- **Some results are country-wide whatever location you pass:** `ai_mentions`, `ai_top_sources`, `ai_top_pages`, `ai_keyword_data`, `keyword_overview`, `keywords_for_site` and `keyword_trends`. Do not present those numbers as local.
+- **Some results are country-wide whatever location you pass:** `ai_visibility`, `ai_compare`, `ai_mentions`, `ai_top_sources`, `ai_top_pages`, `ai_keyword_data`, `keyword_overview`, `keywords_for_site` and `keyword_trends`. Do not present those numbers as local.
 - `search_volume` and `keyword_suggestions` return local numbers where they exist and fall back to the country. Check `volume_scope` and `location_used` in the response before calling a number local.
-- For AI answers about a specific town, use `ai_scraper`, `ai_mode` or `ai_sample`.
+- For AI answers about a specific town, use `ai_mode`, or `ai_scraper` or `ai_sample` on Gemini, or `ai_sample` on `google_ai_mode` (which needs a `location`). ChatGPT answers are country-level.
 
 ---
 
@@ -181,7 +181,7 @@ Checks 18 core directories (Yelp, BBB, Facebook, YellowPages, etc.) plus the set
 |------|----------|---------|-------|
 | Keyword ideas for a business | `keyword_opportunities` | 4 (+20 per competitor domain, up to 3) | Best starting point, and the cheapest. Takes `business_name` and `location`, not a keyword |
 | Suggestions from a seed keyword | `keyword_suggestions` | 92 | Includes volume |
-| Search volume for specific keywords | `search_volume` | 72 flat, any number of keywords | Send every keyword in one call |
+| Search volume for specific keywords | `search_volume` | 72 flat, up to 1,000 keywords | Send every keyword in one call |
 | Volume, difficulty and intent | `keyword_overview` | 10 for one keyword, 11 for 10, 20 for 100, 116 for 1,000 | Country-level only |
 | Related keywords | `related_keywords` | 72 | — |
 | Keywords a domain ranks for | `keywords_for_site` | 20 | Country-level |
@@ -276,7 +276,7 @@ platform: "chat_gpt"    # chat_gpt, claude, gemini, perplexity
 
 **Use:** `monitor_create`, then `monitor_results` (free) to read what changed. `monitor_list`, `monitor_update` and `monitor_delete` manage them.
 
-A monitor can run: local pack, maps, local finder, a geogrid scan, an AI sample, an AI Overview or AI Mode check, one AI answer, new Google reviews, or the business profile (which records changes to name, address, phone, categories, hours, status and description).
+A monitor can run: local pack, maps, local finder, a geogrid scan, an AI sample, an AI Overview or AI Mode check, one AI answer, new Google reviews, or the business profile (which records changes to name, address, phone, categories, hours, status, description and verification, and a listing that goes missing).
 
 - Managing monitors is free. Each run costs the normal price of its calls: 2 credits per keyword for local pack, maps or finder; the scan price for a geogrid; 5 for a profile check.
 - **Call it with `preview: true` first.** That runs the first input once at its normal price, saves nothing, and returns `estimated_credits_per_month`. Give the user that number before creating the monitor.
@@ -390,7 +390,7 @@ Some tools take a while, and some hand back a `job_id` to collect later. Never r
 | `citation_audit` | Can return a `job_id`: collect with `citation_audit_status` |
 | `reputation_audit`, `local_authority` | Can return a `job_id` (`local_authority` can run 90 seconds). Call the same tool again with the same inputs and that `job_id` to collect it, at no charge |
 | `ai_sample` | Returns a `job_id`. Wait about 30 seconds, then poll `ai_sample_status` |
-| `ai_citation_gap` | Returns a `job_id`. Wait about 90 seconds, then poll `ai_citation_gap_status` |
+| `ai_citation_gap` | Returns a `job_id`. The work takes three to six minutes: wait, then poll `ai_citation_gap_status` |
 | `ai_prompt_set` | Returns a `job_id`: collect with `ai_prompt_set_status` |
 | `review_velocity`, `multi_platform_reviews` | 10 to 30 seconds, longer with `sentiment: true` |
 | `ai_scraper`, `ai_llm_response`, `ai_mode`, `ai_overview` | 10 to 90 seconds |
