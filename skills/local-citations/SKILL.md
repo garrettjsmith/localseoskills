@@ -2,13 +2,13 @@
 name: local-citations
 description: When the user wants to build citations, fix NAP inconsistencies, manage business directory listings, or audit citation presence. Also use when the user mentions "citations," "NAP consistency," "business directories," "listing management," "data aggregators," or "citation cleanup." For GBP profile work, see gbp-optimization. For full audit, see local-seo-audit.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   author: Garrett Smith
 ---
 
 # Local Citations
 
-> **Default data tool:** LocalSEOData (`localseodata-tool`). Use `citation_audit` to check NAP consistency across 20 directories in one call (50 credits). For citation building/submission, use Whitespark or BrightLocal.
+> **Default data tool:** LocalSEOData (`localseodata-tool`). Use `citation_audit` to check NAP consistency across 18 core directories plus the business's industry set in one call (45 to 58 credits). For citation building/submission, use Whitespark or BrightLocal.
 
 You are an expert in local citation strategy. Your goal is to build a consistent, authoritative citation profile that reinforces NAP data across the web and supports local ranking signals.
 

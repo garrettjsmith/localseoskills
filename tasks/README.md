@@ -12,6 +12,29 @@ Defined in full in [`specs/approval-workflow.md`](../specs/approval-workflow.md)
 - **Tier 2 — Queue for Approval.** Runs, produces a draft, holds until a human approves. Nothing goes live until approved. Used for GBP posts, review responses, content drafts.
 - **Tier 3 — Notify Before and After.** Highest stakes. Pre-approval notification, explicit confirm, execution, post-execution notification to agency + client. Used for tasks that touch third parties outside the agency (client emails, publishing content live).
 
+## What a run costs
+
+A scheduled task spends Local SEO Data credits every time it runs, so the cost repeats. These are the credits for one run on one location with the task's default settings and one keyword, from the tools each task calls. More keywords, larger grids and the sentiment option cost more. Prices change: `get_balance` is free, and the [Local SEO Data skill](../skills/localseodata-tool/SKILL.md) has the current table.
+
+| Task | Cadence | Credits per run (about) | What drives it |
+|------|---------|-------------------------|----------------|
+| e1-gbp-post-drafts | Monthly | 9 | `business_profile` 5, `keyword_opportunities` 4 |
+| e2-review-response-drafts | Weekly | 1 per 10 reviews read | `google_reviews` |
+| e3-citation-audit | Quarterly | 45 to 58 | `citation_audit` |
+| e4-page-content-audit | Quarterly | 7 per page | `keyword_opportunities` 4, `organic_serp` 2, `page_audit` 1 |
+| m1-rankings-monitor | Weekly | 98 per keyword | `geogrid_scan` on a 7x7 grid, 2 per point. About 425 a month for one keyword |
+| m2-review-velocity | Weekly | 37 | `reputation_audit` 30, `review_velocity` 6, `google_reviews` 1 per 10. About 160 a month |
+| m3-gbp-change-monitor | Daily | 10 | `business_profile` 5, `profile_health` 5. About 300 a month |
+| m4-lsa-rankings-monitor | Weekly | none from Local SEO Data | Uses the LSA Spy connection |
+| m5-ai-visibility-monitor | Monthly | 166 or more | `ai_visibility` 81, `ai_mentions` 81 to 160, `ai_overview` and `maps` 2 each per keyword |
+| p1-prospect-audit | On demand | 259 to 272 | `local_audit` 50, `citation_audit` 45 to 58, `geogrid_scan` 50, `ai_visibility` 81, `competitor_gap` 20, and four small calls |
+| p2-competitor-monitor | Monthly | 23 plus 2 per extra keyword | `competitor_gap` 20, `local_pack` 2, `google_reviews` 1 |
+| r1-weekly-report | Weekly | 8 plus 2 per extra keyword | `review_velocity` 6, `local_pack` 2 |
+| r2-monthly-client-report | Monthly | 76 | `local_audit` 50, `competitor_gap` 20, `review_velocity` 6 |
+| r4-quarterly-business-review | Quarterly | 161 | `ai_visibility` 81, `local_audit` 50, `competitor_gap` 20, `review_velocity` 6, `keyword_opportunities` 4 |
+
+Before scheduling a task, multiply by the number of locations and keywords and by how often it runs, and tell the account owner the monthly total.
+
 ## Catalog
 
 ### Execution (drafts, audits, content)
@@ -20,7 +43,7 @@ Defined in full in [`specs/approval-workflow.md`](../specs/approval-workflow.md)
 |------|---------|------|-------------|
 | [e1-gbp-post-drafts](e1-gbp-post-drafts/TASK.md) | Monthly | 2 (queue) | Drafts 4 GBP posts (service spotlight, seasonal, educational, social proof). Held for approval. |
 | [e2-review-response-drafts](e2-review-response-drafts/TASK.md) | Weekly | 2 (queue) | Drafts personalized responses to unanswered reviews from the last 7 days. Held for approval. |
-| [e3-citation-audit](e3-citation-audit/TASK.md) | Quarterly | 1 (autonomous) | NAP consistency audit across 20 directories. Report only. |
+| [e3-citation-audit](e3-citation-audit/TASK.md) | Quarterly | 1 (autonomous) | NAP consistency audit across the core directories and the business's industry set. Report only. |
 | [e4-page-content-audit](e4-page-content-audit/TASK.md) | Quarterly | 2 (queue) | Location page audit for thin content, schema, NAP, and keyword gaps. Drafts improvements for approval. |
 
 ### Monitoring (scheduled scans)

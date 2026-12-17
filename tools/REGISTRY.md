@@ -17,7 +17,7 @@ Index of tools used across local SEO workflows. Each tool has a full skill with 
 
 | Tool | Category | Integration | Skill |
 |------|----------|-------------|-------|
-| **LocalSEOData** | **Default data source** — SERP, audits, reviews, citations, keywords, AI visibility, geogrid, competitor analysis (54 tools) | **MCP** (connected) | `localseodata-tool` |
+| **LocalSEOData** | **Default data source** — SERP, audits, reviews, citations, keywords, AI visibility, geogrid, competitor analysis (64 tools) | **MCP** (connected) | `localseodata-tool` |
 | Local Falcon | Geogrid trends, recurring campaigns, GBP monitoring, AI platform scans | **MCP** (connected) | `local-falcon-tool` |
 | LSA Spy | LSA market-level ranking tracking and competitive intelligence | **MCP** (connected) | `lsa-spy-tool` |
 | SerpAPI | Live SERP data (fallback if LocalSEOData not connected, or non-Google engines) | **MCP** (connected) | `serpapi-tool` |
@@ -39,11 +39,11 @@ Index of tools used across local SEO workflows. Each tool has a full skill with 
 **MCP Server:** `https://mcp.localseodata.com/mcp`
 **Docs:** `https://localseodata.com/docs`
 
-LocalSEOData is the default data tool for LocalSEOSkills. Check here first before routing to other tools. It covers 54 tools across:
+LocalSEOData is the default data tool for LocalSEOSkills. Check here first before routing to other tools. It covers 64 tools across:
 
 - **SERP Data:** Local pack rankings, full organic SERP, Google Maps, Local Finder, Local Services Ads
 - **Business Intelligence:** Complete GBP profile data, Google reviews, Q&A, business listings by category, multi-platform reviews, brand mentions
-- **Audits:** Comprehensive local SEO audit (one call), reputation audit, citation audit (20 directories), profile health check, on-page SEO audit
+- **Audits:** Comprehensive local SEO audit (one call), reputation audit, citation audit (18 core directories plus an industry set), profile health check, on-page SEO audit
 - **Composite Reports:** Competitor gap analysis, review velocity tracking, local authority scoring (0-100), keyword opportunities
 - **Keywords:** Suggestions, search volume, trends, related keywords, keywords a site ranks for
 - **AI Visibility:** AI Overview detection, Google AI Mode responses, cross-platform AI mentions, domain-level AI visibility scoring, top cited sources
@@ -105,7 +105,7 @@ Use these when LocalSEOData can't cover the need.
 **Integration:** Dashboard only (no MCP)
 **Skill:** `whitespark-tool`
 **Use for:** Manual citation building with human review (higher accuracy), Local Citation Finder for thorough gap analysis, Reputation Builder for email/SMS review request campaigns, review monitoring.
-**Don't use for:** Citation auditing (LocalSEOData `citation_audit` covers 20 directories), quick business data pulls, SERP data.
+**Don't use for:** Citation auditing (LocalSEOData `citation_audit` covers 18 core directories plus an industry set), quick business data pulls, SERP data.
 
 ### Google Search Console
 **Integration:** MCP Available
@@ -157,7 +157,7 @@ Use these when LocalSEOData can't cover the need.
 Some tools cover similar ground. Here's when to use which:
 
 ### Geogrid Scans
-- **LocalSEOData**: One-time scans for audits and spot-checks. Cheapest option (5-18 credits).
+- **LocalSEOData**: Scans cost 2 credits per grid point: 18 for 3x3, 50 for the default 5x5, up to 1,250 for 25x25. Recurring scans run through `monitor_create`.
 - **Local Falcon**: Recurring campaigns, trend reports (compare scans over time), Falcon Guard monitoring. Essential for ongoing tracking.
 
 ### Keyword Research
@@ -178,7 +178,7 @@ Some tools cover similar ground. Here's when to use which:
 - **Semrush**: Secondary — decent backlinks, better for keywords.
 
 ### Citation Management
-- **LocalSEOData**: Auditing — `citation_audit` checks 20 directories for NAP consistency.
+- **LocalSEOData**: Auditing — `citation_audit` checks 18 core directories plus an industry set for NAP consistency.
 - **BrightLocal**: Building — automated citation submission at scale + review monitoring dashboards.
 - **Whitespark**: Building — highest-quality managed citation building with human review.
 - Best combo: LocalSEOData to audit, Whitespark or BrightLocal to build.

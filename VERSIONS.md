@@ -22,13 +22,13 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | apple-business-connect | 1.0.0 |
 | bing-places | 1.0.0 |
 | client-deliverables | 1.0.0 |
-| dispatch | 1.1.0 |
+| dispatch | 1.1.1 |
 | gbp-api-automation | 1.0.0 |
 | gbp-optimization | 1.2.0 |
 | gbp-posts | 1.0.0 |
 | gbp-suspension-recovery | 1.0.0 |
 | geogrid-analysis | 1.1.0 |
-| local-citations | 1.1.0 |
+| local-citations | 1.1.1 |
 | local-competitor-analysis | 1.0.0 |
 | local-content-briefs | 1.0.0 |
 | local-content-strategy | 1.0.0 |
@@ -55,7 +55,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | google-analytics-tool | 1.0.0 |
 | google-search-console-tool | 1.0.0 |
 | local-falcon-tool | 1.0.0 |
-| localseodata-tool | 1.0.0 |
+| localseodata-tool | 1.1.0 |
 | lsa-spy-tool | 1.0.1 |
 | screaming-frog-tool | 1.0.0 |
 | semrush-tool | 1.0.0 |

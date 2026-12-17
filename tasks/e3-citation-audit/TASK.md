@@ -1,6 +1,6 @@
 ---
 name: e3-citation-audit
-description: Quarterly NAP consistency audit across 20 directories. Documents errors, missing listings, and duplicates. Compares to prior audit. Report only — does not auto-fix.
+description: Quarterly NAP consistency audit across the core directories and the business's industry set. Documents errors, missing listings, and duplicates. Compares to prior audit. Report only — does not auto-fix.
 schedule: quarterly — 1st of Jan/Apr/Jul/Oct
 tier: autonomous
 skills: local-citations, localseodata-tool
@@ -72,7 +72,7 @@ You are running a citation audit for {BUSINESS_NAME} at {LOCATION}.
 Read briefs/{brand}/{location}/location.brief.md for canonical NAP.
 
 Call LocalSEOData:
-- citation_audit to check NAP consistency across 20 directories
+- citation_audit to check NAP consistency across 18 core directories plus the business's industry set (45 to 58 credits)
 - business_listings to find any unknown listings
 
 Using local-citations skill or Fallback Guidance:

@@ -2,7 +2,7 @@
 name: dispatch
 description: Quick-reference for which skills to load together based on what the user is asking. Load this FIRST when a local SEO request comes in and you're unsure which skills to activate. This prevents loading all skills when you only need 2-3.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   author: Garrett Smith
 ---
 
@@ -43,7 +43,7 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 
 ### "Fix my citations" / "NAP is inconsistent"
 1. `local-citations` — audit and cleanup process
-2. `localseodata-tool` — `citation_audit` checks 20 directories in one call
+2. `localseodata-tool` — `citation_audit` checks 18 core directories plus the business's industry set in one call (45 to 58 credits)
 3. For building: check `docs/tool-routing` → Whitespark or BrightLocal
 
 ### "Run a ranking scan" / "Check my geogrid"
@@ -109,7 +109,7 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 
 ### "Create a proposal" / "Pitch a client"
 1. `client-deliverables` — proposals, SOWs, reports
-2. `localseodata-tool` — `business_profile` + `profile_health` + `google_reviews` for quick research (5 credits total)
+2. `localseodata-tool` — `business_profile` + `profile_health` + `google_reviews` for quick research (11 credits total)
 3. Load relevant strategy skills based on what you're proposing
 
 ### "I want to run Google Ads"
