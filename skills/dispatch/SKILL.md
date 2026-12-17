@@ -2,7 +2,7 @@
 name: dispatch
 description: Quick-reference for which skills to load together based on what the user is asking. Load this FIRST when a local SEO request comes in and you're unsure which skills to activate. This prevents loading all skills when you only need 2-3.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   author: Garrett Smith
 ---
 
@@ -19,7 +19,7 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 ### "Audit my local presence" / "What's wrong with my rankings?"
 1. `local-seo-audit` — the full audit framework
 2. `localseodata-tool` — `local_audit` endpoint runs a comprehensive audit in one call
-3. If user wants geogrid: `geogrid-analysis` — LocalSEOData has `geogrid_scan`, or use Local Falcon for trends
+3. If user wants geogrid: `geogrid-analysis` — LocalSEOData has `geogrid_scan`, and `monitor_create` to repeat it on a schedule
 
 ### "Why am I not in the map pack?"
 1. `gbp-optimization` — check profile quality first (most common issue)
@@ -43,13 +43,13 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 
 ### "Fix my citations" / "NAP is inconsistent"
 1. `local-citations` — audit and cleanup process
-2. `localseodata-tool` — `citation_audit` checks 20 directories in one call
+2. `localseodata-tool` — `citation_audit` checks 18 core directories plus the business's industry set in one call (45 to 58 credits)
 3. For building: check `docs/tool-routing` → Whitespark or BrightLocal
 
 ### "Run a ranking scan" / "Check my geogrid"
 1. `geogrid-analysis` — interpret results
-2. `localseodata-tool` — `geogrid_scan` for a one-time scan
-3. If user needs trends/campaigns → `local-falcon-tool` instead
+2. `localseodata-tool` — `geogrid_scan` for a scan, `monitor_create` to repeat it on a schedule
+3. If user needs AI answers scanned across a grid → `local-falcon-tool` instead
 4. After scan → `gbp-optimization` or `local-seo-audit` based on findings
 
 ### "Who are my competitors?" / "Competitive analysis"
@@ -61,7 +61,7 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 1. `multi-location-seo` — portfolio-level strategy
 2. `gbp-optimization` — per-location standards
 3. `local-reporting` — per-location + rollup reporting
-4. `localseodata-tool` — run endpoints per location, or Local Falcon campaigns for recurring
+4. `localseodata-tool` — run endpoints per location; `monitor_create` for recurring checks
 
 ### "Build me a report" / "Monthly reporting"
 1. `local-reporting` — metrics, KPIs, report structure
@@ -109,7 +109,7 @@ When a local SEO request comes in, match it to a pattern below. Load those skill
 
 ### "Create a proposal" / "Pitch a client"
 1. `client-deliverables` — proposals, SOWs, reports
-2. `localseodata-tool` — `business_profile` + `profile_health` + `google_reviews` for quick research (5 credits total)
+2. `localseodata-tool` — `business_profile` + `profile_health` + `google_reviews` for quick research (11 credits total)
 3. Load relevant strategy skills based on what you're proposing
 
 ### "I want to run Google Ads"

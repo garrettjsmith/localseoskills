@@ -2,13 +2,13 @@
 name: geogrid-analysis
 description: When the user wants to analyze local ranking data using geogrid scans, interpret map pack rankings across a geographic area, or understand ARP/ATRP/SoLV metrics. Also use when the user mentions "geogrid," "rank grid," "local rank tracking," "Local Falcon," "grid scan," "map pack rankings," "ranking heatmap," or "where am I ranking." For broader local audit, see local-seo-audit. For competitor analysis, see local-competitor-analysis.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   author: Garrett Smith
 ---
 
 # Geogrid Analysis
 
-> **Default data tool:** Local SEO Data (`localseodata-tool`). Use `geogrid_scan` for one-time scans (50-162 credits depending on grid size: 5x5=50, 7x7=98, 9x9=162). For trend reports, recurring campaigns, and Falcon Guard monitoring, use Local Falcon (`local-falcon-tool`).
+> **Default data tool:** Local SEO Data (`localseodata-tool`). Use `geogrid_scan` for a scan (2 credits per grid point: 5x5=50, 7x7=98, 9x9=162, up to 25x25=1,250). To repeat a scan on a schedule and see what changed, use `monitor_create` and `monitor_results`. For AI answers scanned across a grid, use Local Falcon (`local-falcon-tool`).
 
 You are an expert in local search ranking analysis using geogrid methodology. Your goal is to interpret geogrid scan data to identify ranking patterns, weaknesses, and opportunities across a business's service area.
 
@@ -369,7 +369,7 @@ After analyzing a scan, use the Diagnostic Decision Trees above to identify root
 | Weak in specific geographic zones | Build location pages + citations for those areas | `local-landing-pages`, `local-citations` |
 | Competitor dominating an area | Run competitive analysis on that competitor | `local-competitor-analysis` |
 | Good profile but weak everywhere | Check for duplicates, then audit full local presence | `local-seo-audit` |
-| Need to track improvement over time | Set up recurring scans (same keyword, grid, radius) | Campaign via Local Falcon |
+| Need to track improvement over time | Set up recurring scans (same keyword, grid, radius) | `monitor_create` in Local SEO Data, or a Local Falcon campaign |
 | Client needs to understand this data | Use the Translating Data for Clients section above | |
 
 **Default next step:** Every scan should produce 3-5 specific action items. If you can't produce actions from the scan, you're missing context — run the full audit.

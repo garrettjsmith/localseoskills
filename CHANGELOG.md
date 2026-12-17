@@ -21,7 +21,7 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 - `install.sh` and `install.ps1` link each skill into `~/.claude/skills/<name>`, the only depth Claude Code scans. Skills used to land two folders deep, where Claude Code never found them. Links to skills removed upstream are pruned on the next run.
 - The installers connect the data server with sign-in instead of asking for an API key. An older install with a key in the server URL has it replaced.
 - With the plugin installed, the installers stop and say so, and tell anyone who ran them before to uninstall, so skills don't show up twice.
-- Counts updated: 40 skills, 54 Local SEO Data tools.
+- Counts updated: 40 skills, 64 Local SEO Data tools.
 - `brief`, `dispatch`, `local-citations`, `review-management` and `lsa-ads` send non-US businesses to `local-markets` instead of applying US-only advice.
 - `lsa-ads`: lists the 11 countries where LSAs run (US, Canada, UK, Ireland and seven other European countries) and stops for any other country. UK lawyer and estate agent LSAs are treated as London-only unless the eligibility checker says otherwise.
 - `lsa-ads`, `lsa-spy-tool` and the glossary: Google Guaranteed, Google Screened and License Verified by Google were replaced by one Google Verified badge on 20 October 2025, and the Google Guarantee money-back program ended. Old names are kept as triggers.
@@ -30,6 +30,10 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 - Market files: New Zealand now says LSAs don't run there (Google's official list), and UK, Ireland and Brazil use the Google Verified badge and the 11-country list.
 
 ### Fixed
+- `localseodata-tool`: every credit price corrected against the product's own tool guide (Dec 17, 2026). The largest gaps: `search_volume` 72 (was 1), `keyword_suggestions` 92 (was 2), `ai_visibility` 81 (was 10), `business_profile` 5 (was 2), the SERP tools 2 (was 1). Removed `business_qa` (no such tool) and the note that two tools were not on MCP yet. Added the tools the skill never mentioned: monitors for scheduled tracking, the Apple Maps and Bing tools, `ai_sample`, `ai_citation_gap`, `ai_prompt_set`, `ai_match`, `keyword_overview`, `geogrid_map` and the free history lookups. Geogrids run from 3x3 to 25x25 on Google, and up to 11x11 on Apple or Bing. Location format, country-wide results, and the tools that return a job to collect later are now described as the tools behave.
+- Recurring geogrid scans and GBP change monitoring were described as Local Falcon only. Local SEO Data does both through monitors; corrected in `dispatch`, `geogrid-analysis`, `local-seo-audit`, `multi-location-seo`, `local-falcon-tool`, the registry, the routing doc and the README. Five skills that listed Local Falcon as the only geogrid option now list both.
+- Citation audit described as 18 core directories plus the business's industry set, 45 to 58 credits (was "20 directories, 50 credits") in `dispatch`, `local-citations`, the registry and the citation task. Prospect research is 11 credits (was 5).
+- `tasks/README.md`: new table of what each scheduled task costs per run.
 - Uploading the repo zip as a plugin in Claude failed with "Zip file contains path with invalid characters". Brand assets named `*@2x.png` are renamed to `*-2x.png`, and CI now rejects file names outside `[A-Za-z0-9._/-]`.
 - `claude mcp add` syntax: `-s http` was parsed as `--scope http`, not `--transport http`. Fixed to `--transport http --scope user`.
 - PowerShell `ConvertFrom-Json -AsHashtable` replaced with PS 5.1-compatible PSObject-to-hashtable conversion. The previous code would fail on stock Windows 10/11 PowerShell (5.1) and could silently overwrite existing MCP server configs.

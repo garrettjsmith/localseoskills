@@ -2,7 +2,7 @@
 name: gbp-optimization
 description: When the user wants to set up, optimize, or manage a Google Business Profile, or improve visibility in Google's local map pack. Also use when the user mentions "GBP," "Google Business Profile," "Google My Business," "GMB," "business listing," "Google Maps listing," "optimize my profile," "map pack," "local pack," "3-pack," "Google Maps ranking," "why am I not in the map pack," "we're moving," "new address," "rebrand," "changing our business name," or "new owner." For review strategy, see review-management. For GBP posts, see gbp-posts. For suspension issues, see gbp-suspension-recovery.
 metadata:
-  version: 1.2.0
+  version: 1.2.1
   author: Garrett Smith
 ---
 
@@ -246,5 +246,5 @@ After optimizing a GBP profile, the next step depends on what you found:
 
 See `docs/tool-routing` to pick based on what's connected.
 
-- **Geogrid scan** (measure ranking impact of optimization) → Local Falcon (only option)
+- **Geogrid scan** (measure ranking impact of optimization) → Local SEO Data, Local Falcon
 - **Live SERP check** (verify how profile appears in results) → live SERP tools (multiple options)

@@ -74,7 +74,7 @@ last month's competitor snapshot in reports/.
 
 Call LocalSEOData:
 - local_pack for {PRIMARY_KEYWORD} — who's in the top 3?
-- competitor_gap vs top 3 current map pack competitors
+- competitor_gap vs top 3 current map pack competitors (pass `competitors: 3`)
 - google_reviews for each top competitor (last 10 reviews each)
 - competitor_ads to check for ad activity
 

@@ -2,13 +2,13 @@
 name: local-falcon-tool
 description: When the user wants to run a geogrid scan, check existing scan reports, track ranking trends over time, monitor GBP changes via Falcon Guard, or analyze reviews. Also use when the user says "run a scan," "check my rankings," "Local Falcon," "how am I ranking," "ranking heatmap," or "scan this keyword." This is the execution tool — for interpreting results, also load geogrid-analysis.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: Garrett Smith
 ---
 
 # Local Falcon Tool
 
-> **Note:** LocalSEOData (`localseodata-tool`) now has a `geogrid_scan` endpoint for one-time ranking scans. Use LocalSEOData for quick audits and one-off scans. Local Falcon remains essential for trend reports, recurring campaigns, Falcon Guard monitoring, and AI platform scans (GAIO/ChatGPT/Gemini/Grok).
+> **Note:** LocalSEOData (`localseodata-tool`) has a `geogrid_scan` endpoint for ranking scans and `monitor_create` to repeat them on a schedule. Use Local Falcon for AI platform scans across a grid (GAIO/ChatGPT/Gemini/Grok), Falcon Guard monitoring, and its own campaigns and trend reports.
 
 You have direct access to Local Falcon via MCP. This skill tells you WHEN to use each operation and WHAT to do with the results.
 

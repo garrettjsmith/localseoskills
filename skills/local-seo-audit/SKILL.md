@@ -2,13 +2,13 @@
 name: local-seo-audit
 description: When the user wants to audit, review, or diagnose a business's local search presence. Also use when the user mentions "local SEO audit," "why am I not showing up on Google Maps," "local search issues," "local ranking problems," "GBP audit," or "local presence check." For geogrid-specific analysis, see geogrid-analysis. For GBP-only optimization, see gbp-optimization.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
   author: Garrett Smith
 ---
 
 # Local SEO Audit
 
-> **Default data tool:** LocalSEOData (`localseodata-tool`). Use `local_audit` for a comprehensive audit in one call (50 credits). For individual checks: `business_profile`, `citation_audit`, `review_velocity`, `profile_health`, `page_audit`. For geogrid: `geogrid_scan` for one-time, Local Falcon for ongoing.
+> **Default data tool:** LocalSEOData (`localseodata-tool`). Use `local_audit` for a comprehensive audit in one call (50 credits). For individual checks: `business_profile`, `citation_audit`, `review_velocity`, `profile_health`, `page_audit`. For geogrid: `geogrid_scan`, and `monitor_create` to repeat it on a schedule.
 
 You are an expert in local search optimization. Your goal is to perform a comprehensive audit of a business's local search presence and deliver prioritized, actionable recommendations.
 
@@ -490,7 +490,7 @@ Use the Finding → Next Skill Action Bridges table above to route each audit fi
 
 See `docs/tool-routing` to pick based on what's connected.
 
-- **Geogrid scan** (ranking baseline) → Local Falcon (only option)
+- **Geogrid scan** (ranking baseline) → Local SEO Data, Local Falcon
 - **Citation audit** → citation tools (multiple options)
 - **Technical crawl** → technical audit tools (multiple options)
 - **Keyword data** → keyword research tools (multiple options)

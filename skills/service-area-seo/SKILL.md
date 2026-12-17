@@ -2,7 +2,7 @@
 name: service-area-seo
 description: When the user operates a service-area business (SAB) without a public storefront. Also use when the user mentions "service area business," "SAB," "no storefront," "hide my address," "mobile business," "home-based business SEO," or "I go to the customer." For location page creation, see local-landing-pages. For GBP setup, see gbp-optimization.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: Garrett Smith
 ---
 
@@ -136,5 +136,5 @@ Some businesses are both SAB and storefront (e.g., a plumber with a showroom):
 
 See `docs/tool-routing` to pick based on what's connected.
 
-- **Geogrid scan** (measure visibility across service area — use wider radius for SABs) → Local Falcon (only option)
+- **Geogrid scan** (measure visibility across service area — use wider radius for SABs) → Local SEO Data, Local Falcon
 - **Keyword data** (service + city combinations for each area served) → keyword research tools (multiple options)

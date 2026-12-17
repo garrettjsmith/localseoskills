@@ -17,7 +17,7 @@ Index of tools used across local SEO workflows. Each tool has a full skill with 
 
 | Tool | Category | Integration | Skill |
 |------|----------|-------------|-------|
-| **LocalSEOData** | **Default data source** — SERP, audits, reviews, citations, keywords, AI visibility, geogrid, competitor analysis (54 tools) | **MCP** (connected) | `localseodata-tool` |
+| **LocalSEOData** | **Default data source** — SERP, audits, reviews, citations, keywords, AI visibility, geogrid, competitor analysis (64 tools) | **MCP** (connected) | `localseodata-tool` |
 | Local Falcon | Geogrid trends, recurring campaigns, GBP monitoring, AI platform scans | **MCP** (connected) | `local-falcon-tool` |
 | LSA Spy | LSA market-level ranking tracking and competitive intelligence | **MCP** (connected) | `lsa-spy-tool` |
 | SerpAPI | Live SERP data (fallback if LocalSEOData not connected, or non-Google engines) | **MCP** (connected) | `serpapi-tool` |
@@ -39,11 +39,11 @@ Index of tools used across local SEO workflows. Each tool has a full skill with 
 **MCP Server:** `https://mcp.localseodata.com/mcp`
 **Docs:** `https://localseodata.com/docs`
 
-LocalSEOData is the default data tool for LocalSEOSkills. Check here first before routing to other tools. It covers 54 tools across:
+LocalSEOData is the default data tool for LocalSEOSkills. Check here first before routing to other tools. It covers 64 tools across:
 
 - **SERP Data:** Local pack rankings, full organic SERP, Google Maps, Local Finder, Local Services Ads
 - **Business Intelligence:** Complete GBP profile data, Google reviews, Q&A, business listings by category, multi-platform reviews, brand mentions
-- **Audits:** Comprehensive local SEO audit (one call), reputation audit, citation audit (20 directories), profile health check, on-page SEO audit
+- **Audits:** Comprehensive local SEO audit (one call), reputation audit, citation audit (18 core directories plus an industry set), profile health check, on-page SEO audit
 - **Composite Reports:** Competitor gap analysis, review velocity tracking, local authority scoring (0-100), keyword opportunities
 - **Keywords:** Suggestions, search volume, trends, related keywords, keywords a site ranks for
 - **AI Visibility:** AI Overview detection, Google AI Mode responses, cross-platform AI mentions, domain-level AI visibility scoring, top cited sources
@@ -62,8 +62,8 @@ Use these when LocalSEOData can't cover the need.
 ### Local Falcon
 **Integration:** MCP (connected)
 **Skill:** `local-falcon-tool`
-**Use for:** Geogrid trend reports (compare scans over time), recurring scan campaigns, Falcon Guard (GBP change monitoring — twice-daily checks for unauthorized edits), AI platform geographic scans (GAIO, ChatGPT, Gemini, Grok across a grid), competitor reports with auto-generated comparisons, review analysis with AI sentiment.
-**Don't use for:** One-time geogrid scans (LocalSEOData is cheaper), keyword research, backlink data, website traffic data.
+**Use for:** AI platform geographic scans (GAIO, ChatGPT, Gemini, Grok across a grid), Falcon Guard (GBP change monitoring — twice-daily checks for unauthorized edits), geogrid trend reports and recurring scan campaigns, competitor reports with auto-generated comparisons, review analysis with AI sentiment.
+**Don't use for:** Keyword research, backlink data, website traffic data.
 
 ### LSA Spy
 **Integration:** MCP (connected)
@@ -105,7 +105,7 @@ Use these when LocalSEOData can't cover the need.
 **Integration:** Dashboard only (no MCP)
 **Skill:** `whitespark-tool`
 **Use for:** Manual citation building with human review (higher accuracy), Local Citation Finder for thorough gap analysis, Reputation Builder for email/SMS review request campaigns, review monitoring.
-**Don't use for:** Citation auditing (LocalSEOData `citation_audit` covers 20 directories), quick business data pulls, SERP data.
+**Don't use for:** Citation auditing (LocalSEOData `citation_audit` covers 18 core directories plus an industry set), quick business data pulls, SERP data.
 
 ### Google Search Console
 **Integration:** MCP Available
@@ -143,8 +143,8 @@ Use these when LocalSEOData can't cover the need.
 | "What traffic am I getting?" | `google-analytics-tool` → traffic data | `google-search-console-tool` → query data |
 | "Is my site technically sound?" | `screaming-frog-tool` → crawl data | `local-seo-audit` → prioritize fixes |
 | "Who's ranking in LSAs?" | `lsa-spy-tool` → LSA rankings over time | `lsa-ads` → optimization strategy |
-| "Track my rankings over time" | `local-falcon-tool` → trend reports | `geogrid-analysis` → interpret changes |
-| "Has anyone edited my GBP?" | `local-falcon-tool` → Falcon Guard | `gbp-optimization` → fix issues |
+| "Track my rankings over time" | `localseodata-tool` → `monitor_create`, or `local-falcon-tool` → trend reports | `geogrid-analysis` → interpret changes |
+| "Has anyone edited my GBP?" | `localseodata-tool` → a profile monitor, or `local-falcon-tool` → Falcon Guard | `gbp-optimization` → fix issues |
 | "What shows up when you Google this?" | `localseodata-tool` → `organic_serp` | Depends on what you find |
 | "I need a lot of keyword data fast" | `dataforseo-tool` → bulk operations | `local-keyword-research` → strategy |
 | "Where are my competitors listed?" | `localseodata-tool` → `citation_audit` + `business_listings` | `local-citations` → build missing |
@@ -157,8 +157,8 @@ Use these when LocalSEOData can't cover the need.
 Some tools cover similar ground. Here's when to use which:
 
 ### Geogrid Scans
-- **LocalSEOData**: One-time scans for audits and spot-checks. Cheapest option (5-18 credits).
-- **Local Falcon**: Recurring campaigns, trend reports (compare scans over time), Falcon Guard monitoring. Essential for ongoing tracking.
+- **LocalSEOData**: Scans cost 2 credits per grid point: 18 for 3x3, 50 for the default 5x5, up to 1,250 for 25x25. Recurring scans run through `monitor_create`.
+- **Local Falcon**: Its own recurring campaigns and trend reports, Falcon Guard monitoring, and AI scans across a grid.
 
 ### Keyword Research
 - **LocalSEOData**: Default — keyword opportunities, suggestions, volume, trends, keywords for site. Covers 90% of needs.
@@ -178,7 +178,7 @@ Some tools cover similar ground. Here's when to use which:
 - **Semrush**: Secondary — decent backlinks, better for keywords.
 
 ### Citation Management
-- **LocalSEOData**: Auditing — `citation_audit` checks 20 directories for NAP consistency.
+- **LocalSEOData**: Auditing — `citation_audit` checks 18 core directories plus an industry set for NAP consistency.
 - **BrightLocal**: Building — automated citation submission at scale + review monitoring dashboards.
 - **Whitespark**: Building — highest-quality managed citation building with human review.
 - Best combo: LocalSEOData to audit, Whitespark or BrightLocal to build.
@@ -194,8 +194,8 @@ Some tools cover similar ground. Here's when to use which:
 - **Local Falcon**: Geographic — GAIO, ChatGPT, Gemini, Grok scans across a geographic grid. Shows AI visibility by location.
 
 ### Rankings
-- **LocalSEOData**: One-time geogrid scan + local pack position. Best for audits and spot-checks.
-- **Local Falcon**: Ongoing tracking — trends over time, recurring campaigns, competitor comparison. Best for active management.
+- **LocalSEOData**: Geogrid scans and local pack position, once or on a schedule with `monitor_create`.
+- **Local Falcon**: Campaigns, trend reports and competitor comparison.
 - **Semrush**: Organic position tracking at a single point (not geographic grid).
 - **SerpAPI**: Single live SERP snapshot (if LocalSEOData not connected).
 
@@ -213,7 +213,7 @@ Need local SEO data?
 ├── LocalSEOData connected? → Use it (covers 90% of needs)
 │
 Need that LocalSEOData can't cover?
-├── Geogrid trends / campaigns / GBP monitoring → Local Falcon
+├── AI scans across a map grid → Local Falcon
 ├── LSA market tracking over time → LSA Spy
 ├── Deep backlink profiles (anchors, lost links) → Ahrefs
 ├── Advanced keyword gap analysis → Semrush

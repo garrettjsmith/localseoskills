@@ -25,11 +25,13 @@ LocalSEOData is the default data source. It covers:
 **Business Intelligence:** `business_profile`, `google_reviews`, `qa`, `business_listings`, `multi_platform_reviews`, `brand_mentions`
 **Audits:** `local_audit`, `reputation_audit`, `citation_audit`, `profile_health`, `page_audit`
 **Reports:** `competitor_gap`, `review_velocity`, `local_authority`, `keyword_opportunities`
-**Keywords:** `keyword_suggestions`, `keyword_trends`, `keywords_for_site`, `search_volume`, `related_keywords`
-**AI Visibility:** `ai_overview`, `ai_mode`, `ai_mentions`, `ai_top_sources`, `ai_visibility`
+**Keywords:** `keyword_opportunities`, `keyword_overview`, `keyword_suggestions`, `keyword_trends`, `keywords_for_site`, `search_volume`, `related_keywords`
+**AI Visibility:** `ai_overview`, `ai_mode`, `ai_scraper`, `ai_llm_response`, `ai_sample`, `ai_match`, `ai_mentions`, `ai_top_sources`, `ai_top_pages`, `ai_visibility`, `ai_compare`, `ai_keyword_data`, `ai_prompt_set`, `ai_citation_gap`
 **Competitive:** `competitor_gap`, `competitor_ads`, `backlink_gap`, `backlink_summary`
-**Geogrid:** `geogrid_scan`
-**Utility:** `location_search`, `ping`
+**Geogrid:** `geogrid_scan` (Google, Apple or Bing), `geogrid_map`
+**Apple and Bing:** `apple_maps`, `apple_business_profile`, `bing_local`, `bing_business_profile`
+**Tracking over time:** `monitor_create`, `monitor_results` (rankings, geogrids, AI answers, new reviews, profile changes on a schedule)
+**Utility:** `location_search`, `get_balance`, `history_search`, `history_get`, `ping`
 
 Skill: `localseodata-tool`
 
@@ -39,12 +41,12 @@ Skill: `localseodata-tool`
 
 These tasks require specialist tools:
 
-### Geogrid Trends, Campaigns & GBP Monitoring
-LocalSEOData runs one-time geogrid scans. For ongoing tracking:
+### AI Scans Across a Grid
+LocalSEOData runs geogrid scans on Google, Apple and Bing maps, and repeats them on a schedule with `monitor_create`. To see AI answers point by point across a grid:
 
 | Tool | Notes |
 |------|-------|
-| **Local Falcon** | Trend reports, recurring campaigns, Falcon Guard (GBP change detection), AI platform scans (GAIO/ChatGPT/Gemini/Grok geographic coverage) |
+| **Local Falcon** | AI platform scans (GAIO/ChatGPT/Gemini/Grok geographic coverage). Also runs its own campaigns, trend reports and Falcon Guard |
 
 Skill: `local-falcon-tool`
 
@@ -110,6 +112,7 @@ Skill: `whitespark-tool`
 ### GBP Change Monitoring
 | Tool | Notes |
 |------|-------|
+| **LocalSEOData** | `monitor_create` on the business profile: records changes to name, address, phone, categories, hours and status each run. |
 | **Local Falcon** | Falcon Guard. Twice-daily monitoring. |
 
 Skill: `local-falcon-tool`
@@ -142,8 +145,7 @@ User wants local SEO data?
 ├── LocalSEOData connected? → Use it (covers 90% of needs)
 │
 Need that LocalSEOData can't cover?
-├── Geogrid trends/campaigns → Local Falcon
-├── GBP change monitoring → Local Falcon
+├── AI scans across a grid → Local Falcon
 ├── LSA market tracking → LSA Spy
 ├── Deep backlink profiles → Ahrefs
 ├── Full site crawl → Screaming Frog
