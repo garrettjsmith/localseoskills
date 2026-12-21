@@ -33,7 +33,7 @@ Most skill libraries stop at instructions. Local SEO Skills adds the three thing
 
 - **Persistent briefs.** Every client and location has a living file Claude reads and updates automatically. Ask "why did rankings drop in March?" six months into an engagement and get a real answer from the history.
 - **Scheduled tasks that run while you sleep.** 15 task templates with autonomous, queue, and notify approval tiers. Monitoring, reports, drafts, and alerts keep running when your laptop is closed.
-- **A data layer built for local, not bolted on.** The default is [Local SEO Data](https://localseodata.com): 74 tools for SERP, GBP, reviews, citations, geogrid, and AI visibility through one MCP connection. Specialist tools (Ahrefs, Semrush, Local Falcon) slot in where Local SEO Data doesn't cover.
+- **A data layer built for local, not bolted on.** The default is [Local SEO Data](https://localseodata.com): 67 tools for SERP, GBP, reviews, citations, geogrid, and AI visibility through one MCP connection. Specialist tools (Ahrefs, Semrush, Local Falcon) slot in where Local SEO Data doesn't cover.
 - **It knows which country it's working in.** Most local SEO advice assumes the US. For a business elsewhere, the agent loads that country's market file and swaps in the right directories, review sites, ad products, privacy law and advertising rules. No more recommending the BBB to a dentist in São Paulo.
 
 ---
@@ -128,7 +128,7 @@ Skills are platform-agnostic markdown. Any agent that reads the [Agent Skills sp
 
 **Heads up on cost:** the tool skills call the [Local SEO Data](https://localseodata.com) API, which runs on paid credits. New accounts start with a free balance. Strategy skills work without it.
 
-Before your first audit, connect a data source. [Local SEO Data](https://localseodata.com) is the default and covers 74 tools in one MCP connection — see [Default Data Source](#default-data-source-localseodata) below for the setup link. Without a data source connected the skills still load, but the first audit will fail with a clear message telling you which MCP is missing.
+Before your first audit, connect a data source. [Local SEO Data](https://localseodata.com) is the default and covers 67 tools in one MCP connection — see [Default Data Source](#default-data-source-localseodata) below for the setup link. Without a data source connected the skills still load, but the first audit will fail with a clear message telling you which MCP is missing.
 
 Once installed and connected, just mention any local business. Claude picks the right skills automatically.
 
@@ -231,7 +231,7 @@ See [tasks/](tasks/) for individual task files and [specs/](specs/) for the appr
 
 ## Default Data Source: Local SEO Data
 
-[Local SEO Data](https://localseodata.com) is the default data tool for Local SEO Skills. One MCP connection, 74 tools across SERP data, business intelligence, audits, reviews, citations, keywords, AI visibility, competitor analysis, and geogrid scans.
+[Local SEO Data](https://localseodata.com) is the default data tool for Local SEO Skills. One MCP connection, 67 tools across SERP data, business intelligence, audits, reviews, citations, keywords, AI visibility, competitor analysis, and geogrid scans.
 
 To connect it outside the plugin, add the MCP server `https://mcp.localseodata.com/mcp` to your agent (Claude Code: `claude mcp add --transport http --scope user localseodata https://mcp.localseodata.com/mcp`; Claude Desktop: Settings → Connectors → Add custom connector). You sign in through the browser the first time a tool runs. New accounts start with a free credit balance. Cursor, Codex and other MCP clients: add it as a remote (streamable HTTP) server with the same URL.
 
@@ -243,11 +243,11 @@ See [docs/tool-routing.md](docs/tool-routing.md) for the full decision tree.
 
 ## What the Local SEO Data Server Can Do in Your Name
 
-The plugin installs one MCP server, Local SEO Data (`https://mcp.localseodata.com/mcp`, set in `.mcp.json`). Most of its 74 tools only read public search, maps, review and business data. These can act for you, and an agent should ask you before calling them:
+The plugin installs one MCP server, Local SEO Data (`https://mcp.localseodata.com/mcp`, set in `.mcp.json`). Most of its 67 tools only read public search, maps, review and business data. These can act for you, and an agent should ask you before calling them:
 
-- **Spend your credits (pay).** Every paid tool takes credits from your Local SEO Data balance; each result says what it cost and what is left. `agent_run` reserves an agent's maximum cost up front and refunds what it doesn't use. `monitor_create` and `flow_create` set up checks that run on a schedule and are charged on every run until you pause or delete them. Their `quote: true` and `preview: true` modes are free and show the cost first.
-- **Send.** A monitor or flow can deliver its results to destinations you give it: webhook URLs (signed HTTPS POSTs), a Slack incoming webhook, or email to the address on your account.
-- **Delete.** `monitor_delete` removes a monitor and its schedule. `flow_update` with `delete` removes a flow. `monitor_update` and `flow_update` also pause, resume, run now and change settings.
+- **Spend your credits (pay).** Every paid tool takes credits from your Local SEO Data balance; each result says what it cost and what is left. `prospector` and the AI sampling tools (`ai_rank_tracker`, `ai_prompt_research`, `ai_citation_gap`) start background jobs; `prospector` reserves its maximum cost up front and refunds what it doesn't use. `monitor_create` sets up checks that run on a schedule and are charged on every run until you pause or delete them. `prospector` and `monitor_create` take `quote: true`, which is free and shows the cost first.
+- **Send.** A monitor can deliver its results to destinations you give it: webhook URLs (signed HTTPS POSTs), a Slack incoming webhook, or email to the address on your account.
+- **Delete.** `monitor_delete` removes a monitor and its schedule. `monitor_update` also pauses, resumes, runs now and changes settings.
 
 It cannot publish to a Google Business Profile, post reviews or replies, send messages to businesses, or change who can access your account. The tasks in [tasks/](tasks/) that draft GBP posts, review replies or client emails rely on other connectors you add yourself (such as Gmail), and they hold for your approval first (see Approval Tiers above).
 
@@ -342,7 +342,7 @@ With Local SEO Skills fully configured:
 
 | Skill | Tool | What It Covers |
 |-------|------|----------------|
-| [localseodata-tool](skills/localseodata-tool) | **Local SEO Data** | **Default.** 74 tools: SERP data, business profiles, reviews, citations, audits, keywords, AI visibility, geogrid scans, competitor analysis |
+| [localseodata-tool](skills/localseodata-tool) | **Local SEO Data** | **Default.** 67 tools: SERP data, business profiles, reviews, citations, audits, keywords, AI visibility, geogrid scans, competitor analysis |
 | [local-falcon-tool](skills/local-falcon-tool) | Local Falcon | AI platform scans across a grid, Falcon Guard (GBP monitoring), geogrid campaigns and trend reports |
 | [lsa-spy-tool](skills/lsa-spy-tool) | LSA Spy | LSA market-level ranking tracking and competitive intelligence over time |
 | [serpapi-tool](skills/serpapi-tool) | SerpAPI | Live SERP data (fallback if LocalSEOData not connected, or for non-Google engines) |
