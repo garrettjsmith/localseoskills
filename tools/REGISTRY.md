@@ -29,6 +29,7 @@ Index of tools used across local SEO workflows. Each tool has a full skill with 
 | Google Analytics (GA4) | Real traffic, user behavior, conversions | **MCP Available** | `google-analytics-tool` |
 | Screaming Frog | Full site technical crawls, custom extraction at scale | **MCP Available** (community) | `screaming-frog-tool` |
 | Whitespark | Citation building, review generation campaigns (Reputation Builder) | **Dashboard** (no MCP) | `whitespark-tool` |
+| Grades.com | Replies to reviews, review requests, review reports and AI assistant answers for businesses managed in Grades.com | **MCP Available** | `grades-tool` |
 
 ---
 
@@ -58,6 +59,13 @@ LocalSEOData is the default data tool for LocalSEOSkills. Check here first befor
 ## Specialist Tools
 
 Use these when LocalSEOData can't cover the need.
+
+### Grades.com
+**Integration:** MCP Available (OAuth sign-in, Grades.com account)
+**Skill:** `grades-tool`
+**MCP Server:** `https://mcp.grades.com/mcp`
+**Use for:** acting on the reviews of businesses the user manages in Grades.com: reviews that need a reply, reply drafts, posting replies the user approved, review requests by email and text, review reports, checking a review against a site's rules, and what ChatGPT, Gemini, Perplexity and Claude say about the business.
+**Don't use for:** reviews of competitors or prospects (use LocalSEOData), citations, rankings.
 
 ### Local Falcon
 **Integration:** MCP (connected)

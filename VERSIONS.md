@@ -45,7 +45,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | review-management | 1.2.1 |
 | service-area-seo | 1.0.1 |
 
-## Tool Skills (12)
+## Tool Skills (13)
 
 | Skill | Version |
 |-------|---------|
@@ -54,6 +54,7 @@ Pulled from each `skills/*/SKILL.md` frontmatter. Bumped per skill as its SKILL.
 | dataforseo-tool | 1.0.0 |
 | google-analytics-tool | 1.0.0 |
 | google-search-console-tool | 1.0.0 |
+| grades-tool | 1.0.0 |
 | local-falcon-tool | 1.0.1 |
 | localseodata-tool | 1.1.0 |
 | lsa-spy-tool | 1.0.1 |

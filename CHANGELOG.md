@@ -16,12 +16,13 @@ Individual skill versions are tracked in [VERSIONS.md](VERSIONS.md).
 - `**Market:**` field in the location brief template.
 - The plugin connects the Local SEO Data MCP server on install (`.mcp.json`, `https://mcp.localseodata.com/mcp`). Claude Code opens a browser sign-in the first time a tool is used; no API key goes in any file.
 - Plugin icon and privacy policy link for the plugin directory.
+- `grades-tool`: work on the reviews of businesses managed in Grades.com over its MCP server (`https://mcp.grades.com/mcp`): reviews that need a reply, reply drafts, posting approved replies, review requests, review reports, rule checks on a review and what AI assistants say about the business. Replies and requests go out only after the user's explicit yes.
 
 ### Changed
 - `install.sh` and `install.ps1` link each skill into `~/.claude/skills/<name>`, the only depth Claude Code scans. Skills used to land two folders deep, where Claude Code never found them. Links to skills removed upstream are pruned on the next run.
 - The installers connect the data server with sign-in instead of asking for an API key. An older install with a key in the server URL has it replaced.
 - With the plugin installed, the installers stop and say so, and tell anyone who ran them before to uninstall, so skills don't show up twice.
-- Counts updated: 40 skills, 67 Local SEO Data tools. The generic agent and flow tools are off the server's tool list for now; the README no longer describes them.
+- Counts updated: 41 skills (13 tool skills), 67 Local SEO Data tools. The generic agent and flow tools are off the server's tool list for now; the README no longer describes them.
 - README: new sections for the plugin directory review. "What the Local SEO Data Server Can Do in Your Name" lists the tools that spend credits, send (webhooks, Slack, email) or delete (monitors, flows). "Business Contact Data: Sources, Basis and Opt-Out" says where contact details come from, the legal basis, that personal inboxes are never returned, and how to be removed. "Our Own Promotion in Results" says which billing and monitoring lines Local SEO Data adds to results.
 - `brief`, `dispatch`, `local-citations`, `review-management` and `lsa-ads` send non-US businesses to `local-markets` instead of applying US-only advice.
 - `lsa-ads`: lists the 11 countries where LSAs run (US, Canada, UK, Ireland and seven other European countries) and stops for any other country. UK lawyer and estate agent LSAs are treated as London-only unless the eligibility checker says otherwise.
