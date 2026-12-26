@@ -12,7 +12,7 @@
 # Open-Source Local SEO Skills for AI Agents and LLM Workflows
 
 <p align="center">
-  <strong>40 open-source skills that turn your AI agent into a local SEO specialist.</strong><br/>
+  <strong>41 open-source skills that turn your AI agent into a local SEO specialist.</strong><br/>
   Connect your data tools, describe a business, and the agent audits it, monitors it, reports on it, and executes.
 </p>
 
@@ -62,7 +62,7 @@ Most skill libraries stop at instructions. Local SEO Skills adds the three thing
 
 ## Install
 
-Pick the path for your setup. However you install, the 40 skills end up where your agent can find them.
+Pick the path for your setup. However you install, the 41 skills end up where your agent can find them.
 
 ### Claude Code (CLI, recommended)
 
@@ -161,7 +161,7 @@ You: "Pick up where we left off on Keystone Insurance"
 
 - **26 strategy skills:** GBP optimization, audits, citations, reviews, keywords, geogrid, content, AI visibility, multi-location SEO, client deliverables, a dispatch router that picks the right skills for every request, and more
 - **1 market skill:** country facts (directories, review sites, ad availability, privacy and advertising law) for businesses outside the US. Covers Brazil, the UK, Ireland, Canada, Australia and New Zealand so far
-- **12 tool skills:** MCP integrations for [Local SEO Data](https://localseodata.com), Local Falcon, LSA Spy, SerpAPI, Semrush, Ahrefs, BrightLocal, DataForSEO, Whitespark, Google Search Console, Google Analytics, and Screaming Frog
+- **13 tool skills:** MCP integrations for [Local SEO Data](https://localseodata.com), [Grades.com](https://www.grades.com), Local Falcon, LSA Spy, SerpAPI, Semrush, Ahrefs, BrightLocal, DataForSEO, Whitespark, Google Search Console, Google Analytics, and Screaming Frog
 - **15 scheduled task templates:** monitoring, reporting, execution, and prospecting workflows that run on Anthropic's cloud, even when your computer is off
 - **1 brief system:** persistent work state per business and location, compounding history over time
 - **3 foundational docs:** how local search works, glossary, and tool routing
@@ -351,6 +351,7 @@ With Local SEO Skills fully configured:
 | [brightlocal-tool](skills/brightlocal-tool) | BrightLocal | Citation building/submission, review monitoring dashboards |
 | [dataforseo-tool](skills/dataforseo-tool) | DataForSEO | Massive bulk operations (1000+ queries), raw API for custom pipelines |
 | [whitespark-tool](skills/whitespark-tool) | Whitespark | Citation building, review generation campaigns (Reputation Builder) |
+| [grades-tool](skills/grades-tool) | Grades.com | Replies to reviews (drafts, posting on approval), review requests, review reports and AI assistant answers for businesses managed in Grades.com |
 | [google-search-console-tool](skills/google-search-console-tool) | Google Search Console | Actual organic search performance: clicks, impressions, CTR |
 | [google-analytics-tool](skills/google-analytics-tool) | Google Analytics (GA4) | Real traffic, user behavior, conversions |
 | [screaming-frog-tool](skills/screaming-frog-tool) | Screaming Frog | Full site technical crawls, custom extraction at scale |

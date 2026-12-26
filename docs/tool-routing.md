@@ -106,8 +106,16 @@ Skills: `whitespark-tool`, `brightlocal-tool`
 | Tool | Notes |
 |------|-------|
 | **Whitespark** | Reputation Builder — email/SMS campaigns. |
+| **Grades.com** | One customer at a time by email or text, with reminders, over MCP. |
 
-Skill: `whitespark-tool`
+Skills: `whitespark-tool`, `grades-tool`
+
+### Replying to Reviews (businesses you manage)
+| Tool | Notes |
+|------|-------|
+| **Grades.com** | Lists reviews that need a reply across sites, drafts replies, posts only the text the user approved. Needs a Grades.com account. |
+
+Skill: `grades-tool`
 
 ### GBP Change Monitoring
 | Tool | Notes |
@@ -152,6 +160,7 @@ Need that LocalSEOData can't cover?
 ├── Actual traffic data → Google Analytics
 ├── Actual search data → Google Search Console
 ├── Citation building → Whitespark / BrightLocal
-├── Review request campaigns → Whitespark
+├── Review request campaigns → Whitespark / Grades.com
+├── Replying to reviews you manage → Grades.com
 └── Massive bulk (1000+) → DataForSEO
 ```
